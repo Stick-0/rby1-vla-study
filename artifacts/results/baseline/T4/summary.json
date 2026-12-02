@@ -1,0 +1,18 @@
+{
+  "task": "T4",
+  "instruction": "Open the top drawer of the cabinet.",
+  "policy_path": "/home/jm/vla_lab_runs/smolvla_t1_t10/checkpoints/last/pretrained_model",
+  "episodes": 50,
+  "successes": 24,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 516,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 17.3,
+  "videos": {
+    "success": "T4_success_seed100001.mp4",
+    "failure": "T4_failure_seed100000.mp4"
+  }
+}

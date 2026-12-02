@@ -1,0 +1,18 @@
+{
+  "task": "T8",
+  "instruction": "Stack the black bowl in the middle on the black bowl at the back.",
+  "policy_path": "/home/jm/vla_lab_runs/smolvla_t1_t10/checkpoints/last/pretrained_model",
+  "episodes": 50,
+  "successes": 43,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 594,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 24.4,
+  "videos": {
+    "success": "T8_success_seed100000.mp4",
+    "failure": "T8_failure_seed100012.mp4"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "pid": 1248504,
+  "queued_at": "2026-11-30T03:16:50+09:00",
+  "target_steps": 5000,
+  "last_completed_logged_step": 5000,
+  "output_directory": "/home/jm/robot_sim/vla/runs/smolvla_recovery_only_finetune_20261130",
+  "baseline_policy": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "recovery_episodes": 250,
+  "recovery_frames": 98173,
+  "updated_at": "2026-11-30T10:24:12+09:00",
+  "previous_evaluation": {
+    "status": "complete",
+    "evaluated": 250,
+    "successes": 101,
+    "current_task": null,
+    "updated_at": "2026-11-30T05:17:45+09:00"
+  },
+  "previous_evaluation_validation": {
+    "status": "PASS",
+    "report": "/home/jm/robot_sim/vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/validation.json",
+    "report_sha256": "d634f4a557b765707870a647a508200d8dfd822712c877dbbbb71bb957ac87dc"
+  },
+  "started_at": "2026-11-30T05:17:56+09:00",
+  "monitor_pid": 1255080,
+  "checkpoints": [
+    "001000",
+    "002000",
+    "003000",
+    "004000",
+    "005000"
+  ],
+  "last_loss": 0.062,
+  "finished_at": "2026-11-30T10:24:12+09:00",
+  "training_finished_at": "2026-11-30T05:36:48+09:00",
+  "validation": "/home/jm/robot_sim/vla/runs/finetune_recovery_only_20261130/validation.json",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_recovery_only_finetune_20261130/checkpoints/005000/pretrained_model",
+  "previous_validation_error": "RuntimeError('Original normalization not preserved')",
+  "status_before_revalidation": "/home/jm/robot_sim/vla/runs/finetune_recovery_only_20261130/status_before_normalization_revalidation.json",
+  "validation_recovered": true
+}

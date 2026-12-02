@@ -1,0 +1,76 @@
+{
+  "created_at": "2026-11-27T11:22:36+09:00",
+  "checkpoint_step": 25000,
+  "resolved_policy": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "model_sha256": "8f6df521bb3292dacdbfb41a9260f24f12f353362666b5c550cbce6851f56812",
+  "chunk_size": 50,
+  "n_action_steps": 10,
+  "episodes_per_task": 25,
+  "seed_start": 100000,
+  "seed_end": 100024,
+  "tasks": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T8",
+    "T9",
+    "T10"
+  ],
+  "horizons": {
+    "T1": 542,
+    "T2": 528,
+    "T3": 760,
+    "T4": 516,
+    "T5": 812,
+    "T6": 428,
+    "T7": 1254,
+    "T8": 594,
+    "T9": 1044,
+    "T10": 1296
+  },
+  "baseline_root": "/home/jm/robot_sim/vla/runs/eval_smolvla_t1_t10",
+  "physical_output": "/home/jm/robot_sim/vla/runs/eval_smolvla_action10_n25_20261127",
+  "diagnostic_schema": "success-snapshot-v1",
+  "immutable_source_sha256": {
+    "lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_instrumented.py": "778c7acf6865d223f81bac76edfb45b3290918513ddd636ac41618bf454c0950",
+    "lightwheel_rby1_transfer/vla_lab/scripts/eval_diagnostics.py": "0563716b9a8e9a289d9d9211fe09cd04972c4618a2e896b3a672db9e06910df6",
+    "lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla.py": "340badb314c99e7b596068c808ff0ad641a343620f8a215b48a6d9eab12d8e65",
+    "lightwheel_rby1_transfer/vla_lab/scripts/sim_env.py": "c47064ddd249b7d26bf7e7d8acb9253f5b21112bccde2527b584a85a154d875f",
+    "lightwheel_rby1_transfer/scripts/success_original.py": "88434a504a945370cb6d76b79a2c4de277b470c8da3839049274e5ac35b9aaf3",
+    "lightwheel_rby1_transfer/scripts/vendor/original_predicates.py": "d7b9a2bb58b678b9e3d05b1b7388929ab6ff40fb16adba55e5904a2fad3a0e37",
+    "lightwheel_rby1_transfer/vla_lab/eval_horizons.json": "e2d3851979dceeba6ecac08c9aac8c6009bd350363a0515d799d9c01e6f62c6e"
+  },
+  "script_sha256": {
+    "success_original.py": "88434a504a945370cb6d76b79a2c4de277b470c8da3839049274e5ac35b9aaf3",
+    "eval_horizons.json": "e2d3851979dceeba6ecac08c9aac8c6009bd350363a0515d799d9c01e6f62c6e",
+    "eval_smolvla_instrumented.py": "778c7acf6865d223f81bac76edfb45b3290918513ddd636ac41618bf454c0950",
+    "eval_diagnostics.py": "0563716b9a8e9a289d9d9211fe09cd04972c4618a2e896b3a672db9e06910df6",
+    "eval_smolvla.py": "340badb314c99e7b596068c808ff0ad641a343620f8a215b48a6d9eab12d8e65",
+    "original_predicates.py": "d7b9a2bb58b678b9e3d05b1b7388929ab6ff40fb16adba55e5904a2fad3a0e37",
+    "sim_env.py": "c47064ddd249b7d26bf7e7d8acb9253f5b21112bccde2527b584a85a154d875f",
+    "append_action10_report.py": "3affd615d2f20c0aada6a6a91dca9c1981c99b7e8b0609ff69817252259c49ec",
+    "launch.py": "3c9c09688275cb6bb679c075d1a1d9838656fb75c33ff293ab1494098976f37b"
+  },
+  "policy_change": "n_action_steps 50 -> 10; chunk_size stays 50; no retraining",
+  "comparison": "same seeds100000..100024 for both conditions",
+  "diagnostics": "cached success inputs and latch each existing evaluation tick; final refresh-only state marked stale; no extra simulation or success updates",
+  "html_report": "/home/jm/robot_sim/vla/reports/failure_analysis_20261127/failure_analysis.html",
+  "postprocessing": {
+    "command": [
+      "/home/jm/miniforge3/envs/lerobot-vla/bin/python",
+      "/home/jm/robot_sim/vla/reports/failure_analysis_20261127/append_action10_report.py"
+    ],
+    "automatic_after_validating_250_episodes": true,
+    "comparison_baseline": "same first25 seeds per task,126/250=50.4%",
+    "append_markers": [
+      "<!-- ACTION10_N25_START -->",
+      "<!-- ACTION10_N25_END -->"
+    ],
+    "report_backup": "/home/jm/robot_sim/vla/reports/failure_analysis_20261127/failure_analysis.before_action10_n25.html",
+    "validation": "/home/jm/robot_sim/vla/reports/failure_analysis_20261127/comparison_action10_n25_validation.json"
+  }
+}

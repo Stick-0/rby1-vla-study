@@ -1,0 +1,35 @@
+{
+  "targets": [
+    {
+      "target": "left_object_held_visual",
+      "count": 120,
+      "positive": 49,
+      "negative": 71,
+      "accuracy": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "f1": 1.0,
+      "brier": 1.1507082398054536e-08,
+      "zero_rgb_accuracy": 1.0,
+      "zero_rgb_probability_change": 0.03469238057732582
+    },
+    {
+      "target": "placement_completed_visual",
+      "count": 71,
+      "positive": 42,
+      "negative": 29,
+      "accuracy": 1.0,
+      "recall": 1.0,
+      "specificity": 1.0,
+      "balanced_accuracy": 1.0,
+      "f1": 1.0,
+      "brier": 8.872414269944784e-08,
+      "zero_rgb_accuracy": 0.9859154929577465,
+      "zero_rgb_probability_change": 0.10719207674264908
+    }
+  ],
+  "macro_f1": 1.0,
+  "macro_balanced_accuracy": 1.0,
+  "note": "Whole held-out training-scene episodes; sparse RGB annotations only. Original base previously saw their action demonstrations. Zero-RGB is an input ablation, not proof of visual grounding or a trained joint-only baseline."
+}

@@ -1,0 +1,110 @@
+{
+  "experiment": "gt_pose_20261202",
+  "kind": "privileged simulator ground-truth input diagnostic",
+  "question": "Does explicit current object/goal geometry improve control after matched additional training?",
+  "baseline": "original smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "arms": {
+    "control": "gate0; identical new projection remains zero",
+    "candidate": "gate1; learned21-to16 projection, zero initialization; mask unsupported tasks"
+  },
+  "feature_schema_file": "feature_schema.json",
+  "schema_sha256": "8199a461586b069be0073c203b303d41f6d532a1af3b944ce9c331483d0ad768",
+  "input": "RGB3 + normalizedq16 + task language + GT21 projected16 appended after q normalization",
+  "feature_sources": "Original training pre-action success_state.jsonl; live env.success.snapshot during evaluation",
+  "forbidden_input_fields": [
+    "success labels",
+    "oracle phase",
+    "contact labels",
+    "future frame",
+    "scene seed",
+    "episode-relative clock"
+  ],
+  "training": {
+    "additional_steps_each": 5000,
+    "batch_size": 16,
+    "seed": 1000,
+    "train_episodes": 450,
+    "held_out_episodes": 50,
+    "gt_train_episodes": 135,
+    "gt_held_out_episodes": 15,
+    "policy_lr": 1e-05,
+    "projection_lr": 0.0001,
+    "lr_warmup_steps": 200,
+    "lr_final_ratio": 0.1,
+    "optimizer": "AdamW",
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "weight_decay": 1e-10,
+    "grad_clip": 10,
+    "frozen": "Original VLM encoder, unchanged from baseline",
+    "trainable": "Original action expert and state/action/time projections plus new GT projection",
+    "auxiliary_loss": false,
+    "base_loss": "Unmodified course implementation including existing padding behavior",
+    "checkpoint_selection": "last fixed step; no result-based selection"
+  },
+  "split": "Local episode45..49 per task held out from additionalupdates. Original25k model previously saw all500episodes.",
+  "evaluation": {
+    "tasks": [
+      "T1",
+      "T3",
+      "T7"
+    ],
+    "episodes_per_task_each_arm": 25,
+    "seeds": [
+      100000,
+      100001,
+      100002,
+      100003,
+      100004,
+      100005,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100011,
+      100012,
+      100013,
+      100014,
+      100015,
+      100016,
+      100017,
+      100018,
+      100019,
+      100020,
+      100021,
+      100022,
+      100023,
+      100024
+    ],
+    "total_episodes": 150,
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "control_hz": 15,
+    "environment_cameras_success_horizons": "unchanged course protocol"
+  },
+  "report": "vla/reports/failure_analysis_20261127/failure_analysis.html",
+  "limitations": [
+    "GT privileged-input result, not RGB-only performance or confirmed officialsubmission permission",
+    "One trainingseed and public evaluation seeds already inspected in previousdiagnostics",
+    "Pilot covers threeproblem tasks; remainingseven usezero GT and zero context",
+    "GT affects selected actions at50-step replans, not everycontroltick",
+    "No improvement cannot exclude perception as contributor; feature design/training/conditioning also matter"
+  ],
+  "resources": {
+    "compute_process_vram_mib_cap": 16384,
+    "disk_reserve_gib": 5,
+    "checkpoints": "Finalonly, no optimizerstates"
+  },
+  "source_integrity": "Frozen hashes checked before/aftereachstage; originaldataset/checkpoint untouched",
+  "pipeline": [
+    "train control",
+    "train candidate",
+    "evalcontrol T1 T3 T7",
+    "evalcandidate T1 T3 T7",
+    "pairedanalysis and appendHTML"
+  ]
+}

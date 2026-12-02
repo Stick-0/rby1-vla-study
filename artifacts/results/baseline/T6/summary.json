@@ -1,0 +1,18 @@
+{
+  "task": "T6",
+  "instruction": "Turn on the stove.",
+  "policy_path": "/home/jm/vla_lab_runs/smolvla_t1_t10/checkpoints/last/pretrained_model",
+  "episodes": 50,
+  "successes": 49,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 428,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 9.8,
+  "videos": {
+    "success": "T6_success_seed100000.mp4",
+    "failure": "T6_failure_seed100001.mp4"
+  }
+}

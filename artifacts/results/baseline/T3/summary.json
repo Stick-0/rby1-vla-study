@@ -1,0 +1,18 @@
+{
+  "task": "T3",
+  "instruction": "Pick up the ketchup, and put it in the basket.",
+  "policy_path": "/home/jm/vla_lab_runs/smolvla_t1_t10/checkpoints/last/pretrained_model",
+  "episodes": 50,
+  "successes": 12,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 760,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 58.9,
+  "videos": {
+    "success": "T3_success_seed100009.mp4",
+    "failure": "T3_failure_seed100000.mp4"
+  }
+}

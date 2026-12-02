@@ -1,0 +1,38 @@
+{
+  "status": "cancellation_requested",
+  "requested_at": "2026-11-30T12:54:47+09:00",
+  "reason": "User discarded the recovery-only fine-tuning experiment and explicitly requested stopping its evaluation.",
+  "scope": "recovery_only_finetune_20261130_and_its_evaluation",
+  "files_deleted": false,
+  "experiment_disposition": "discarded",
+  "resume_allowed": false,
+  "evaluated_at_request": 103,
+  "successes_at_request": 7,
+  "supervisor_pid": 1266766,
+  "owned_processes_at_request": [
+    {
+      "pid": 1278812,
+      "pgrp": 1278812,
+      "session": 1278812,
+      "start_ticks": 41891228
+    },
+    {
+      "pid": 1278813,
+      "pgrp": 1278812,
+      "session": 1278812,
+      "start_ticks": 41891228
+    },
+    {
+      "pid": 1278814,
+      "pgrp": 1278812,
+      "session": 1278812,
+      "start_ticks": 41891228
+    },
+    {
+      "pid": 1278815,
+      "pgrp": 1278812,
+      "session": 1278812,
+      "start_ticks": 41891228
+    }
+  ]
+}

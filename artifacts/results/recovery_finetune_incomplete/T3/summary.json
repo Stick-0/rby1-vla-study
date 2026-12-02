@@ -1,0 +1,23 @@
+{
+  "task": "T3",
+  "instruction": "Pick up the ketchup, and put it in the basket.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_recovery_only_finetune_20261130/checkpoints/005000/pretrained_model",
+  "episodes": 25,
+  "successes": 0,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 760,
+  "seeds": [
+    200000,
+    200024
+  ],
+  "wall_minutes": 40.2,
+  "videos": {
+    "success": null,
+    "failure": "T3_failure_seed200000.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 400,
+  "select_action_wall_seconds": 123.535573
+}

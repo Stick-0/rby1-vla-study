@@ -1,0 +1,115 @@
+{
+  "status": "complete",
+  "pid": 1210775,
+  "started_at": "2026-11-29T21:32:09+09:00",
+  "resumed_at": null,
+  "updated_at": "2026-11-30T05:17:45+09:00",
+  "output_directory": "/home/jm/robot_sim/vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129",
+  "target_episodes": 250,
+  "evaluated": 250,
+  "successes": 101,
+  "n_action_steps": 50,
+  "chunk_size": 50,
+  "episodes_per_task": 25,
+  "seed_start": 200000,
+  "seed_end": 200024,
+  "heldout_seed_disjoint": true,
+  "current_task": null,
+  "task_pid": null,
+  "gpu_limit_mib": 16384,
+  "tasks": {
+    "T1": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 4,
+      "last_seed": 200024
+    },
+    "T2": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 8,
+      "last_seed": 200024
+    },
+    "T3": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 2,
+      "last_seed": 200024
+    },
+    "T4": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 11,
+      "last_seed": 200024
+    },
+    "T5": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 22,
+      "last_seed": 200024
+    },
+    "T6": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 25,
+      "last_seed": 200024
+    },
+    "T7": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 3,
+      "last_seed": 200024
+    },
+    "T8": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 18,
+      "last_seed": 200024
+    },
+    "T9": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 4,
+      "last_seed": 200024
+    },
+    "T10": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 4,
+      "last_seed": 200024
+    }
+  },
+  "gpu_peak_mib": 7604,
+  "free_disk_gib": 36.855995178222656,
+  "owned_processes": [
+    {
+      "pid": 1250116,
+      "pgrp": 1250116,
+      "session": 1250116,
+      "start_ticks": 38731710
+    },
+    {
+      "pid": 1250117,
+      "pgrp": 1250116,
+      "session": 1250116,
+      "start_ticks": 38731710
+    },
+    {
+      "pid": 1250118,
+      "pgrp": 1250116,
+      "session": 1250116,
+      "start_ticks": 38731710
+    },
+    {
+      "pid": 1250119,
+      "pgrp": 1250116,
+      "session": 1250116,
+      "start_ticks": 38731710
+    }
+  ],
+  "gpu_processes": [],
+  "child_alive": false,
+  "finished_at": "2026-11-30T05:17:45+09:00",
+  "evaluation_finished_at": "2026-11-30T05:17:45+09:00",
+  "macro_average": 0.404
+}

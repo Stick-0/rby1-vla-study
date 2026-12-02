@@ -1,0 +1,18 @@
+{
+  "task": "T2",
+  "instruction": "Pick the akita black bowl on the cookies box and place it on the plate.",
+  "policy_path": "/home/jm/vla_lab_runs/smolvla_t1_t10/checkpoints/last/pretrained_model",
+  "episodes": 50,
+  "successes": 24,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 528,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 50.6,
+  "videos": {
+    "success": "T2_success_seed100000.mp4",
+    "failure": "T2_failure_seed100001.mp4"
+  }
+}

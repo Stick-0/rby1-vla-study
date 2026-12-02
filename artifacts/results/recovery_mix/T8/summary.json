@@ -1,0 +1,23 @@
+{
+  "task": "T8",
+  "instruction": "Stack the black bowl in the middle on the black bowl at the back.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_failure_recovery_t1_t10_20261129/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 18,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 594,
+  "seeds": [
+    200000,
+    200024
+  ],
+  "wall_minutes": 13.4,
+  "videos": {
+    "success": "T8_success_seed200003.mp4",
+    "failure": "T8_failure_seed200000.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 192,
+  "select_action_wall_seconds": 62.00613900000001
+}

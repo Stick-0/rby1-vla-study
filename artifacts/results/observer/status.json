@@ -1,0 +1,371 @@
+{
+  "status": "complete",
+  "finished_at": "2026-12-01T22:58:01+09:00",
+  "completed_stages": [
+    {
+      "stage": "warmup",
+      "status": "PASS",
+      "finished_at": "2026-12-01T18:40:28+09:00",
+      "elapsed_seconds": 100.8547921020072,
+      "peak_gpu_mib": 1226,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/vla/train_state_observer.py",
+        "--mode",
+        "warmup",
+        "--run",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201"
+      ],
+      "log_sha256": "6d42c9ecb4ad7a4b63d5d557f827cbf4a185ae90815a2fbdc82832c0eb8a4ccb"
+    },
+    {
+      "stage": "control",
+      "status": "PASS",
+      "finished_at": "2026-12-01T19:11:36+09:00",
+      "elapsed_seconds": 1868.040311359102,
+      "peak_gpu_mib": 6810,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/vla/train_state_observer.py",
+        "--mode",
+        "control",
+        "--run",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201"
+      ],
+      "log_sha256": "03f4c974c83d36d55838b1ef55ec191cc50acdd08015fc14363f0db799850673"
+    },
+    {
+      "stage": "candidate",
+      "status": "PASS",
+      "finished_at": "2026-12-01T19:42:35+09:00",
+      "elapsed_seconds": 1858.138488754048,
+      "peak_gpu_mib": 6810,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/vla/train_state_observer.py",
+        "--mode",
+        "candidate",
+        "--run",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201"
+      ],
+      "log_sha256": "a6b6ea34718ebb9fe66818d5a38ec9c94fd52cb5ffbb9d9c0557f1757e135672"
+    },
+    {
+      "stage": "control_T1",
+      "status": "PASS",
+      "finished_at": "2026-12-01T20:01:19+09:00",
+      "elapsed_seconds": 1124.1716166809201,
+      "peak_gpu_mib": 5216,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_observer.py",
+        "--policy-path",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/control/pretrained_model",
+        "--task",
+        "T1",
+        "--episodes",
+        "25",
+        "--output",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/control/eval"
+      ],
+      "log_sha256": "bd9a25483885254edca4cd74117a19219fae7b824760f366db31c79d8745ece6"
+    },
+    {
+      "stage": "control_T3",
+      "status": "PASS",
+      "finished_at": "2026-12-01T20:30:16+09:00",
+      "elapsed_seconds": 1736.1833036509342,
+      "peak_gpu_mib": 5472,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_observer.py",
+        "--policy-path",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/control/pretrained_model",
+        "--task",
+        "T3",
+        "--episodes",
+        "25",
+        "--output",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/control/eval"
+      ],
+      "log_sha256": "e7bd4532ea81d1b89108e1bd203d99c6c75ba41936b83c1eac88b9845acbeef4"
+    },
+    {
+      "stage": "control_T7",
+      "status": "PASS",
+      "finished_at": "2026-12-01T21:20:57+09:00",
+      "elapsed_seconds": 3040.540473997942,
+      "peak_gpu_mib": 5390,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_observer.py",
+        "--policy-path",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/control/pretrained_model",
+        "--task",
+        "T7",
+        "--episodes",
+        "25",
+        "--output",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/control/eval"
+      ],
+      "log_sha256": "a52671d6b8b0d677af037e82628e56dbde6345da2667c4ae8e55e9f593070b34"
+    },
+    {
+      "stage": "candidate_T1",
+      "status": "PASS",
+      "finished_at": "2026-12-01T21:35:31+09:00",
+      "elapsed_seconds": 873.4061894110637,
+      "peak_gpu_mib": 5275,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_observer.py",
+        "--policy-path",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/candidate/pretrained_model",
+        "--task",
+        "T1",
+        "--episodes",
+        "25",
+        "--output",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/candidate/eval"
+      ],
+      "log_sha256": "ce01702bdb7c3281e15cf51b827081c11ebc330d6926c625efcf6a5d4b3e1b0a"
+    },
+    {
+      "stage": "candidate_T3",
+      "status": "PASS",
+      "finished_at": "2026-12-01T22:08:58+09:00",
+      "elapsed_seconds": 2007.1134572819574,
+      "peak_gpu_mib": 5611,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_observer.py",
+        "--policy-path",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/candidate/pretrained_model",
+        "--task",
+        "T3",
+        "--episodes",
+        "25",
+        "--output",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/candidate/eval"
+      ],
+      "log_sha256": "9ef9fa373b64df46c0494d26263091b510cd094c5130d77455bfce177f701494"
+    },
+    {
+      "stage": "candidate_T7",
+      "status": "PASS",
+      "finished_at": "2026-12-01T22:57:49+09:00",
+      "elapsed_seconds": 2930.3295658458956,
+      "peak_gpu_mib": 5449,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_observer.py",
+        "--policy-path",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/candidate/pretrained_model",
+        "--task",
+        "T7",
+        "--episodes",
+        "25",
+        "--output",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/candidate/eval"
+      ],
+      "log_sha256": "7ae5aad682379f871b929454ff192696a3cedcee2552c9e408b2d4b1a2679025"
+    },
+    {
+      "stage": "analysis",
+      "status": "PASS",
+      "finished_at": "2026-12-01T22:58:00+09:00",
+      "elapsed_seconds": 10.529507632018067,
+      "peak_gpu_mib": 0,
+      "command": [
+        "/bin/bash",
+        "--noprofile",
+        "--norc",
+        "-c",
+        "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && shift 3 && exec ./run_python.sh \"$@\"",
+        "state-observer",
+        "/home/jm/robot_sim/vla/activate.sh",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer",
+        "/home/jm/robot_sim",
+        "/home/jm/robot_sim/vla/analyze_state_observer.py",
+        "--control-dir",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/control/eval",
+        "--candidate-dir",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/candidate/eval",
+        "--output-dir",
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/analysis",
+        "--baseline-dir",
+        "/home/jm/robot_sim/vla/runs/eval_smolvla_t1_t10",
+        "--append-report",
+        "/home/jm/robot_sim/vla/reports/failure_analysis_20261127/failure_analysis.html"
+      ],
+      "log_sha256": "7e9a618b53e2f82ead2dcd857a2fb178742157682e6bb9f04667de095a520193"
+    }
+  ],
+  "owned_processes": [],
+  "report": "/home/jm/robot_sim/vla/runs/state_observer_20261201/analysis/report.html",
+  "training": {
+    "observer_warmup": {
+      "status": "PASS",
+      "targets": [
+        {
+          "target": "left_object_held_visual",
+          "count": 120,
+          "positive": 49,
+          "negative": 71,
+          "accuracy": 1.0,
+          "recall": 1.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 1.0,
+          "f1": 1.0,
+          "brier": 5.252097139418765e-07,
+          "zero_rgb_accuracy": 0.975,
+          "zero_rgb_probability_change": 0.07006803900003433
+        },
+        {
+          "target": "placement_completed_visual",
+          "count": 71,
+          "positive": 42,
+          "negative": 29,
+          "accuracy": 1.0,
+          "recall": 1.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 1.0,
+          "f1": 1.0,
+          "brier": 1.3500279010258964e-06,
+          "zero_rgb_accuracy": 0.9859154929577465,
+          "zero_rgb_probability_change": 0.12208715826272964
+        }
+      ],
+      "macro_f1": 1.0,
+      "macro_balanced_accuracy": 1.0,
+      "note": "Whole held-out training-scene episodes; sparse RGB annotations only. Original base previously saw their action demonstrations. Zero-RGB is an input ablation, not proof of visual grounding or a trained joint-only baseline.",
+      "warmup_steps": 1000,
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "elapsed_seconds": 8.021876159007661,
+      "config": {
+        "target_names": [
+          "left_object_held_visual",
+          "placement_completed_visual"
+        ],
+        "conditioning_gate": 0,
+        "aux_loss_weight": 0.1,
+        "history_lags": [
+          -10,
+          -5,
+          0
+        ],
+        "image_size": 96,
+        "visual_dim": 32,
+        "hidden_dim": 64,
+        "state_dim": 16,
+        "conditioning_dim": 16,
+        "positive_weights": [
+          1.4325202703475952,
+          0.7073643207550049
+        ],
+        "architecture_version": 1
+      }
+    },
+    "control": {
+      "status": "complete",
+      "steps": 5000,
+      "checkpoint": "/home/jm/robot_sim/vla/runs/state_observer_20261201/control/pretrained_model",
+      "model_sha256": "30501b27210c9faf52cc88a40b66fe07c316cb43d875a2110e9291cd64cb5324",
+      "observer_sha256": "271d1e25bdc428e74b25bfc4ac85674d38f27d2e8e01e663dc691319f49a6978",
+      "finished_at": "2026-12-01T19:11:29+09:00"
+    },
+    "candidate": {
+      "status": "complete",
+      "steps": 5000,
+      "checkpoint": "/home/jm/robot_sim/vla/runs/state_observer_20261201/candidate/pretrained_model",
+      "model_sha256": "0ad2f135b1c82ed2cc9492adcd79870f5b86dac5111fdb006548beb23e187816",
+      "observer_sha256": "82d42c8fe85888c4b54f749da5805e843c3e9c30acbadb3e8080eedb6d9ab452",
+      "finished_at": "2026-12-01T19:42:29+09:00"
+    }
+  },
+  "evaluation": {
+    "control": {
+      "evaluated": 75,
+      "successes": 28,
+      "target": 75
+    },
+    "candidate": {
+      "evaluated": 75,
+      "successes": 33,
+      "target": 75
+    }
+  }
+}

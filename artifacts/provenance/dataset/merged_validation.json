@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "root": "/home/jm/robot_sim/vla/datasets/vla_lab/merged/RBY1-T1-T10-Oracle",
+  "episodes": 500,
+  "frames": 188315,
+  "tasks": 10,
+  "fps": 15,
+  "numeric_arrays_exact_to_sources": true,
+  "episode_indices_and_task_mapping_match": true,
+  "video_references_and_durations_valid": true,
+  "sampled_video_images": 180,
+  "max_sampled_video_mse": 0.0,
+  "sources": [
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T1/oracle",
+      "episodes": 50,
+      "frames": 13145
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T2/oracle",
+      "episodes": 50,
+      "frames": 12715
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T3/oracle",
+      "episodes": 50,
+      "frames": 17028
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T4/oracle",
+      "episodes": 50,
+      "frames": 12900
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T5/oracle",
+      "episodes": 50,
+      "frames": 20300
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T6/oracle",
+      "episodes": 50,
+      "frames": 10700
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T7/oracle",
+      "episodes": 50,
+      "frames": 30956
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T8/oracle",
+      "episodes": 50,
+      "frames": 14123
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T9/oracle",
+      "episodes": 50,
+      "frames": 25352
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T10/oracle",
+      "episodes": 50,
+      "frames": 31096
+    }
+  ],
+  "verified_before_publication_at": "/home/jm/robot_sim/vla/datasets/vla_lab/merged/RBY1-T1-T10-Oracle.building"
+}

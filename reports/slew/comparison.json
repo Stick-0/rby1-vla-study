@@ -1,0 +1,4364 @@
+{
+  "schema": "joint-target-slew-paired-comparison-v1",
+  "status": "PASS",
+  "created_at": "2026-11-30T20:55:32+09:00",
+  "run_dir": "/home/jm/robot_sim/vla/runs/eval_smolvla_joint_slew08_action50_T1_T3_T7_n25_20261130",
+  "baseline_dir": "/home/jm/robot_sim/vla/runs/eval_smolvla_t1_t10",
+  "policy": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "model_sha256": "8f6df521bb3292dacdbfb41a9260f24f12f353362666b5c550cbce6851f56812",
+  "tasks": [
+    {
+      "task": "T1",
+      "horizon_steps": 542,
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 18,
+        "candidate_successes": 21,
+        "baseline_rate": 0.72,
+        "candidate_rate": 0.84,
+        "rate_difference_pp": 12.0,
+        "baseline_ci95": [
+          0.5061231781937445,
+          0.8792833114959333
+        ],
+        "candidate_ci95": [
+          0.6391715455407279,
+          0.9546205476282904
+        ],
+        "both_success": 17,
+        "both_failure": 3,
+        "failure_to_success": 4,
+        "success_to_failure": 1,
+        "mcnemar_exact_two_sided_p": 0.375,
+        "discordant_pairs": 5
+      },
+      "baseline": {
+        "episodes": 25,
+        "successes": 18,
+        "steps": {
+          "count": 25,
+          "median": 264.0,
+          "p95": 542.0,
+          "maximum": 542.0
+        },
+        "wall_seconds": {
+          "count": 25,
+          "median": 28.0,
+          "p95": 63.279999999999994,
+          "maximum": 82.0
+        },
+        "total_wall_seconds": 886.8,
+        "total_sim_seconds": 567.17,
+        "total_actions": 8490,
+        "max_lift_m": {
+          "count": 25,
+          "median": 0.14570000000000005,
+          "p95": 0.16214000000000006,
+          "maximum": 0.1665000000000001
+        },
+        "lift_below_3cm_count": 4,
+        "failure_stage_counts": {
+          "grasp": 4,
+          "transport": 2,
+          "place": 1
+        },
+        "raw_target_jumps_rad": {
+          "all": {
+            "count": 8465,
+            "median": 0.017773747444152832,
+            "p95": 0.07340226173400874,
+            "maximum": 0.20855998992919922,
+            "threshold": 0.053333533333333336,
+            "above_count": 1203,
+            "above_fraction": 0.14211458948611932
+          },
+          "boundary": {
+            "count": 160,
+            "median": 0.03593572974205017,
+            "p95": 0.09097477793693536,
+            "maximum": 0.20855998992919922,
+            "threshold": 0.053333533333333336,
+            "above_count": 39,
+            "above_fraction": 0.24375
+          },
+          "within_chunk": {
+            "count": 8305,
+            "median": 0.017443537712097168,
+            "p95": 0.07316231727600096,
+            "maximum": 0.14817243814468384,
+            "threshold": 0.053333533333333336,
+            "above_count": 1164,
+            "above_fraction": 0.14015653220951235
+          }
+        }
+      },
+      "candidate": {
+        "episodes": 25,
+        "successes": 21,
+        "steps": {
+          "count": 25,
+          "median": 263.0,
+          "p95": 542.0,
+          "maximum": 542.0
+        },
+        "wall_seconds": {
+          "count": 25,
+          "median": 23.9,
+          "p95": 65.35999999999999,
+          "maximum": 67.1
+        },
+        "total_wall_seconds": 752.0999999999999,
+        "total_sim_seconds": 510.84999999999997,
+        "total_actions": 7642,
+        "max_lift_m": {
+          "count": 25,
+          "median": 0.14090000000000003,
+          "p95": 0.1596200000000001,
+          "maximum": 0.17370000000000008
+        },
+        "lift_below_3cm_count": 3,
+        "failure_stage_counts": {
+          "grasp": 3,
+          "transport": 1
+        },
+        "raw_target_jumps_rad": {
+          "all": {
+            "count": 7617,
+            "median": 0.018921256065368652,
+            "p95": 0.07459268569946288,
+            "maximum": 0.1635340452194214,
+            "threshold": 0.053333533333333336,
+            "above_count": 1190,
+            "above_fraction": 0.15622948667454378
+          },
+          "boundary": {
+            "count": 145,
+            "median": 0.03608071804046631,
+            "p95": 0.07418537139892578,
+            "maximum": 0.10901927947998047,
+            "threshold": 0.053333533333333336,
+            "above_count": 31,
+            "above_fraction": 0.21379310344827587
+          },
+          "within_chunk": {
+            "count": 7472,
+            "median": 0.018619835376739502,
+            "p95": 0.07459712624549865,
+            "maximum": 0.1635340452194214,
+            "threshold": 0.053333533333333336,
+            "above_count": 1159,
+            "above_fraction": 0.15511241970021414
+          }
+        },
+        "applied_target_jumps_rad": {
+          "all": {
+            "count": 7617,
+            "median": 0.01904129981994629,
+            "p95": 0.053333333333333344,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          },
+          "boundary": {
+            "count": 145,
+            "median": 0.03608071804046631,
+            "p95": 0.053333333333333344,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          },
+          "within_chunk": {
+            "count": 7472,
+            "median": 0.01873403787612915,
+            "p95": 0.053333333333333344,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          }
+        },
+        "raw_request_from_previous_target_rad": {
+          "count": 7642,
+          "median": 0.019356220960617065,
+          "p95": 0.12846666401624682,
+          "maximum": 0.2773566349347433,
+          "threshold": 0.053333533333333336,
+          "above_count": 1564,
+          "above_fraction": 0.2046584663700602
+        },
+        "applied_step_from_previous_target_rad": {
+          "count": 7642,
+          "median": 0.019111931324005127,
+          "p95": 0.053333333333333344,
+          "maximum": 0.053333333333333344,
+          "threshold": 0.053333533333333336,
+          "above_count": 0,
+          "above_fraction": 0.0
+        },
+        "slew_limited_steps": 1564,
+        "joint_limit_clipped_steps": 640,
+        "failures_never_reached_raw_predicate": 4,
+        "tracking_observation_episodes": 25,
+        "previous_target_minus_measured_pre_action_rad": {
+          "count": 7642,
+          "median": 0.004299908876419067,
+          "p95": 0.01286558628082215,
+          "maximum": 0.018016240199406952
+        },
+        "new_target_minus_measured_pre_action_rad": {
+          "count": 7642,
+          "median": 0.020739227533340454,
+          "p95": 0.06610783076286275,
+          "maximum": 0.06651160160700331
+        }
+      },
+      "pairs": [
+        {
+          "seed": 100000,
+          "baseline": {
+            "task": "T1",
+            "seed": 100000,
+            "success": true,
+            "steps": 260,
+            "actions": 259,
+            "wall_seconds": 28.4,
+            "sim_seconds": 17.33,
+            "max_lift_m": 0.14380000000000004,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100000,
+            "success": true,
+            "steps": 262,
+            "actions": 261,
+            "wall_seconds": 32.3,
+            "sim_seconds": 17.47,
+            "max_lift_m": 0.15550000000000008,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 261,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 62,
+              "joint_limit_clipped_steps": 36,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100001,
+          "baseline": {
+            "task": "T1",
+            "seed": 100001,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 63.5,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.018100000000000005,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.018 m, pushed 0.07 m)"
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100001,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 66.1,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.016800000000000037,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.017 m, pushed 0.03 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 542,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 69,
+              "joint_limit_clipped_steps": 3,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100002,
+          "baseline": {
+            "task": "T1",
+            "seed": 100002,
+            "success": true,
+            "steps": 265,
+            "actions": 264,
+            "wall_seconds": 20.3,
+            "sim_seconds": 17.67,
+            "max_lift_m": 0.12220000000000009,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100002,
+            "success": true,
+            "steps": 264,
+            "actions": 263,
+            "wall_seconds": 20.8,
+            "sim_seconds": 17.6,
+            "max_lift_m": 0.11840000000000006,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 263,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 59,
+              "joint_limit_clipped_steps": 15,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100003,
+          "baseline": {
+            "task": "T1",
+            "seed": 100003,
+            "success": true,
+            "steps": 260,
+            "actions": 259,
+            "wall_seconds": 24.3,
+            "sim_seconds": 17.33,
+            "max_lift_m": 0.1423000000000001,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100003,
+            "success": true,
+            "steps": 258,
+            "actions": 257,
+            "wall_seconds": 22.4,
+            "sim_seconds": 17.2,
+            "max_lift_m": 0.14450000000000007,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 257,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 61,
+              "joint_limit_clipped_steps": 22,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100004,
+          "baseline": {
+            "task": "T1",
+            "seed": 100004,
+            "success": true,
+            "steps": 261,
+            "actions": 260,
+            "wall_seconds": 22.9,
+            "sim_seconds": 17.4,
+            "max_lift_m": 0.14570000000000005,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100004,
+            "success": true,
+            "steps": 263,
+            "actions": 262,
+            "wall_seconds": 29.4,
+            "sim_seconds": 17.53,
+            "max_lift_m": 0.17370000000000008,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 262,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 74,
+              "joint_limit_clipped_steps": 41,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100005,
+          "baseline": {
+            "task": "T1",
+            "seed": 100005,
+            "success": true,
+            "steps": 262,
+            "actions": 261,
+            "wall_seconds": 31.2,
+            "sim_seconds": 17.47,
+            "max_lift_m": 0.15910000000000002,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100005,
+            "success": true,
+            "steps": 263,
+            "actions": 262,
+            "wall_seconds": 29.2,
+            "sim_seconds": 17.53,
+            "max_lift_m": 0.15650000000000008,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 262,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 59,
+              "joint_limit_clipped_steps": 34,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100006,
+          "baseline": {
+            "task": "T1",
+            "seed": 100006,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 51.2,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.08410000000000006,
+            "lift_below_3cm": false,
+            "failure_stage": "transport",
+            "failure_reason": "bowl: lifted but ends 0.271 m from the goal"
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100006,
+            "success": true,
+            "steps": 261,
+            "actions": 260,
+            "wall_seconds": 23.9,
+            "sim_seconds": 17.4,
+            "max_lift_m": 0.14090000000000003,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 260,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 61,
+              "joint_limit_clipped_steps": 33,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100007,
+          "baseline": {
+            "task": "T1",
+            "seed": 100007,
+            "success": true,
+            "steps": 269,
+            "actions": 268,
+            "wall_seconds": 28.0,
+            "sim_seconds": 17.93,
+            "max_lift_m": 0.15700000000000003,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100007,
+            "success": true,
+            "steps": 268,
+            "actions": 267,
+            "wall_seconds": 23.1,
+            "sim_seconds": 17.87,
+            "max_lift_m": 0.1553,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 267,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 61,
+              "joint_limit_clipped_steps": 33,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100008,
+          "baseline": {
+            "task": "T1",
+            "seed": 100008,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 62.4,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.01660000000000006,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.017 m, pushed 0.04 m)"
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100008,
+            "success": true,
+            "steps": 269,
+            "actions": 268,
+            "wall_seconds": 15.5,
+            "sim_seconds": 17.93,
+            "max_lift_m": 0.0978,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 268,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 59,
+              "joint_limit_clipped_steps": 26,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100009,
+          "baseline": {
+            "task": "T1",
+            "seed": 100009,
+            "success": true,
+            "steps": 254,
+            "actions": 253,
+            "wall_seconds": 22.5,
+            "sim_seconds": 16.93,
+            "max_lift_m": 0.14650000000000007,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100009,
+            "success": true,
+            "steps": 253,
+            "actions": 252,
+            "wall_seconds": 19.7,
+            "sim_seconds": 16.87,
+            "max_lift_m": 0.13440000000000007,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 252,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 66,
+              "joint_limit_clipped_steps": 24,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100010,
+          "baseline": {
+            "task": "T1",
+            "seed": 100010,
+            "success": true,
+            "steps": 264,
+            "actions": 263,
+            "wall_seconds": 18.7,
+            "sim_seconds": 17.6,
+            "max_lift_m": 0.11240000000000006,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100010,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 67.1,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.016800000000000037,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.017 m, pushed 0.04 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 542,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 65,
+              "joint_limit_clipped_steps": 31,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100011,
+          "baseline": {
+            "task": "T1",
+            "seed": 100011,
+            "success": true,
+            "steps": 264,
+            "actions": 263,
+            "wall_seconds": 32.5,
+            "sim_seconds": 17.6,
+            "max_lift_m": 0.15990000000000004,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100011,
+            "success": true,
+            "steps": 254,
+            "actions": 253,
+            "wall_seconds": 23.5,
+            "sim_seconds": 16.93,
+            "max_lift_m": 0.1291,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 253,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 68,
+              "joint_limit_clipped_steps": 34,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100012,
+          "baseline": {
+            "task": "T1",
+            "seed": 100012,
+            "success": true,
+            "steps": 268,
+            "actions": 267,
+            "wall_seconds": 29.0,
+            "sim_seconds": 17.87,
+            "max_lift_m": 0.15580000000000005,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100012,
+            "success": true,
+            "steps": 267,
+            "actions": 266,
+            "wall_seconds": 22.5,
+            "sim_seconds": 17.8,
+            "max_lift_m": 0.15300000000000002,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 266,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 62,
+              "joint_limit_clipped_steps": 21,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100013,
+          "baseline": {
+            "task": "T1",
+            "seed": 100013,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 59.7,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.01440000000000008,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.014 m)"
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100013,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 56.1,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.04380000000000006,
+            "lift_below_3cm": false,
+            "failure_stage": "transport",
+            "failure_reason": "bowl: lifted but ends 0.259 m from the goal",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 542,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 63,
+              "joint_limit_clipped_steps": 30,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100014,
+          "baseline": {
+            "task": "T1",
+            "seed": 100014,
+            "success": true,
+            "steps": 264,
+            "actions": 263,
+            "wall_seconds": 22.7,
+            "sim_seconds": 17.6,
+            "max_lift_m": 0.13850000000000007,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100014,
+            "success": true,
+            "steps": 262,
+            "actions": 261,
+            "wall_seconds": 17.9,
+            "sim_seconds": 17.47,
+            "max_lift_m": 0.12070000000000003,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 261,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 65,
+              "joint_limit_clipped_steps": 23,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100015,
+          "baseline": {
+            "task": "T1",
+            "seed": 100015,
+            "success": true,
+            "steps": 263,
+            "actions": 262,
+            "wall_seconds": 25.4,
+            "sim_seconds": 17.53,
+            "max_lift_m": 0.1471,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100015,
+            "success": true,
+            "steps": 266,
+            "actions": 265,
+            "wall_seconds": 26.0,
+            "sim_seconds": 17.73,
+            "max_lift_m": 0.15480000000000005,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 265,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 69,
+              "joint_limit_clipped_steps": 21,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100016,
+          "baseline": {
+            "task": "T1",
+            "seed": 100016,
+            "success": true,
+            "steps": 261,
+            "actions": 260,
+            "wall_seconds": 21.5,
+            "sim_seconds": 17.4,
+            "max_lift_m": 0.16270000000000007,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100016,
+            "success": true,
+            "steps": 260,
+            "actions": 259,
+            "wall_seconds": 21.1,
+            "sim_seconds": 17.33,
+            "max_lift_m": 0.15100000000000002,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 259,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 59,
+              "joint_limit_clipped_steps": 42,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100017,
+          "baseline": {
+            "task": "T1",
+            "seed": 100017,
+            "success": true,
+            "steps": 261,
+            "actions": 260,
+            "wall_seconds": 24.9,
+            "sim_seconds": 17.4,
+            "max_lift_m": 0.14950000000000008,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100017,
+            "success": true,
+            "steps": 262,
+            "actions": 261,
+            "wall_seconds": 23.9,
+            "sim_seconds": 17.47,
+            "max_lift_m": 0.13560000000000005,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 261,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 55,
+              "joint_limit_clipped_steps": 12,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100018,
+          "baseline": {
+            "task": "T1",
+            "seed": 100018,
+            "success": true,
+            "steps": 253,
+            "actions": 252,
+            "wall_seconds": 27.4,
+            "sim_seconds": 16.87,
+            "max_lift_m": 0.1513,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100018,
+            "success": true,
+            "steps": 252,
+            "actions": 251,
+            "wall_seconds": 30.8,
+            "sim_seconds": 16.8,
+            "max_lift_m": 0.14540000000000008,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 251,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 64,
+              "joint_limit_clipped_steps": 15,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100019,
+          "baseline": {
+            "task": "T1",
+            "seed": 100019,
+            "success": true,
+            "steps": 268,
+            "actions": 267,
+            "wall_seconds": 29.1,
+            "sim_seconds": 17.87,
+            "max_lift_m": 0.15070000000000006,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100019,
+            "success": true,
+            "steps": 268,
+            "actions": 267,
+            "wall_seconds": 30.1,
+            "sim_seconds": 17.87,
+            "max_lift_m": 0.15260000000000007,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 267,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 63,
+              "joint_limit_clipped_steps": 47,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100020,
+          "baseline": {
+            "task": "T1",
+            "seed": 100020,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 45.7,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.09120000000000006,
+            "lift_below_3cm": false,
+            "failure_stage": "place",
+            "failure_reason": "bowl: 0.070 m from the goal (needs < 0.065)"
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100020,
+            "success": true,
+            "steps": 260,
+            "actions": 259,
+            "wall_seconds": 19.3,
+            "sim_seconds": 17.33,
+            "max_lift_m": 0.13280000000000003,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 259,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 62,
+              "joint_limit_clipped_steps": 15,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100021,
+          "baseline": {
+            "task": "T1",
+            "seed": 100021,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 60.7,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.014600000000000057,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.015 m)"
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100021,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 62.4,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.015000000000000013,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.015 m, pushed 0.03 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 542,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 61,
+              "joint_limit_clipped_steps": 3,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100022,
+          "baseline": {
+            "task": "T1",
+            "seed": 100022,
+            "success": true,
+            "steps": 257,
+            "actions": 256,
+            "wall_seconds": 24.9,
+            "sim_seconds": 17.13,
+            "max_lift_m": 0.15290000000000004,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100022,
+            "success": true,
+            "steps": 258,
+            "actions": 257,
+            "wall_seconds": 23.4,
+            "sim_seconds": 17.2,
+            "max_lift_m": 0.15500000000000003,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 257,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 52,
+              "joint_limit_clipped_steps": 12,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100023,
+          "baseline": {
+            "task": "T1",
+            "seed": 100023,
+            "success": false,
+            "steps": 542,
+            "actions": 542,
+            "wall_seconds": 82.0,
+            "sim_seconds": 36.13,
+            "max_lift_m": 0.036700000000000066,
+            "lift_below_3cm": false,
+            "failure_stage": "transport",
+            "failure_reason": "bowl: lifted but ends 0.326 m from the goal"
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100023,
+            "success": true,
+            "steps": 267,
+            "actions": 266,
+            "wall_seconds": 17.4,
+            "sim_seconds": 17.8,
+            "max_lift_m": 0.12360000000000004,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 266,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 58,
+              "joint_limit_clipped_steps": 29,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100024,
+          "baseline": {
+            "task": "T1",
+            "seed": 100024,
+            "success": true,
+            "steps": 260,
+            "actions": 259,
+            "wall_seconds": 27.9,
+            "sim_seconds": 17.33,
+            "max_lift_m": 0.1665000000000001,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T1",
+            "seed": 100024,
+            "success": true,
+            "steps": 258,
+            "actions": 257,
+            "wall_seconds": 28.2,
+            "sim_seconds": 17.2,
+            "max_lift_m": 0.1604000000000001,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 257,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 67,
+              "joint_limit_clipped_steps": 38,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        }
+      ]
+    },
+    {
+      "task": "T3",
+      "horizon_steps": 760,
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 5,
+        "candidate_successes": 4,
+        "baseline_rate": 0.2,
+        "candidate_rate": 0.16,
+        "rate_difference_pp": -4.0,
+        "baseline_ci95": [
+          0.06831146401248402,
+          0.4070374322786773
+        ],
+        "candidate_ci95": [
+          0.04537945237170958,
+          0.3608284544592721
+        ],
+        "both_success": 4,
+        "both_failure": 20,
+        "failure_to_success": 0,
+        "success_to_failure": 1,
+        "mcnemar_exact_two_sided_p": 1.0,
+        "discordant_pairs": 1
+      },
+      "baseline": {
+        "episodes": 25,
+        "successes": 5,
+        "steps": {
+          "count": 25,
+          "median": 760.0,
+          "p95": 760.0,
+          "maximum": 760.0
+        },
+        "wall_seconds": {
+          "count": 25,
+          "median": 85.5,
+          "p95": 93.26,
+          "maximum": 94.6
+        },
+        "total_wall_seconds": 1835.8000000000002,
+        "total_sim_seconds": 1117.9399999999998,
+        "total_actions": 16763,
+        "max_lift_m": {
+          "count": 25,
+          "median": 0.005400000000000071,
+          "p95": 0.31425999999999993,
+          "maximum": 0.3205000000000001
+        },
+        "lift_below_3cm_count": 18,
+        "failure_stage_counts": {
+          "grasp": 15,
+          "approach": 3,
+          "transport": 2
+        },
+        "raw_target_jumps_rad": {
+          "all": {
+            "count": 16738,
+            "median": 0.014172792434692383,
+            "p95": 0.06673076152801512,
+            "maximum": 0.2982708215713501,
+            "threshold": 0.053333533333333336,
+            "above_count": 1499,
+            "above_fraction": 0.08955669733540447
+          },
+          "boundary": {
+            "count": 328,
+            "median": 0.05742087960243225,
+            "p95": 0.12972483634948728,
+            "maximum": 0.2982708215713501,
+            "threshold": 0.053333533333333336,
+            "above_count": 188,
+            "above_fraction": 0.573170731707317
+          },
+          "within_chunk": {
+            "count": 16410,
+            "median": 0.013922497630119324,
+            "p95": 0.06451432108879086,
+            "maximum": 0.23809337615966797,
+            "threshold": 0.053333533333333336,
+            "above_count": 1311,
+            "above_fraction": 0.07989031078610603
+          }
+        }
+      },
+      "candidate": {
+        "episodes": 25,
+        "successes": 4,
+        "steps": {
+          "count": 25,
+          "median": 760.0,
+          "p95": 760.0,
+          "maximum": 760.0
+        },
+        "wall_seconds": {
+          "count": 25,
+          "median": 86.3,
+          "p95": 93.72,
+          "maximum": 96.6
+        },
+        "total_wall_seconds": 1919.6,
+        "total_sim_seconds": 1155.8799999999997,
+        "total_actions": 17333,
+        "max_lift_m": {
+          "count": 25,
+          "median": 0.005299999999999971,
+          "p95": 0.3178999999999999,
+          "maximum": 0.32189999999999996
+        },
+        "lift_below_3cm_count": 20,
+        "failure_stage_counts": {
+          "grasp": 19,
+          "approach": 1,
+          "transport": 1
+        },
+        "raw_target_jumps_rad": {
+          "all": {
+            "count": 17308,
+            "median": 0.013961434364318848,
+            "p95": 0.06586704924702638,
+            "maximum": 0.29471921920776367,
+            "threshold": 0.053333533333333336,
+            "above_count": 1549,
+            "above_fraction": 0.08949618673445806
+          },
+          "boundary": {
+            "count": 340,
+            "median": 0.05619058012962341,
+            "p95": 0.12538484930992128,
+            "maximum": 0.29471921920776367,
+            "threshold": 0.053333533333333336,
+            "above_count": 189,
+            "above_fraction": 0.5558823529411765
+          },
+          "within_chunk": {
+            "count": 16968,
+            "median": 0.01368856430053711,
+            "p95": 0.06395708620548247,
+            "maximum": 0.24361765384674072,
+            "threshold": 0.053333533333333336,
+            "above_count": 1360,
+            "above_fraction": 0.08015087223008015
+          }
+        },
+        "applied_target_jumps_rad": {
+          "all": {
+            "count": 17308,
+            "median": 0.013967156410217285,
+            "p95": 0.053333333333333344,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          },
+          "boundary": {
+            "count": 340,
+            "median": 0.05333333333333323,
+            "p95": 0.053333333333333344,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          },
+          "within_chunk": {
+            "count": 16968,
+            "median": 0.01369042694568634,
+            "p95": 0.053333333333333344,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          }
+        },
+        "raw_request_from_previous_target_rad": {
+          "count": 17333,
+          "median": 0.014095544815063477,
+          "p95": 0.09484820779164628,
+          "maximum": 0.4080751800537109,
+          "threshold": 0.053333533333333336,
+          "above_count": 2118,
+          "above_fraction": 0.12219465758956903
+        },
+        "applied_step_from_previous_target_rad": {
+          "count": 17333,
+          "median": 0.013978838920593262,
+          "p95": 0.053333333333333344,
+          "maximum": 0.053333333333333344,
+          "threshold": 0.053333533333333336,
+          "above_count": 0,
+          "above_fraction": 0.0
+        },
+        "slew_limited_steps": 2118,
+        "joint_limit_clipped_steps": 1299,
+        "failures_never_reached_raw_predicate": 21,
+        "tracking_observation_episodes": 25,
+        "previous_target_minus_measured_pre_action_rad": {
+          "count": 17333,
+          "median": 0.006645858287811279,
+          "p95": 0.012830829858779712,
+          "maximum": 0.3408207893371582
+        },
+        "new_target_minus_measured_pre_action_rad": {
+          "count": 17333,
+          "median": 0.015039771795272827,
+          "p95": 0.065852779070536,
+          "maximum": 0.34319519996643066
+        }
+      },
+      "pairs": [
+        {
+          "seed": 100000,
+          "baseline": {
+            "task": "T3",
+            "seed": 100000,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 92.1,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.005400000000000071,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.13 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100000,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 94.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.007500000000000062,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.008 m, pushed 0.11 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 94,
+              "joint_limit_clipped_steps": 52,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100001,
+          "baseline": {
+            "task": "T3",
+            "seed": 100001,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 87.6,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.007199999999999984,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.13 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100001,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 87.3,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0050000000000000044,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.11 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 97,
+              "joint_limit_clipped_steps": 58,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100002,
+          "baseline": {
+            "task": "T3",
+            "seed": 100002,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 91.6,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0022999999999999687,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.002 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100002,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 87.7,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0,
+            "lift_below_3cm": true,
+            "failure_stage": "approach",
+            "failure_reason": "ketchup: never reached (TCP > 0.08 m, object untouched)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 75,
+              "joint_limit_clipped_steps": 26,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100003,
+          "baseline": {
+            "task": "T3",
+            "seed": 100003,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 89.4,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0020999999999999908,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.002 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100003,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 89.3,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0037000000000000366,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.004 m, pushed 0.11 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 98,
+              "joint_limit_clipped_steps": 53,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100004,
+          "baseline": {
+            "task": "T3",
+            "seed": 100004,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 89.3,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.005400000000000071,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.11 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100004,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 86.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.016800000000000037,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.017 m, pushed 0.09 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 88,
+              "joint_limit_clipped_steps": 28,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100005,
+          "baseline": {
+            "task": "T3",
+            "seed": 100005,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 88.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0042999999999999705,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.004 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100005,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 88.3,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0042999999999999705,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.004 m, pushed 0.15 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 71,
+              "joint_limit_clipped_steps": 67,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100006,
+          "baseline": {
+            "task": "T3",
+            "seed": 100006,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 90.6,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0034000000000000696,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.11 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100006,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 91.1,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0032999999999999696,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.11 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 94,
+              "joint_limit_clipped_steps": 58,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100007,
+          "baseline": {
+            "task": "T3",
+            "seed": 100007,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 93.4,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0034000000000000696,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.003 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100007,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 96.6,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0037000000000000366,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.004 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 95,
+              "joint_limit_clipped_steps": 70,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100008,
+          "baseline": {
+            "task": "T3",
+            "seed": 100008,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 94.6,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0034000000000000696,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.07 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100008,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 84.7,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.033499999999999974,
+            "lift_below_3cm": false,
+            "failure_stage": "transport",
+            "failure_reason": "ketchup: lifted but ends 0.381 m from the goal",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 58,
+              "joint_limit_clipped_steps": 61,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100009,
+          "baseline": {
+            "task": "T3",
+            "seed": 100009,
+            "success": true,
+            "steps": 337,
+            "actions": 336,
+            "wall_seconds": 19.1,
+            "sim_seconds": 22.47,
+            "max_lift_m": 0.3073,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100009,
+            "success": true,
+            "steps": 336,
+            "actions": 335,
+            "wall_seconds": 19.8,
+            "sim_seconds": 22.4,
+            "max_lift_m": 0.3095,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 335,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 67,
+              "joint_limit_clipped_steps": 32,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100010,
+          "baseline": {
+            "task": "T3",
+            "seed": 100010,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 81.1,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0039000000000000146,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.004 m, pushed 0.06 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100010,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 83.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.005199999999999982,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.005 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 80,
+              "joint_limit_clipped_steps": 64,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100011,
+          "baseline": {
+            "task": "T3",
+            "seed": 100011,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 92.7,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.005800000000000027,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.13 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100011,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 92.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.006500000000000061,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.13 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 96,
+              "joint_limit_clipped_steps": 66,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100012,
+          "baseline": {
+            "task": "T3",
+            "seed": 100012,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 80.4,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.006000000000000005,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.10 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100012,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 87.7,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0035000000000000586,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.004 m, pushed 0.03 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 63,
+              "joint_limit_clipped_steps": 33,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100013,
+          "baseline": {
+            "task": "T3",
+            "seed": 100013,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 78.6,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0,
+            "lift_below_3cm": true,
+            "failure_stage": "approach",
+            "failure_reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100013,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 80.2,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0031999999999999806,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.11 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 92,
+              "joint_limit_clipped_steps": 71,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100014,
+          "baseline": {
+            "task": "T3",
+            "seed": 100014,
+            "success": true,
+            "steps": 345,
+            "actions": 344,
+            "wall_seconds": 20.5,
+            "sim_seconds": 23.0,
+            "max_lift_m": 0.3205000000000001,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100014,
+            "success": true,
+            "steps": 346,
+            "actions": 345,
+            "wall_seconds": 22.1,
+            "sim_seconds": 23.07,
+            "max_lift_m": 0.32189999999999996,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 345,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 67,
+              "joint_limit_clipped_steps": 71,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100015,
+          "baseline": {
+            "task": "T3",
+            "seed": 100015,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 87.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.08320000000000005,
+            "lift_below_3cm": false,
+            "failure_stage": "transport",
+            "failure_reason": "ketchup: lifted but ends 0.360 m from the goal"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100015,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 92.6,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0032999999999999696,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.11 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 90,
+              "joint_limit_clipped_steps": 51,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100016,
+          "baseline": {
+            "task": "T3",
+            "seed": 100016,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 85.5,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.005099999999999993,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.005 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100016,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 86.3,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.005700000000000038,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.006 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 80,
+              "joint_limit_clipped_steps": 64,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100017,
+          "baseline": {
+            "task": "T3",
+            "seed": 100017,
+            "success": true,
+            "steps": 342,
+            "actions": 341,
+            "wall_seconds": 17.8,
+            "sim_seconds": 22.8,
+            "max_lift_m": 0.3068000000000001,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100017,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 86.5,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.005900000000000016,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.12 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 82,
+              "joint_limit_clipped_steps": 49,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100018,
+          "baseline": {
+            "task": "T3",
+            "seed": 100018,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 84.4,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0,
+            "lift_below_3cm": true,
+            "failure_stage": "approach",
+            "failure_reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100018,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 86.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.000 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 83,
+              "joint_limit_clipped_steps": 26,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100019,
+          "baseline": {
+            "task": "T3",
+            "seed": 100019,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 84.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.00990000000000002,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.010 m, pushed 0.12 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100019,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 87.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.007199999999999984,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.12 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 94,
+              "joint_limit_clipped_steps": 57,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100020,
+          "baseline": {
+            "task": "T3",
+            "seed": 100020,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 81.9,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0025000000000000577,
+            "lift_below_3cm": true,
+            "failure_stage": "approach",
+            "failure_reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100020,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 84.1,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.005299999999999971,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.12 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 82,
+              "joint_limit_clipped_steps": 37,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100021,
+          "baseline": {
+            "task": "T3",
+            "seed": 100021,
+            "success": true,
+            "steps": 337,
+            "actions": 336,
+            "wall_seconds": 17.0,
+            "sim_seconds": 22.47,
+            "max_lift_m": 0.31599999999999995,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100021,
+            "success": true,
+            "steps": 337,
+            "actions": 336,
+            "wall_seconds": 17.5,
+            "sim_seconds": 22.47,
+            "max_lift_m": 0.31999999999999995,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 336,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 84,
+              "joint_limit_clipped_steps": 70,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100022,
+          "baseline": {
+            "task": "T3",
+            "seed": 100022,
+            "success": true,
+            "steps": 207,
+            "actions": 206,
+            "wall_seconds": 31.9,
+            "sim_seconds": 13.8,
+            "max_lift_m": 0.29379999999999995,
+            "lift_below_3cm": false
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100022,
+            "success": true,
+            "steps": 358,
+            "actions": 357,
+            "wall_seconds": 23.9,
+            "sim_seconds": 23.87,
+            "max_lift_m": 0.30900000000000005,
+            "lift_below_3cm": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 357,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 95,
+              "joint_limit_clipped_steps": 47,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100023,
+          "baseline": {
+            "task": "T3",
+            "seed": 100023,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 88.3,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0044000000000000705,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.004 m)"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100023,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 84.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.007800000000000029,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.008 m, pushed 0.04 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 100,
+              "joint_limit_clipped_steps": 31,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100024,
+          "baseline": {
+            "task": "T3",
+            "seed": 100024,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 69.0,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.26460000000000006,
+            "lift_below_3cm": false,
+            "failure_stage": "transport",
+            "failure_reason": "ketchup: lifted but ends 0.350 m from the goal"
+          },
+          "candidate": {
+            "task": "T3",
+            "seed": 100024,
+            "success": false,
+            "steps": 760,
+            "actions": 760,
+            "wall_seconds": 81.9,
+            "sim_seconds": 50.67,
+            "max_lift_m": 0.0030999999999999917,
+            "lift_below_3cm": true,
+            "failure_stage": "grasp",
+            "failure_reason": "ketchup: never lifted (max lift 0.003 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 760,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 93,
+              "joint_limit_clipped_steps": 57,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        }
+      ]
+    },
+    {
+      "task": "T7",
+      "horizon_steps": 1254,
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 5,
+        "candidate_successes": 6,
+        "baseline_rate": 0.2,
+        "candidate_rate": 0.24,
+        "rate_difference_pp": 4.0,
+        "baseline_ci95": [
+          0.06831146401248402,
+          0.4070374322786773
+        ],
+        "candidate_ci95": [
+          0.09356443933174285,
+          0.4512880178166864
+        ],
+        "both_success": 4,
+        "both_failure": 18,
+        "failure_to_success": 2,
+        "success_to_failure": 1,
+        "mcnemar_exact_two_sided_p": 1.0,
+        "discordant_pairs": 3
+      },
+      "baseline": {
+        "episodes": 25,
+        "successes": 5,
+        "steps": {
+          "count": 25,
+          "median": 1254.0,
+          "p95": 1254.0,
+          "maximum": 1254.0
+        },
+        "wall_seconds": {
+          "count": 25,
+          "median": 124.1,
+          "p95": 150.48,
+          "maximum": 154.2
+        },
+        "total_wall_seconds": 2716.9999999999995,
+        "total_sim_seconds": 1882.3299999999995,
+        "total_actions": 28230,
+        "max_lift_m": {
+          "count": 25,
+          "median": 0.021600000000000064,
+          "p95": 0.41026000000000007,
+          "maximum": 0.41479999999999995
+        },
+        "lift_below_3cm_count": 14,
+        "failure_stage_counts": {
+          "grasp": 4,
+          "place": 15,
+          "transport": 1
+        },
+        "raw_target_jumps_rad": {
+          "all": {
+            "count": 28205,
+            "median": 0.017509102821350098,
+            "p95": 0.05597167015075679,
+            "maximum": 0.32282721996307373,
+            "threshold": 0.053333533333333336,
+            "above_count": 1620,
+            "above_fraction": 0.057436624711930506
+          },
+          "boundary": {
+            "count": 560,
+            "median": 0.06792241334915161,
+            "p95": 0.19464967250823964,
+            "maximum": 0.32282721996307373,
+            "threshold": 0.053333533333333336,
+            "above_count": 386,
+            "above_fraction": 0.6892857142857143
+          },
+          "within_chunk": {
+            "count": 27645,
+            "median": 0.017235100269317627,
+            "p95": 0.05161759853363036,
+            "maximum": 0.1602986454963684,
+            "threshold": 0.053333533333333336,
+            "above_count": 1234,
+            "above_fraction": 0.04463736661240731
+          }
+        },
+        "t7_drawer_final_below_classifier_threshold": 15
+      },
+      "candidate": {
+        "episodes": 25,
+        "successes": 6,
+        "steps": {
+          "count": 25,
+          "median": 1254.0,
+          "p95": 1254.0,
+          "maximum": 1254.0
+        },
+        "wall_seconds": {
+          "count": 25,
+          "median": 130.3,
+          "p95": 145.7,
+          "maximum": 151.7
+        },
+        "total_wall_seconds": 2777.5000000000005,
+        "total_sim_seconds": 1835.8599999999992,
+        "total_actions": 27532,
+        "max_lift_m": {
+          "count": 25,
+          "median": 0.021299999999999986,
+          "p95": 0.40900000000000003,
+          "maximum": 0.4172000000000001
+        },
+        "lift_below_3cm_count": 14,
+        "failure_stage_counts": {
+          "grasp": 3,
+          "place": 15,
+          "transport": 1
+        },
+        "raw_target_jumps_rad": {
+          "all": {
+            "count": 27507,
+            "median": 0.017963171005249023,
+            "p95": 0.057084065675735214,
+            "maximum": 0.34215033054351807,
+            "threshold": 0.053333533333333336,
+            "above_count": 1631,
+            "above_fraction": 0.059293997891445814
+          },
+          "boundary": {
+            "count": 546,
+            "median": 0.0634315013885498,
+            "p95": 0.21177829056978226,
+            "maximum": 0.34215033054351807,
+            "threshold": 0.053333533333333336,
+            "above_count": 342,
+            "above_fraction": 0.6263736263736264
+          },
+          "within_chunk": {
+            "count": 26961,
+            "median": 0.01767909526824951,
+            "p95": 0.05251908302307129,
+            "maximum": 0.1568194031715393,
+            "threshold": 0.053333533333333336,
+            "above_count": 1289,
+            "above_fraction": 0.0478097993397871
+          }
+        },
+        "t7_drawer_final_below_classifier_threshold": 15,
+        "applied_target_jumps_rad": {
+          "all": {
+            "count": 27507,
+            "median": 0.018055975437164307,
+            "p95": 0.05333333333333334,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          },
+          "boundary": {
+            "count": 546,
+            "median": 0.05333333333333323,
+            "p95": 0.053333333333333344,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          },
+          "within_chunk": {
+            "count": 26961,
+            "median": 0.01776599884033203,
+            "p95": 0.05333333333333323,
+            "maximum": 0.053333333333333344,
+            "threshold": 0.053333533333333336,
+            "above_count": 0,
+            "above_fraction": 0.0
+          }
+        },
+        "raw_request_from_previous_target_rad": {
+          "count": 27532,
+          "median": 0.01810288429260254,
+          "p95": 0.08112474461396556,
+          "maximum": 0.34215033054351807,
+          "threshold": 0.053333533333333336,
+          "above_count": 2351,
+          "above_fraction": 0.08539154438471597
+        },
+        "applied_step_from_previous_target_rad": {
+          "count": 27532,
+          "median": 0.018072307109832764,
+          "p95": 0.053333333333333344,
+          "maximum": 0.053333333333333344,
+          "threshold": 0.053333533333333336,
+          "above_count": 0,
+          "above_fraction": 0.0
+        },
+        "slew_limited_steps": 2352,
+        "joint_limit_clipped_steps": 1230,
+        "failures_never_reached_raw_predicate": 19,
+        "tracking_observation_episodes": 25,
+        "previous_target_minus_measured_pre_action_rad": {
+          "count": 27532,
+          "median": 0.004242822527885437,
+          "p95": 0.0658411920070648,
+          "maximum": 0.1663672415415447
+        },
+        "new_target_minus_measured_pre_action_rad": {
+          "count": 27532,
+          "median": 0.021042704582214355,
+          "p95": 0.06603376674652035,
+          "maximum": 0.1859608292579651
+        }
+      },
+      "pairs": [
+        {
+          "seed": 100000,
+          "baseline": {
+            "task": "T7",
+            "seed": 100000,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 128.1,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.02180000000000004,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0896,
+            "drawer_max_m": 0.0953,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.022 m, pushed 0.04 m)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100000,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 136.7,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.021299999999999986,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.2107,
+            "drawer_max_m": 0.2118,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.021 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 84,
+              "joint_limit_clipped_steps": 63,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100001,
+          "baseline": {
+            "task": "T7",
+            "seed": 100001,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 133.4,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.021600000000000064,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0395,
+            "drawer_max_m": 0.0941,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.040 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100001,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 132.0,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.015700000000000047,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.064,
+            "drawer_max_m": 0.1242,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.064 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 104,
+              "joint_limit_clipped_steps": 44,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100002,
+          "baseline": {
+            "task": "T7",
+            "seed": 100002,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 94.3,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.39469999999999994,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0059,
+            "drawer_max_m": 0.083,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.006 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100002,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 90.8,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.36219999999999997,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0001,
+            "drawer_max_m": 0.0707,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 99,
+              "joint_limit_clipped_steps": 36,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100003,
+          "baseline": {
+            "task": "T7",
+            "seed": 100003,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 154.2,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.0011999999999999789,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0476,
+            "drawer_max_m": 0.0476,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.048 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100003,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 135.2,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.013500000000000068,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.2277,
+            "drawer_max_m": 0.229,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.014 m, pushed 0.03 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 86,
+              "joint_limit_clipped_steps": 48,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100004,
+          "baseline": {
+            "task": "T7",
+            "seed": 100004,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 151.2,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.018299999999999983,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0201,
+            "drawer_max_m": 0.0293,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.020 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100004,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 146.1,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.023499999999999965,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0493,
+            "drawer_max_m": 0.0656,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.049 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 107,
+              "joint_limit_clipped_steps": 50,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100005,
+          "baseline": {
+            "task": "T7",
+            "seed": 100005,
+            "success": true,
+            "steps": 611,
+            "actions": 610,
+            "wall_seconds": 60.5,
+            "sim_seconds": 40.73,
+            "max_lift_m": 0.39259999999999995,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.214,
+            "drawer_max_m": 0.2296,
+            "drawer_final_below_classifier_threshold": false
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100005,
+            "success": true,
+            "steps": 610,
+            "actions": 609,
+            "wall_seconds": 61.1,
+            "sim_seconds": 40.67,
+            "max_lift_m": 0.3907999999999999,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.2281,
+            "drawer_max_m": 0.2296,
+            "drawer_final_below_classifier_threshold": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 609,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 81,
+              "joint_limit_clipped_steps": 66,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100006,
+          "baseline": {
+            "task": "T7",
+            "seed": 100006,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 72.4,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.37659999999999993,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0314,
+            "drawer_max_m": 0.1069,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.031 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100006,
+            "success": true,
+            "steps": 644,
+            "actions": 643,
+            "wall_seconds": 59.6,
+            "sim_seconds": 42.93,
+            "max_lift_m": 0.4172000000000001,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.1032,
+            "drawer_max_m": 0.1279,
+            "drawer_final_below_classifier_threshold": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 643,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 70,
+              "joint_limit_clipped_steps": 30,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100007,
+          "baseline": {
+            "task": "T7",
+            "seed": 100007,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 141.0,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.020600000000000063,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0487,
+            "drawer_max_m": 0.1149,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.049 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100007,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 138.2,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.021299999999999986,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0562,
+            "drawer_max_m": 0.1207,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.056 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 111,
+              "joint_limit_clipped_steps": 25,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100008,
+          "baseline": {
+            "task": "T7",
+            "seed": 100008,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 124.5,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.015600000000000058,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.2113,
+            "drawer_max_m": 0.2141,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.016 m, pushed 0.04 m)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100008,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 130.3,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.01639999999999997,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.1765,
+            "drawer_max_m": 0.1765,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.016 m, pushed 0.04 m)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 78,
+              "joint_limit_clipped_steps": 20,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100009,
+          "baseline": {
+            "task": "T7",
+            "seed": 100009,
+            "success": true,
+            "steps": 641,
+            "actions": 640,
+            "wall_seconds": 61.0,
+            "sim_seconds": 42.73,
+            "max_lift_m": 0.40180000000000005,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.1217,
+            "drawer_max_m": 0.1478,
+            "drawer_final_below_classifier_threshold": false
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100009,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 130.0,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.17200000000000004,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0301,
+            "drawer_max_m": 0.0315,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.030 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 112,
+              "joint_limit_clipped_steps": 52,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100010,
+          "baseline": {
+            "task": "T7",
+            "seed": 100010,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 92.8,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.3116,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.1961,
+            "drawer_max_m": 0.219,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "transport",
+            "failure_reason": "bowl: lifted but ends 0.194 m from the goal"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100010,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 110.4,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.1895,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.2019,
+            "drawer_max_m": 0.2218,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "transport",
+            "failure_reason": "bowl: lifted but ends 0.326 m from the goal",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 71,
+              "joint_limit_clipped_steps": 58,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100011,
+          "baseline": {
+            "task": "T7",
+            "seed": 100011,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 136.8,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.013600000000000056,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.1885,
+            "drawer_max_m": 0.1885,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.014 m, pushed 0.03 m)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100011,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 139.9,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.01319999999999999,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0143,
+            "drawer_max_m": 0.1152,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.014 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 102,
+              "joint_limit_clipped_steps": 73,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100012,
+          "baseline": {
+            "task": "T7",
+            "seed": 100012,
+            "success": true,
+            "steps": 634,
+            "actions": 633,
+            "wall_seconds": 61.6,
+            "sim_seconds": 42.27,
+            "max_lift_m": 0.4113000000000001,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.1924,
+            "drawer_max_m": 0.2227,
+            "drawer_final_below_classifier_threshold": false
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100012,
+            "success": true,
+            "steps": 606,
+            "actions": 605,
+            "wall_seconds": 54.5,
+            "sim_seconds": 40.4,
+            "max_lift_m": 0.3989999999999999,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.188,
+            "drawer_max_m": 0.2157,
+            "drawer_final_below_classifier_threshold": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 605,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 71,
+              "joint_limit_clipped_steps": 45,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100013,
+          "baseline": {
+            "task": "T7",
+            "seed": 100013,
+            "success": true,
+            "steps": 633,
+            "actions": 632,
+            "wall_seconds": 58.5,
+            "sim_seconds": 42.2,
+            "max_lift_m": 0.38560000000000005,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.1425,
+            "drawer_max_m": 0.1425,
+            "drawer_final_below_classifier_threshold": false
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100013,
+            "success": true,
+            "steps": 614,
+            "actions": 613,
+            "wall_seconds": 47.9,
+            "sim_seconds": 40.93,
+            "max_lift_m": 0.37859999999999994,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.189,
+            "drawer_max_m": 0.189,
+            "drawer_final_below_classifier_threshold": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 613,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 77,
+              "joint_limit_clipped_steps": 106,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100014,
+          "baseline": {
+            "task": "T7",
+            "seed": 100014,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 80.0,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.3882,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0041,
+            "drawer_max_m": 0.1007,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.004 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100014,
+            "success": true,
+            "steps": 596,
+            "actions": 595,
+            "wall_seconds": 42.7,
+            "sim_seconds": 39.73,
+            "max_lift_m": 0.37459999999999993,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.1863,
+            "drawer_max_m": 0.1863,
+            "drawer_final_below_classifier_threshold": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 595,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 95,
+              "joint_limit_clipped_steps": 89,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100015,
+          "baseline": {
+            "task": "T7",
+            "seed": 100015,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 139.8,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.010500000000000065,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0502,
+            "drawer_max_m": 0.0502,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.050 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100015,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 142.2,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.010399999999999965,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0492,
+            "drawer_max_m": 0.0492,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.049 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 113,
+              "joint_limit_clipped_steps": 8,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100016,
+          "baseline": {
+            "task": "T7",
+            "seed": 100016,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 108.9,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.021500000000000075,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0519,
+            "drawer_max_m": 0.0709,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.052 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100016,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 126.9,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.013900000000000023,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0291,
+            "drawer_max_m": 0.1273,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.029 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 110,
+              "joint_limit_clipped_steps": 41,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100017,
+          "baseline": {
+            "task": "T7",
+            "seed": 100017,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 94.6,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.41479999999999995,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0067,
+            "drawer_max_m": 0.0765,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.007 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100017,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 101.5,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.4115000000000001,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0347,
+            "drawer_max_m": 0.0812,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.035 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 101,
+              "joint_limit_clipped_steps": 36,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100018,
+          "baseline": {
+            "task": "T7",
+            "seed": 100018,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 124.1,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.013600000000000056,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.2256,
+            "drawer_max_m": 0.2256,
+            "drawer_final_below_classifier_threshold": false,
+            "failure_stage": "grasp",
+            "failure_reason": "bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100018,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 139.8,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.0021999999999999797,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0564,
+            "drawer_max_m": 0.1144,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.056 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 111,
+              "joint_limit_clipped_steps": 32,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100019,
+          "baseline": {
+            "task": "T7",
+            "seed": 100019,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 147.6,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.017199999999999993,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0143,
+            "drawer_max_m": 0.0159,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.014 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100019,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 134.7,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.013900000000000023,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0571,
+            "drawer_max_m": 0.0994,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.057 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 105,
+              "joint_limit_clipped_steps": 50,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100020,
+          "baseline": {
+            "task": "T7",
+            "seed": 100020,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 140.9,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.014500000000000068,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0453,
+            "drawer_max_m": 0.0453,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.045 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100020,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 144.1,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.01629999999999998,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0372,
+            "drawer_max_m": 0.0372,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.037 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 113,
+              "joint_limit_clipped_steps": 53,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100021,
+          "baseline": {
+            "task": "T7",
+            "seed": 100021,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 85.6,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.4061,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0081,
+            "drawer_max_m": 0.0531,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.008 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100021,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 81.9,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.37239999999999995,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.0078,
+            "drawer_max_m": 0.0613,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.008 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 74,
+              "joint_limit_clipped_steps": 30,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100022,
+          "baseline": {
+            "task": "T7",
+            "seed": 100022,
+            "success": true,
+            "steps": 636,
+            "actions": 635,
+            "wall_seconds": 53.5,
+            "sim_seconds": 42.4,
+            "max_lift_m": 0.39879999999999993,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.2102,
+            "drawer_max_m": 0.2296,
+            "drawer_final_below_classifier_threshold": false
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100022,
+            "success": true,
+            "steps": 642,
+            "actions": 641,
+            "wall_seconds": 56.5,
+            "sim_seconds": 42.8,
+            "max_lift_m": 0.3891000000000001,
+            "lift_below_3cm": false,
+            "drawer_final_m": 0.2051,
+            "drawer_max_m": 0.2296,
+            "drawer_final_below_classifier_threshold": false,
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 641,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 73,
+              "joint_limit_clipped_steps": 100,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 52
+          }
+        },
+        {
+          "seed": 100023,
+          "baseline": {
+            "task": "T7",
+            "seed": 100023,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 144.1,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.014000000000000012,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0287,
+            "drawer_max_m": 0.0287,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.029 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100023,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 151.7,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.019399999999999973,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0173,
+            "drawer_max_m": 0.0173,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.017 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 106,
+              "joint_limit_clipped_steps": 41,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        },
+        {
+          "seed": 100024,
+          "baseline": {
+            "task": "T7",
+            "seed": 100024,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 127.6,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.0031999999999999806,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0605,
+            "drawer_max_m": 0.1304,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.060 (needs >= 0.069)"
+          },
+          "candidate": {
+            "task": "T7",
+            "seed": 100024,
+            "success": false,
+            "steps": 1254,
+            "actions": 1254,
+            "wall_seconds": 142.8,
+            "sim_seconds": 83.6,
+            "max_lift_m": 0.0010999999999999899,
+            "lift_below_3cm": true,
+            "drawer_final_m": 0.0465,
+            "drawer_max_m": 0.0677,
+            "drawer_final_below_classifier_threshold": true,
+            "failure_stage": "place",
+            "failure_reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.046 (needs >= 0.069)",
+            "applied_validation": {
+              "status": "PASS",
+              "actions": 1254,
+              "speed_rad_s": 0.8,
+              "control_fps": 15.0,
+              "cap_rad_per_step": 0.05333333333333334,
+              "numeric_tolerance_rad": 2e-07,
+              "maximum_applied_step_rad": 0.053333333333333344,
+              "slew_limited_steps": 98,
+              "joint_limit_clipped_steps": 34,
+              "gripper_outputs_unchanged": true,
+              "initial_and_previous_target_chain_verified": true
+            },
+            "raw_predicate_true_frames": 0
+          }
+        }
+      ]
+    }
+  ],
+  "combined": {
+    "paired": {
+      "episodes": 75,
+      "baseline_successes": 28,
+      "candidate_successes": 31,
+      "baseline_rate": 0.37333333333333335,
+      "candidate_rate": 0.41333333333333333,
+      "rate_difference_pp": 4.0,
+      "baseline_ci95": [
+        0.26430191165650824,
+        0.49269536998870556
+      ],
+      "candidate_ci95": [
+        0.3007536336890517,
+        0.532972858659621
+      ],
+      "both_success": 25,
+      "both_failure": 41,
+      "failure_to_success": 6,
+      "success_to_failure": 3,
+      "mcnemar_exact_two_sided_p": 0.5078125,
+      "discordant_pairs": 9
+    },
+    "baseline": {
+      "episodes": 75,
+      "successes": 28,
+      "steps": {
+        "count": 75,
+        "median": 760.0,
+        "p95": 1254.0,
+        "maximum": 1254.0
+      },
+      "wall_seconds": {
+        "count": 75,
+        "median": 80.0,
+        "p95": 141.92999999999998,
+        "maximum": 154.2
+      },
+      "total_wall_seconds": 5439.600000000002,
+      "total_sim_seconds": 3567.4399999999987,
+      "total_actions": 53483,
+      "max_lift_m": {
+        "count": 75,
+        "median": 0.08320000000000005,
+        "p95": 0.39969999999999994,
+        "maximum": 0.41479999999999995
+      },
+      "lift_below_3cm_count": 36,
+      "failure_stage_counts": {
+        "grasp": 23,
+        "transport": 5,
+        "place": 16,
+        "approach": 3
+      },
+      "raw_target_jumps_rad": {
+        "all": {
+          "count": 53408,
+          "median": 0.01648247241973877,
+          "p95": 0.06407674849033347,
+          "maximum": 0.32282721996307373,
+          "threshold": 0.053333533333333336,
+          "above_count": 4322,
+          "above_fraction": 0.08092420611144398
+        },
+        "boundary": {
+          "count": 1048,
+          "median": 0.05880272388458252,
+          "p95": 0.16004425063729286,
+          "maximum": 0.32282721996307373,
+          "threshold": 0.053333533333333336,
+          "above_count": 613,
+          "above_fraction": 0.5849236641221374
+        },
+        "within_chunk": {
+          "count": 52360,
+          "median": 0.016224682331085205,
+          "p95": 0.06097685694694516,
+          "maximum": 0.23809337615966797,
+          "threshold": 0.053333533333333336,
+          "above_count": 3709,
+          "above_fraction": 0.07083651642475172
+        }
+      },
+      "t7_drawer_final_below_classifier_threshold": 15
+    },
+    "candidate": {
+      "episodes": 75,
+      "successes": 31,
+      "steps": {
+        "count": 75,
+        "median": 760.0,
+        "p95": 1254.0,
+        "maximum": 1254.0
+      },
+      "wall_seconds": {
+        "count": 75,
+        "median": 81.9,
+        "p95": 142.38,
+        "maximum": 151.7
+      },
+      "total_wall_seconds": 5449.199999999999,
+      "total_sim_seconds": 3502.589999999999,
+      "total_actions": 52507,
+      "max_lift_m": {
+        "count": 75,
+        "median": 0.033499999999999974,
+        "p95": 0.38961000000000007,
+        "maximum": 0.4172000000000001
+      },
+      "lift_below_3cm_count": 37,
+      "failure_stage_counts": {
+        "grasp": 25,
+        "transport": 3,
+        "approach": 1,
+        "place": 15
+      },
+      "raw_target_jumps_rad": {
+        "all": {
+          "count": 52432,
+          "median": 0.016726016998291016,
+          "p95": 0.06441634744405744,
+          "maximum": 0.34215033054351807,
+          "threshold": 0.053333533333333336,
+          "above_count": 4370,
+          "above_fraction": 0.08334604821483063
+        },
+        "boundary": {
+          "count": 1031,
+          "median": 0.056339263916015625,
+          "p95": 0.1660335212945938,
+          "maximum": 0.34215033054351807,
+          "threshold": 0.053333533333333336,
+          "above_count": 562,
+          "above_fraction": 0.545101842870999
+        },
+        "within_chunk": {
+          "count": 51401,
+          "median": 0.016451358795166016,
+          "p95": 0.061736226081848145,
+          "maximum": 0.24361765384674072,
+          "threshold": 0.053333533333333336,
+          "above_count": 3808,
+          "above_fraction": 0.07408416178673567
+        }
+      },
+      "t7_drawer_final_below_classifier_threshold": 15,
+      "applied_target_jumps_rad": {
+        "all": {
+          "count": 52432,
+          "median": 0.016788452863693237,
+          "p95": 0.053333333333333344,
+          "maximum": 0.053333333333333344,
+          "threshold": 0.053333533333333336,
+          "above_count": 0,
+          "above_fraction": 0.0
+        },
+        "boundary": {
+          "count": 1031,
+          "median": 0.05333333333333323,
+          "p95": 0.053333333333333344,
+          "maximum": 0.053333333333333344,
+          "threshold": 0.053333533333333336,
+          "above_count": 0,
+          "above_fraction": 0.0
+        },
+        "within_chunk": {
+          "count": 51401,
+          "median": 0.01649761199951172,
+          "p95": 0.053333333333333344,
+          "maximum": 0.053333333333333344,
+          "threshold": 0.053333533333333336,
+          "above_count": 0,
+          "above_fraction": 0.0
+        }
+      },
+      "raw_request_from_previous_target_rad": {
+        "count": 52507,
+        "median": 0.016948580741882324,
+        "p95": 0.09742281357447333,
+        "maximum": 0.4080751800537109,
+        "threshold": 0.053333533333333336,
+        "above_count": 6033,
+        "above_fraction": 0.11489896585217209
+      },
+      "applied_step_from_previous_target_rad": {
+        "count": 52507,
+        "median": 0.016820192337036133,
+        "p95": 0.053333333333333344,
+        "maximum": 0.053333333333333344,
+        "threshold": 0.053333533333333336,
+        "above_count": 0,
+        "above_fraction": 0.0
+      },
+      "slew_limited_steps": 6034,
+      "joint_limit_clipped_steps": 3169,
+      "failures_never_reached_raw_predicate": 44,
+      "tracking_observation_episodes": 75,
+      "previous_target_minus_measured_pre_action_rad": {
+        "count": 52507,
+        "median": 0.005383580923080444,
+        "p95": 0.03186252713203423,
+        "maximum": 0.3408207893371582
+      },
+      "new_target_minus_measured_pre_action_rad": {
+        "count": 52507,
+        "median": 0.018697142601013184,
+        "p95": 0.06595156184832243,
+        "maximum": 0.34319519996643066
+      }
+    }
+  },
+  "seeds": [
+    100000,
+    100001,
+    100002,
+    100003,
+    100004,
+    100005,
+    100006,
+    100007,
+    100008,
+    100009,
+    100010,
+    100011,
+    100012,
+    100013,
+    100014,
+    100015,
+    100016,
+    100017,
+    100018,
+    100019,
+    100020,
+    100021,
+    100022,
+    100023,
+    100024
+  ],
+  "episodes_per_task": 25,
+  "parameters": {
+    "joint_target_speed_rad_s": 0.8,
+    "control_fps": 15.0,
+    "action_chunk": 50,
+    "joint_target_cap_rad": 0.05333333333333334,
+    "tolerance_rad": 2e-07
+  },
+  "validation": {
+    "episodes": 75,
+    "all_applied_target_caps_verified": true,
+    "same_checkpoint": true,
+    "same_seeds_and_horizons": true,
+    "official_success_predicate_preserved": true,
+    "complete_candidate_only": true
+  },
+  "artifact_sha256": {
+    "T1": {
+      "baseline": {
+        "episode_seed100000.npz": "b0ecc8d0e48b91da8be934567bba911d212d029db44490cfc61afffb3df64df1",
+        "episode_seed100001.npz": "5719b3a9da534fa2af1e9ca424b86dd4ef053c9436a678474da4801a40655857",
+        "episode_seed100002.npz": "3744c50781c3427f76918884efe9af0f22ceab4e00264d495bdbde2f4259ee00",
+        "episode_seed100003.npz": "8b9537099f5288815532979e3dcabe96798baaa2e9847341044d34f9aa36285c",
+        "episode_seed100004.npz": "7983ef25d7de62f5704c1dc1cd3d960d84b9f9004d498b9720709e04d84a5394",
+        "episode_seed100005.npz": "c7e0d79d685e20691df11c387fe8f5f11a51c83b540159bed4929a9633e11710",
+        "episode_seed100006.npz": "1a51fe8e4dc36c467dd45882a48f7dc864d218e53995c9112cae9338cc6c9775",
+        "episode_seed100007.npz": "45699ee375c6b506cbe5a5d9215103589b7febf92558a11d0a087cc6b9ebbefe",
+        "episode_seed100008.npz": "9fa980eb18b37298e563934ac1876490d38585de15197057328691e8936f1a05",
+        "episode_seed100009.npz": "0b7aefb6a0641c52591e9039f4d59f28ab328d7f406c5fddefff75ba2e24e6e5",
+        "episode_seed100010.npz": "a73da3a5674e65055135ca6dee3d5d2b4a4c6ac0a3b8aa10580bdf0417ab3d06",
+        "episode_seed100011.npz": "6d3eefdfb4d9c6b20a930b54c471688279aa46b16120f9852d2fdff4ff3f26a3",
+        "episode_seed100012.npz": "64ea76be39e26033a79593789915a6e4dbb1ccdb5eff7bdbebffac0fd230848a",
+        "episode_seed100013.npz": "b2d1cd122a7f16790508b5ed1e88c6a48ea7b186b96829cacb45df9465553ae0",
+        "episode_seed100014.npz": "0656be223729b1930dc2c1b83818d7665710f2d7ea047bde1afd6f278172e4de",
+        "episode_seed100015.npz": "a706f5128dfa9d2322fef944bb694468c3644552dded9d06cdad2e6afdf87109",
+        "episode_seed100016.npz": "ca76ccd892b60742280a787ae13676c5b0583f7ccbaf755ae712daacf837d307",
+        "episode_seed100017.npz": "67233dc4f64d251a7a698cc4a7d166fc610ff95414755787521d6956c59c5865",
+        "episode_seed100018.npz": "91fbe531cc0b5ddfbc1dba956090949b2f76aed17640f6dd592ef8bbb5de2f2d",
+        "episode_seed100019.npz": "6281f0a28230b5da43b4fd039600389d90316b4f1c6a6b97ed8196c1c83fd312",
+        "episode_seed100020.npz": "f52b373f2d835158b042673bc083e4091c73a06d56562fdce0ab60078edd4013",
+        "episode_seed100021.npz": "7ab5f18921a15bfda50d5f56d20703db6d71d5fb133d2190c91ede72b9786cbc",
+        "episode_seed100022.npz": "19c57bed7f173fa9ee475de3bb70207df7dc72e1849dfa47b78fcad4823b4608",
+        "episode_seed100023.npz": "e73628f7f3ae72c3b5393e3a5e6c404416f0811da01186472825780a2e32c0d2",
+        "episode_seed100024.npz": "a95b5f292e1bd3ca84cae723dc46690e18ca69d39858e680a0b72673098149fa",
+        "summary.json": "45e1f03496d58f8347cc4b721a3e72931dedb47658b1f235db5089a6b306c78d",
+        "episodes.json": "60bcdbe0b07033a963994b2348f7582ddde36a09a48191bfc30e2726516da9ff"
+      },
+      "candidate": {
+        "episode_seed100000.npz": "9b587c66b2ff85dd106eebb5b65fc1f24cb92be4e596506a216d8cbcc1b92041",
+        "episode_seed100001.npz": "a886bb91946589f668d72763170c7887be50315b072f496f4efe2e6f21df30e1",
+        "episode_seed100002.npz": "2e8651dbe9effd1a694328fae529e71d2a3fde8cd10a8480c53156e8845c4541",
+        "episode_seed100003.npz": "1517a84cebd35c4433ce6c0f2bf55ea30b76a7495439d96b48c760d9a22c40b7",
+        "episode_seed100004.npz": "f23c4697a3b76bffc28499b24488c713489c05c603d8cb87440202c250145409",
+        "episode_seed100005.npz": "bc07a057e7af943d84b1c5f9b2239f21a28033a2f6aea570e3eb1c97f920c4b2",
+        "episode_seed100006.npz": "cfc0fdc33a8e8cdda8f9b72c7bc87e2ebc6cba2ef12738b3ebb89bcf27febe90",
+        "episode_seed100007.npz": "deac37dbb9a7e8451da3fc25d8df0d2e9384f0ce762463d6e67dd6770377d088",
+        "episode_seed100008.npz": "125081de54caa51c554a3e21149acb3384da9af9fe7b85b83280876b37a5595d",
+        "episode_seed100009.npz": "416775c0bc9ab575c25d7e80a8fe1a386d0382b9125c680f8ea178da8e483af0",
+        "episode_seed100010.npz": "f3b5e3c3306f16f1829e68915345b4121be87277b2a5f698c4bd7579da091a8e",
+        "episode_seed100011.npz": "09ff0f3c8c936f5045a14f365cbf201de2da32f54ca6f894d43f0f9aa993d3b1",
+        "episode_seed100012.npz": "2531c35a95503e85a092ebe3299f30c06f2640ee7a496e64a6877bd2836faf0b",
+        "episode_seed100013.npz": "7150ec280f83b1a8011c82a07fd04a1129b157fd1be409320183b2eab4dd5e51",
+        "episode_seed100014.npz": "de7b6f8ff57d7bd70c4474ee778e929dd31f8045c0a1916d121c195fd3baad1e",
+        "episode_seed100015.npz": "08d72f527b86d9c78ea5cf1698fb9c2c92943692165b34e3efee2ae5c95bbd47",
+        "episode_seed100016.npz": "d6c0c73023a60e4ade23645484f6aca1b1b003ed588c498487c9b7714e63f082",
+        "episode_seed100017.npz": "1a9639c563f6598a4e524b6bba0cd59ac4f59ffa88b30936a55bc31deb00a788",
+        "episode_seed100018.npz": "504d3ed0efdd00c131f230ed4773bdaa3c2076b73c591d290f9138db434022eb",
+        "episode_seed100019.npz": "f5da9162c6863d9e0af2ca8c468421832468fb625692999f899aab11c3baa857",
+        "episode_seed100020.npz": "0ed7bc9a2a88904a2bd3c60d440f06466c99de50b9407ecedb9f713cec44a45c",
+        "episode_seed100021.npz": "9494664fa349084875c4176130585a13da7f8f60d6d36bf1b760c75362750cb8",
+        "episode_seed100022.npz": "af55636fda1ac80294ac7a15004e4d5f2cf7f0e3b6125b2b892a9286c85544d1",
+        "episode_seed100023.npz": "fc9161db8ca93401bd473ab8956437514c81bc88e6554a01dc0f02bd2d1bf99d",
+        "episode_seed100024.npz": "60cf2bc36a2f3f40012a50fd974baa688092f1a654991ea7043be445a0aaaca5",
+        "summary.json": "691284f86e34133906be7ef2ce9597f88e8c265c05e9b3447926a80c03b2c83f",
+        "episodes.json": "86a6fd9d5ca4340eab7e7ad1bd18e61e55e9f5a35ac573bc19c998e4bc063001"
+      }
+    },
+    "T3": {
+      "baseline": {
+        "episode_seed100000.npz": "f5f46b8e115c417e35beb8087aa07f08ad1b4fde36f6ad055b20a673e95ebd78",
+        "episode_seed100001.npz": "61b646f979fee6afb0214021feebe226d9d590955747a00a23b153922659801d",
+        "episode_seed100002.npz": "241d96c1e54daffd57cdc6d1c3e5f2846e8cc8010b360fcad725ad3dc39df1c8",
+        "episode_seed100003.npz": "5a5787db50446bf8beb8cb1b0d78d2541ede2edbe745b2c1abcfb02c920829cf",
+        "episode_seed100004.npz": "12cc1dfb06b6cd47021af0c0e4027bb6d4f05bf14562c0a50361512563817121",
+        "episode_seed100005.npz": "be0a95b34bf253b83341eaf553e084977b71c210f6df908e68e417e561ae3b88",
+        "episode_seed100006.npz": "bd0365bce73b3495055319a62aa222fbc07024755d399ca24333487b83ddbec0",
+        "episode_seed100007.npz": "8e928f6085277157a43fcbf2c41e7d17183e2c5f40c813ba08484e5b11276100",
+        "episode_seed100008.npz": "db0a1ca484c58207ea3648f86f89fe61b75f506829b8c16999324e4cbe39e3b9",
+        "episode_seed100009.npz": "cb5ce9bbac20e7e7a920baa156ec6547ab1dbc4dcd818e3051c9c9e4f40b3140",
+        "episode_seed100010.npz": "59a8f4cfe11a60eec84ffac87bc674e147b39e1be45863a9bf966259f4541d28",
+        "episode_seed100011.npz": "5d0913e424104d2de9d186ee1f8667b2ac7c1dcde78fd73dffbabc8333d116a9",
+        "episode_seed100012.npz": "b8721421c38c6f1b171c67eb544cb99347253a61c27ffb0cf7db6cdd8228163d",
+        "episode_seed100013.npz": "0d4f88e05062a623e3f1ada7cd4a0ac1dcd488f9fd79f28293b123a3ab6e7293",
+        "episode_seed100014.npz": "436a3eabcea575d3ac96764a4b385b1600b4fcc543ee8d954fe71046ca21f388",
+        "episode_seed100015.npz": "30200adc2e28c5dec58537d256d68c3e3951d91a3872fa4fe727d308c5341599",
+        "episode_seed100016.npz": "aacd950af5d52ab4df79ccc8c122cad5459b990274b2f23d12c0a6022847bc38",
+        "episode_seed100017.npz": "3e71dc0422de17d04df0dc7ecd7c1ea44f8bdcdd09c77a326417390fbe053261",
+        "episode_seed100018.npz": "1116bff049961c7690807bda52ddfe7c2e348a12925204299e4a05f34fabda8d",
+        "episode_seed100019.npz": "346acae6d7d634b5359078e8186947a40a7182119a5bddc3bcb665f752db17bc",
+        "episode_seed100020.npz": "e582804ee37f08cb55bb9f98d6b4b87eb0f78b2fc3b1db0b09eda0805583bd77",
+        "episode_seed100021.npz": "07651149f1455711f0fb9f5e8ca83a69c29af9862008fff0f7b28a6f99e24ba9",
+        "episode_seed100022.npz": "5861fe02a97d05ed3e4a37c87a65e933bf26e78f1fbfbd5de35fa598fcc75136",
+        "episode_seed100023.npz": "2bdf44fab0a62c7419365ad9441776a7edbf7930e554bd0d0f589c6e103067c4",
+        "episode_seed100024.npz": "09ac2c70443e0f31c1fbc26021d1bf5e3a47ffaef1558dc73383d5452d11af6b",
+        "summary.json": "edf5d373bf700fd4e23da9256b768237819528564c786655a5cd8b98b7216ca4",
+        "episodes.json": "67323debf74af2589661288e696af4d84fdb76b8e06d515d23b3d92c79761456"
+      },
+      "candidate": {
+        "episode_seed100000.npz": "f68e73367ccf0945d332184f5b143d920874938ba7ecc40db300d7b6f15f9b9a",
+        "episode_seed100001.npz": "52cc507d2eedf8fcdc6350ec6135e64a47df344d4a59ca23d081fd9f1f921281",
+        "episode_seed100002.npz": "016f3af7de911198817bbdfc58c97d83dd116bc64b4b0a4420e04c5930047c65",
+        "episode_seed100003.npz": "2d8960931909361c2a8b5e87f70f17f94e6a8e92d77ee8bf6959975188991e18",
+        "episode_seed100004.npz": "7e1d5d8b17df3e61e8d92b5a8d268401db01a69f6ae2bae0897261892d8ad913",
+        "episode_seed100005.npz": "a610d3cdd83e06a11da7a3b1c036ec66bfcd770b015844f6d3234d79638c75e1",
+        "episode_seed100006.npz": "3efea67644e6ca6045bafd5cd557e000eadd9e80b7cad14b0b157addbb000083",
+        "episode_seed100007.npz": "0095c5b4bf86b03024b5cec9dbd21df390e6a1197e873efaeb351ed62c8fa282",
+        "episode_seed100008.npz": "d20bb5a0394c6665fc8a84bcb3e729c192f1f958ad9d4d7aa28068d157790175",
+        "episode_seed100009.npz": "1bfa89bd3e43d192cd64146111e631c6882632793391581fa34a3fb80311d9e6",
+        "episode_seed100010.npz": "703fc1cde49bafc992629cc8ba411f8fdb38cc49136e021e67597d89cfd52f13",
+        "episode_seed100011.npz": "bd7a345064f59661a86bb0871309402df5631c60b0aa035379cd6a6a98dc192d",
+        "episode_seed100012.npz": "95f40d716afa40a18ed8587b5866e0b4e0c5e1625b292e7576a969c4ba7a117b",
+        "episode_seed100013.npz": "e5df9705ccbd3029587a5aa28438442662983b0796fd8467580b3e9bcb03b62b",
+        "episode_seed100014.npz": "aa164e51ea04c8d9b70000b7331a0003b444f1ab964e5c81dce406b70cc4aaa0",
+        "episode_seed100015.npz": "dfef409f768bb62d9307d7a5b49906cf3514fbff5ef23305e63eec451ea8f221",
+        "episode_seed100016.npz": "4e03fd843ffde3dd4a64290420171e68d4dc062c8ef02c5eb45f94068fb25498",
+        "episode_seed100017.npz": "487b07eb561bef3dec2ef39dc6a0f43729439e00f606db9484e430b1792839c1",
+        "episode_seed100018.npz": "4f54215e25b3ffa82d37a9f6b22856aa4a15bab6621ba839dd41f0baf2e6d6fe",
+        "episode_seed100019.npz": "759409d5f686fd301b6985faa365ba60fc0bdc660c8b5011b74acd94239e7c2c",
+        "episode_seed100020.npz": "4c22874e6e95816509e4d08137f263dd7d9f0b481fcb050880503650e17b404b",
+        "episode_seed100021.npz": "a087f00dbf4956183df5a35ee5a0a12d57d5e59d44ac7a0dd939ef9b9305f19f",
+        "episode_seed100022.npz": "ba05ffa3f4ed6613ab69d96dddda5224734aad32e71ce4faed07767ecae48c4e",
+        "episode_seed100023.npz": "b3c341d293f786af9949b339ab42423183fd295be1286486c9c57b206c7467f4",
+        "episode_seed100024.npz": "b5d3954a34bf8e0b6dcd0d72c257736878cddce2b0fac7476c88047ed85dc479",
+        "summary.json": "a3ad98214a4f23f147e7e7c09704b539290a9968e25ced825d3d2442918c04be",
+        "episodes.json": "e5b5c790a1fc6ed533ff66a2f80ec7e96403db7025316c8ae9c61b65d8a88fe4"
+      }
+    },
+    "T7": {
+      "baseline": {
+        "episode_seed100000.npz": "49b9e2a5e40b2b37b54d63b40868d8c414415fbf66559978054ed4bb5ab9b90e",
+        "episode_seed100001.npz": "d8b11bed1f75bfddbd4209a3c9da6a9be3fe949018bdbbfd1d7a3734376d1036",
+        "episode_seed100002.npz": "366f5c5e5dfa1cf83ff14af97002a037ce822238d0a0028dcf0427c41063f603",
+        "episode_seed100003.npz": "3f28529f112cc1e39349a4b7ea5411c3c267767211162fa45a5b80a57774cfb8",
+        "episode_seed100004.npz": "aec31a5ed7b9e592463e8695808e7817deb8134ea2e46999de560efdce0377b7",
+        "episode_seed100005.npz": "c827eeca1b751c06d8ca7513fdf3233daa836b7eb01d2e7b4fed68f1c37a995d",
+        "episode_seed100006.npz": "94b0ca600007d0ff6d131fc8b280d610fa36b4d8830b3c08b44745c470e21af8",
+        "episode_seed100007.npz": "d1f092089cfe48362fb8b49bb758685758f7fb6fc0e5ac90e6d48ffb27a313d3",
+        "episode_seed100008.npz": "70fe2e4104e6f2be8a0b1694e3d9decc4a2db796b2d7ce1318b6ce17cb3069b2",
+        "episode_seed100009.npz": "f82a01d180e42af25cbd9aa5355090b204d5d0378f453b2c11214171b002af9b",
+        "episode_seed100010.npz": "a7ce0fcc336e05e2f442e6cada169d447cd99aa93cf1df387d66100ba7ed506d",
+        "episode_seed100011.npz": "508a9c1e692176ba9bcfe25104d655989603db144963404b58b0097d079ae4d1",
+        "episode_seed100012.npz": "f532ff212fb48152a595dc0a5ff7b5b1b123a7c8b8199bac6de36b8ec7bcb60c",
+        "episode_seed100013.npz": "ece6075842958136fccfe9d840f3f3dbd2588b2d75c905a8de89629562314a94",
+        "episode_seed100014.npz": "57ff6ad44a9e7f25cf0c6e7f5c58c0e401bb87c0a269351db3f4bd171badf89f",
+        "episode_seed100015.npz": "18c897e53dc04eb169fc79ae5a3d05d27abfefd791d49e4a0b13fa60e1556cf9",
+        "episode_seed100016.npz": "a4e44677b1fecaceb6e671e886318f49918c362019dbf0f7bc8fa2efcb724467",
+        "episode_seed100017.npz": "28c37e4b1191ddb3b3043c926b5133d394474462004737db9e70451f724073ef",
+        "episode_seed100018.npz": "db711f43d534a61b60d526b7aa5359005a56107692b05816a48a5fb64dfdc184",
+        "episode_seed100019.npz": "4ddec9efeaa4821f1620e1a03f4c4655a0c47427ebe80f3a6689b3888633bf4e",
+        "episode_seed100020.npz": "c7ce8ae27f0c51a93dac1d77bd4451d71632b03873fe5825b65a2118dc7382cb",
+        "episode_seed100021.npz": "e8b1d937651c5a7f3c38352473479bd33beef488bb92dead914c7dbeda31ff1b",
+        "episode_seed100022.npz": "d23f9cc36361ced381a710a3647288b2489e469158597db0617ec181b1f6dab9",
+        "episode_seed100023.npz": "d7c5b19cbb7d6f548fedbab304fa8ee9444f25f4071ac4c25050a9f4758bd857",
+        "episode_seed100024.npz": "5952f03bcba83fe523c0d68cd8486cc875b309def5045346acc307d901556a08",
+        "summary.json": "05eabf371a5c4c7928d5c6888415e6546a8f599e2144c6f79dddda0bf255ce99",
+        "episodes.json": "6411be76047bd1ade1c582c7eef5eb2699da79af7f219c034350af64901a2e8d"
+      },
+      "candidate": {
+        "episode_seed100000.npz": "b3d1e2cc0c42204be1ebffe127dd221ffcd0e7967966c7d8455799d9d1bd1394",
+        "episode_seed100001.npz": "3403c337dba1f0e1b936e3f3f3a69a2fae7e2787bc8c3353d303c32777e4c69c",
+        "episode_seed100002.npz": "be03cbe7755b7af74c4a73573a61e994bd0b6b293502e957aa1ba351d7b637f1",
+        "episode_seed100003.npz": "0dd7504eb9bfd75499055b131056fbb0719cc4358fcdb06345d0cc6d52cfdf90",
+        "episode_seed100004.npz": "15bb272732f939178e2c5030edebdef03d39733e125bd0adb819c21d55be0ea7",
+        "episode_seed100005.npz": "17d6275e823901611bed6e70c8102c96086ba3dfb9c104be1127517e145f0542",
+        "episode_seed100006.npz": "f668e2678178d9a709b6fe77b678a3b8cd7a901371046e4d527e3c04159c9279",
+        "episode_seed100007.npz": "a3195adcae808398dce3d22980d29c1e81884192ada7e25a4976f9f14c9825b5",
+        "episode_seed100008.npz": "5f94479cafafea5e8d357647dadf7d18f2c5ca40f4fdf53fe51232b0341f15d1",
+        "episode_seed100009.npz": "c267e2dff85bca40c9edca9a44fb8d804af18dd18611c03ec8083effe38e58f9",
+        "episode_seed100010.npz": "6b53de26011d27b1c376e3885c7966650ba8ab2da39f79c252e242d8ee042308",
+        "episode_seed100011.npz": "b5fd688da837383ea6b483d92b1454906c52bf40f14affd8595292f46e24657b",
+        "episode_seed100012.npz": "8e472667a578f0cb9b3975117dcafa07f738807a50fe1c2c18f0b0d5f862ad6d",
+        "episode_seed100013.npz": "837e5640af9c19f1d4928bd96bf42bb512d3ef148b736aac132964b6a91833a7",
+        "episode_seed100014.npz": "7f5b2ba42dbfb664ac9273cc10579dfffe797ffdbcb07c49b70d4d8c6c5dc712",
+        "episode_seed100015.npz": "e353f63cd327693a6b5032dc49c701b5798b48c8f4c465881190065f3b5c1e8a",
+        "episode_seed100016.npz": "cef647afaf5b48850b389b7184131b7ed4f1471087c0fba8cfeed5e9c65f0b75",
+        "episode_seed100017.npz": "92f27a4d4f97ff788752e579e49cbaa88723ac813561c5b0f76f7e42de1335ff",
+        "episode_seed100018.npz": "384d75c2aea3d25d2522c058622404263dfb6fa14d117f1e54800a6a4b30b938",
+        "episode_seed100019.npz": "65fcd04f4e0de8c650adb92c244b90c68ff840044d47c37a35ecb4ffa4329a74",
+        "episode_seed100020.npz": "242ce85f70f486c88b4fe33803a59b498512b9cc7d5a6c2958b8b2cf9ec49b65",
+        "episode_seed100021.npz": "364b4c0827e9e60351df0068aa01131db26b27f10c9fa60eeb3ee925dd0142b2",
+        "episode_seed100022.npz": "78e15df65f04a6ecef2716adf94227d7f03be10f80e24c2e1c82986c4830ca80",
+        "episode_seed100023.npz": "89fa118ab3b00a4380f0df9a7c04e9717e5ebb3721037b16ff6eb2e5e57b1958",
+        "episode_seed100024.npz": "581325a4505d0930a609b290ba554cf779dd56e6746a4ee0063ee0646509998a",
+        "summary.json": "81cfbd1cf5ab51406d11c34b0e4a7b68f765358e0e5550973afa9485287ab8d0",
+        "episodes.json": "5194eb0d9de6afa7a9c058ace1e500d8913a40f3731a7a4d890916cad492b8a7"
+      }
+    }
+  },
+  "run_metadata_sha256": "c74f16201c7598f5ed9bba509778b6fe58030472e2547a2ba26ce8d8b60af9d4",
+  "evaluation_validation_sha256": "54ea4d4cf4ac98ff086b1d1458cfae819fbdec07de82d991a3363cb4c17b86d7",
+  "independent_holdout": false,
+  "analysis_source_sha256": "cd3a47e913a92348a01b2edee032ae4cd0ff00870d7bbdddfc9fb41faae16eea",
+  "classifier_source_sha256": "3dbc244614f77d5a34a29664587193e2159721ef6a1ae25a004f9e2ef83978d4",
+  "method": {
+    "success_ci": "95% Clopper-Pearson intervals for each condition",
+    "paired_test": "Two-sided exact McNemar binomial test on discordant pairs; unadjusted exploratory p-values",
+    "jump": "max absolute difference across 14 arm targets; inter-action comparisons exclude initial reset-to-first command",
+    "cap_verification": "Includes first applied command against saved initial target; checks previous-target chain, physical limits and unchanged gripper outputs",
+    "lift": "Maximum object center Z minus initial Z from pre-action traces; <3cm is diagnostic, not official grasp success",
+    "tracking": "Pre-action measured arm positions versus previous applied target; current-target gap is a new command demand, not realized post-action error",
+    "baseline_subset": "Only first 25 seeds100000..100024 in T1/T3/T7, never all50 or all10 tasks"
+  },
+  "limitations": [
+    "Only three tasks, 25 initial layouts each, one model and one rollout per condition; no repeated-run variability estimate.",
+    "These public evaluation seeds informed the hypothesis: this is a diagnostic pilot, not an independent holdout evaluation.",
+    "The same nominal seeds pair reset configurations; RTX rendering is not bitwise deterministic, and simulator variability/instrumentation remain possible influences.",
+    "Success intervals are per-condition binomial intervals, not a confidence interval for the paired improvement.",
+    "Pooled 75-episode statistics are descriptive across three tasks; shared seeds/task differences can violate independent identical-trial assumptions.",
+    "Failure classification and 3cm lift/drawer thresholds are heuristics, not changes to the official success criterion.",
+    "Boundary/jump statistics pool transitions and are weighted by episode length; success causes early termination.",
+    "Baseline logs contain raw policy targets, not independently captured applied targets or measured arm positions.",
+    "Reduced target jumps alone do not establish improved physical contact, tracking, or task success.",
+    "Wall time includes changed trajectory duration and instrumentation; it is not an isolated inference-latency benchmark."
+  ]
+}

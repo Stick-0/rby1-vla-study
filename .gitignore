@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+datasets/
+runtime/
+runs/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.npz
+*.parquet
+*.mp4
+*.zip
+*.pdf
+.DS_Store

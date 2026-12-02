@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-11-27T19:30:33+09:00",
+  "episodes": 250,
+  "successes": 125,
+  "macro_average": 0.5000000000000001,
+  "tasks": [
+    {
+      "task": "T1",
+      "episodes": 25,
+      "successes": 20,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T2",
+      "episodes": 25,
+      "successes": 13,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T3",
+      "episodes": 25,
+      "successes": 9,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T4",
+      "episodes": 25,
+      "successes": 8,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T5",
+      "episodes": 25,
+      "successes": 16,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T6",
+      "episodes": 25,
+      "successes": 23,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T7",
+      "episodes": 25,
+      "successes": 1,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T8",
+      "episodes": 25,
+      "successes": 22,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T9",
+      "episodes": 25,
+      "successes": 10,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    },
+    {
+      "task": "T10",
+      "episodes": 25,
+      "successes": 3,
+      "status": "PASS",
+      "action_interval_verified": 10,
+      "finite_actions": true,
+      "diagnostic_errors": 0
+    }
+  ],
+  "gpu_peak_mib": 5632,
+  "within_16gib": true,
+  "model_unchanged": true,
+  "matched_seeds_verified": true
+}

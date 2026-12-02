@@ -1,0 +1,23 @@
+{
+  "task": "T7",
+  "instruction": "Open the top layer of the drawer and put the bowl inside.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 1,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 1254,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 65.3,
+  "videos": {
+    "success": "T7_success_seed100022.mp4",
+    "failure": "T7_failure_seed100000.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 10,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 3084,
+  "select_action_wall_seconds": 442.65737
+}

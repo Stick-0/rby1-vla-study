@@ -1,0 +1,23 @@
+{
+  "task": "T4",
+  "instruction": "Open the top drawer of the cabinet.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_recovery_only_finetune_20261130/checkpoints/005000/pretrained_model",
+  "episodes": 25,
+  "successes": 5,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 516,
+  "seeds": [
+    200000,
+    200024
+  ],
+  "wall_minutes": 12.6,
+  "videos": {
+    "success": "T4_success_seed200002.mp4",
+    "failure": "T4_failure_seed200000.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 247,
+  "select_action_wall_seconds": 75.06467500000001
+}

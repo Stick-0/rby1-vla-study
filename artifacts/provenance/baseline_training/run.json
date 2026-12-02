@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-11-26T11:18:55+09:00",
+  "requested_command": "./vla_lab/train_smolvla.sh --output_dir ~/vla_lab_runs/smolvla_t1_t10",
+  "activation": "source /home/jm/robot_sim/vla/activate.sh",
+  "dataset": "/home/jm/datasets/vla_lab/merged/RBY1-T1-T10-Oracle",
+  "dataset_episodes": 500,
+  "dataset_frames": 188315,
+  "base_policy": "lerobot/smolvla_base",
+  "steps": 25000,
+  "batch_size": 16,
+  "seed": 1000,
+  "save_freq": 5000,
+  "scheduler_decay_steps": 25000,
+  "pytorch_memory_cap_gib": 7.0,
+  "monitor": "vla_lab/scripts/vram_monitor.py",
+  "training_script_sha256": "a82400c5bef7c79bc2a30ad1a5b5b54b5ce670aa3dd887f7584c383be090bfbe",
+  "output_directory": "/home/jm/vla_lab_runs/smolvla_t1_t10",
+  "physical_output_directory": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10",
+  "log": "/home/jm/robot_sim/vla/runs/train_smolvla_20261126/train.log",
+  "manual_log_alias": "/home/jm/vla_lab_runs/train.log",
+  "launcher_pid": 424485,
+  "launched_at": "2026-11-26T11:19:15+09:00"
+}

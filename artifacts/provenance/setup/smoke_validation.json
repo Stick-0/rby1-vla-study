@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "summary": {
+    "task": "T1",
+    "attempts": 1,
+    "saved": 1,
+    "oracle_success_rate": 1.0,
+    "seeds": [
+      0,
+      0
+    ],
+    "failures_by_stage": {},
+    "mean_seconds_saved": 17.2,
+    "wall_minutes_this_run": 0.5,
+    "output": "/home/jm/datasets/vla_lab/_smoke/T1/oracle",
+    "raw": "/home/jm/datasets/vla_lab/_smoke/T1/oracle_raw"
+  },
+  "self_contacts": {},
+  "all_raw_arrays_finite": true,
+  "validation": {
+    "episodes": 1,
+    "frames": 258,
+    "fps": 15,
+    "format": "rby1",
+    "numeric_arrays_exact_to_raw": true,
+    "all_video_frame_counts_match": true,
+    "max_raw_to_video_mse": 11.388262803819444,
+    "episode_checks": [
+      {
+        "episode_index": 0,
+        "frames": 258,
+        "max_camera_clock_error_s": 0.0,
+        "max_state_action_difference": 0.06762167811393738,
+        "is_smoke_test": false
+      }
+    ],
+    "video_probes": [
+      {
+        "path": "/home/jm/datasets/vla_lab/_smoke/T1/oracle/videos/observation.images.front/chunk-000/file-000.mp4",
+        "nb_frames": 258,
+        "width": 640,
+        "height": 480,
+        "r_frame_rate": "15"
+      },
+      {
+        "path": "/home/jm/datasets/vla_lab/_smoke/T1/oracle/videos/observation.images.right/chunk-000/file-000.mp4",
+        "nb_frames": 258,
+        "width": 480,
+        "height": 640,
+        "r_frame_rate": "15"
+      },
+      {
+        "path": "/home/jm/datasets/vla_lab/_smoke/T1/oracle/videos/observation.images.left/chunk-000/file-000.mp4",
+        "nb_frames": 258,
+        "width": 480,
+        "height": 640,
+        "r_frame_rate": "15"
+      }
+    ]
+  },
+  "torchcodec_videos": [
+    {
+      "path": "/home/jm/datasets/vla_lab/_smoke/T1/oracle/videos/observation.images.front/chunk-000/file-000.mp4",
+      "frames": 258,
+      "sample_shape": [
+        3,
+        3,
+        480,
+        640
+      ]
+    },
+    {
+      "path": "/home/jm/datasets/vla_lab/_smoke/T1/oracle/videos/observation.images.left/chunk-000/file-000.mp4",
+      "frames": 258,
+      "sample_shape": [
+        3,
+        3,
+        640,
+        480
+      ]
+    },
+    {
+      "path": "/home/jm/datasets/vla_lab/_smoke/T1/oracle/videos/observation.images.right/chunk-000/file-000.mp4",
+      "frames": 258,
+      "sample_shape": [
+        3,
+        3,
+        640,
+        480
+      ]
+    }
+  ]
+}

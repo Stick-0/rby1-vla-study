@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-11-26T11:20:29+09:00",
+  "training_still_running": true,
+  "observed_step": 200,
+  "last_metric_line": "INFO 2026-11-26 11:20:10 ot_train.py:423 step:200 smpl:3K ep:8 epch:0.02 loss:0.881 grdn:2.641 lr:1.5e-05 updt_s:0.216 data_s:0.011",
+  "loss": 0.881,
+  "gradient_norm": 2.641,
+  "gpu_peak_mib_so_far": 6742,
+  "settings_match_course": true,
+  "data_episodes": 500,
+  "data_frames": 188315,
+  "checkpoints_expected_every": 5000
+}

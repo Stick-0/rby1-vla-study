@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "target_names": [
+    "left_object_held_visual",
+    "placement_completed_visual"
+  ],
+  "annotations": [
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 218,
+      "end_frame_exclusive": 258,
+      "checked_frames": [
+        218,
+        238,
+        257
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 218,
+      "end_frame_exclusive": 258,
+      "checked_frames": [
+        218,
+        238,
+        257
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 220,
+      "end_frame_exclusive": 260,
+      "checked_frames": [
+        220,
+        240,
+        259
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 220,
+      "end_frame_exclusive": 260,
+      "checked_frames": [
+        220,
+        240,
+        259
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 222,
+      "end_frame_exclusive": 262,
+      "checked_frames": [
+        222,
+        242,
+        261
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 222,
+      "end_frame_exclusive": 262,
+      "checked_frames": [
+        222,
+        242,
+        261
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 222,
+      "end_frame_exclusive": 262,
+      "checked_frames": [
+        222,
+        242,
+        261
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 222,
+      "end_frame_exclusive": 262,
+      "checked_frames": [
+        222,
+        242,
+        261
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 219,
+      "end_frame_exclusive": 259,
+      "checked_frames": [
+        219,
+        239,
+        258
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 219,
+      "end_frame_exclusive": 259,
+      "checked_frames": [
+        219,
+        239,
+        258
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 217,
+      "end_frame_exclusive": 257,
+      "checked_frames": [
+        217,
+        237,
+        256
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 217,
+      "end_frame_exclusive": 257,
+      "checked_frames": [
+        217,
+        237,
+        256
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 228,
+      "end_frame_exclusive": 268,
+      "checked_frames": [
+        228,
+        248,
+        267
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate."
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 228,
+      "end_frame_exclusive": 268,
+      "checked_frames": [
+        228,
+        248,
+        267
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations."
+    }
+  ],
+  "annotation_method": "Assistant directly inspected front and left wrist RGB montages. Sparse checked frames expanded only across conservative stable intervals; intervening frames are weak interval labels. No actions, oracle phase, or simulator object state used."
+}

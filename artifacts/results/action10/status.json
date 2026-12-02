@@ -1,0 +1,83 @@
+{
+  "status": "complete",
+  "pid": 555001,
+  "started_at": "2026-11-27T11:22:41+09:00",
+  "updated_at": "2026-11-27T19:30:44+09:00",
+  "output_directory": "/home/jm/robot_sim/vla/runs/eval_smolvla_action10_n25_20261127",
+  "target_episodes": 250,
+  "evaluated": 250,
+  "successes": 125,
+  "n_action_steps": 10,
+  "chunk_size": 50,
+  "episodes_per_task": 25,
+  "current_task": null,
+  "html_report": "/home/jm/robot_sim/vla/reports/failure_analysis_20261127/failure_analysis.html",
+  "report_updated": true,
+  "tasks": {
+    "T1": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 20,
+      "last_seed": 100024
+    },
+    "T2": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 13,
+      "last_seed": 100024
+    },
+    "T3": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 9,
+      "last_seed": 100024
+    },
+    "T4": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 8,
+      "last_seed": 100024
+    },
+    "T5": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 16,
+      "last_seed": 100024
+    },
+    "T6": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 23,
+      "last_seed": 100024
+    },
+    "T7": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 1,
+      "last_seed": 100024
+    },
+    "T8": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 22,
+      "last_seed": 100024
+    },
+    "T9": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 10,
+      "last_seed": 100024
+    },
+    "T10": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 3,
+      "last_seed": 100024
+    }
+  },
+  "task_pid": null,
+  "gpu_peak_mib": 5632,
+  "evaluation_finished_at": "2026-11-27T19:30:33+09:00",
+  "finished_at": "2026-11-27T19:30:44+09:00",
+  "macro_average": 0.5000000000000001
+}

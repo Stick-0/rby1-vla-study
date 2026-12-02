@@ -1,0 +1,980 @@
+{
+  "schema": "vla-public-experiment-summary-v1",
+  "evidence_cutoff": "Completed GT-pose paired evaluation and appended report, 2026-12-02",
+  "experiments": [
+    {
+      "id": "baseline",
+      "status": "complete",
+      "episodes": 500,
+      "successes": 274,
+      "success_rate": 0.548,
+      "tasks": [
+        {
+          "task": "T1",
+          "episodes": 50,
+          "successes": 41,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 542,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T1/summary.json",
+          "evidence_sha256": "45e1f03496d58f8347cc4b721a3e72931dedb47658b1f235db5089a6b306c78d"
+        },
+        {
+          "task": "T2",
+          "episodes": 50,
+          "successes": 24,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 528,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T2/summary.json",
+          "evidence_sha256": "92415a5b334bfe61a1275ad04bd490504743c6080b71a129058ee8d3d89cf743"
+        },
+        {
+          "task": "T3",
+          "episodes": 50,
+          "successes": 12,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 760,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T3/summary.json",
+          "evidence_sha256": "edf5d373bf700fd4e23da9256b768237819528564c786655a5cd8b98b7216ca4"
+        },
+        {
+          "task": "T4",
+          "episodes": 50,
+          "successes": 24,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 516,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T4/summary.json",
+          "evidence_sha256": "21a748ca5e08552074a20a4b6142d5e0d7ddda09a2fae1a61218450a206ab0fb"
+        },
+        {
+          "task": "T5",
+          "episodes": 50,
+          "successes": 40,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 812,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T5/summary.json",
+          "evidence_sha256": "4c4c6da5ed198913479b4576905ea3d889d6fbe48181d5b87cac32195b11058d"
+        },
+        {
+          "task": "T6",
+          "episodes": 50,
+          "successes": 49,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 428,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T6/summary.json",
+          "evidence_sha256": "24b5e4443b42595a60eefa19d5d2b24dc26458722429978404a3e16752589059"
+        },
+        {
+          "task": "T7",
+          "episodes": 50,
+          "successes": 8,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 1254,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T7/summary.json",
+          "evidence_sha256": "05eabf371a5c4c7928d5c6888415e6546a8f599e2144c6f79dddda0bf255ce99"
+        },
+        {
+          "task": "T8",
+          "episodes": 50,
+          "successes": 43,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 594,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T8/summary.json",
+          "evidence_sha256": "acbb91a04d98d97e44d1dd3726bb1359d976864d6bbba131acf1bf34b3f7f477"
+        },
+        {
+          "task": "T9",
+          "episodes": 50,
+          "successes": 25,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 1044,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T9/summary.json",
+          "evidence_sha256": "5a1b1163e2dd6ea3b7dd7b78407b64b7c7357ad260a79054c0c86782cd1eae80"
+        },
+        {
+          "task": "T10",
+          "episodes": 50,
+          "successes": 8,
+          "seeds": [
+            100000,
+            100049
+          ],
+          "horizon_steps": 1296,
+          "evidence": "vla/runs/eval_smolvla_t1_t10/T10/summary.json",
+          "evidence_sha256": "2bdd79d1e484f535af7c949c686073310ecb96c3b054f67d0be39179bcbf7f91"
+        }
+      ],
+      "training_steps": 25000,
+      "training_episodes": 500,
+      "chunk_size": 50,
+      "n_action_steps": 50
+    },
+    {
+      "id": "action10",
+      "status": "complete",
+      "episodes": 250,
+      "successes": 125,
+      "success_rate": 0.5,
+      "tasks": [
+        {
+          "task": "T1",
+          "episodes": 25,
+          "successes": 20,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 542,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T1/summary.json",
+          "evidence_sha256": "04ab466d1494c41ae08a46f02de8faed74eb763a407134107396df81ba4580e0"
+        },
+        {
+          "task": "T2",
+          "episodes": 25,
+          "successes": 13,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 528,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T2/summary.json",
+          "evidence_sha256": "20d8d7e044f116bca08566f4357171b07f81cc94cac859e326aea6357d2ff31a"
+        },
+        {
+          "task": "T3",
+          "episodes": 25,
+          "successes": 9,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 760,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T3/summary.json",
+          "evidence_sha256": "b74e08e6a31050b223b804feafb000e2fee2b76692aaed639b3a4cccb9452c25"
+        },
+        {
+          "task": "T4",
+          "episodes": 25,
+          "successes": 8,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 516,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T4/summary.json",
+          "evidence_sha256": "fc00cc976719efa0241ffbedfae38bd582da420b7a89db06dcd991ae968b4def"
+        },
+        {
+          "task": "T5",
+          "episodes": 25,
+          "successes": 16,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 812,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T5/summary.json",
+          "evidence_sha256": "2ed67e31768f17a0fa5d32babed33ea315694e9958328fcdb838ca7d068b6d89"
+        },
+        {
+          "task": "T6",
+          "episodes": 25,
+          "successes": 23,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 428,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T6/summary.json",
+          "evidence_sha256": "52523a5dc9acc7d2ecb12653e36edbbf28165dd22643498c1cd370e3b7023f77"
+        },
+        {
+          "task": "T7",
+          "episodes": 25,
+          "successes": 1,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 1254,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T7/summary.json",
+          "evidence_sha256": "a8ef81c3221adb1f2209b6be9aea353bf130bf6ea48f1eb034f73587587210b2"
+        },
+        {
+          "task": "T8",
+          "episodes": 25,
+          "successes": 22,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 594,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T8/summary.json",
+          "evidence_sha256": "486ff873787813053ca59918a4cdfdcfc8bca475970626a09bae88b34235d898"
+        },
+        {
+          "task": "T9",
+          "episodes": 25,
+          "successes": 10,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 1044,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T9/summary.json",
+          "evidence_sha256": "6f6cd23d16fd74a135b4a1fb9a0973b089fa04b997e29c08c372f0db90138ca3"
+        },
+        {
+          "task": "T10",
+          "episodes": 25,
+          "successes": 3,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 1296,
+          "evidence": "vla/runs/eval_smolvla_action10_n25_20261127/T10/summary.json",
+          "evidence_sha256": "a4ee6002f2932c25b16683ac0136a450a7897cf1e6d5aba25fde20a79a34758d"
+        }
+      ],
+      "additional_training_steps": 0,
+      "chunk_size": 50,
+      "n_action_steps": 10,
+      "paired": {
+        "episodes": 250,
+        "baseline_successes": 126,
+        "candidate_successes": 125,
+        "baseline_rate": 0.504,
+        "candidate_rate": 0.5,
+        "delta_pp": -0.4,
+        "gains": 43,
+        "losses": 44,
+        "both_success": 82,
+        "both_failure": 81,
+        "mcnemar_exact_two_sided_p": 1.0
+      },
+      "paired_evidence": "vla/reports/failure_analysis_20261127/comparison_action10_n25.json"
+    },
+    {
+      "id": "recovery_mix",
+      "status": "complete",
+      "episodes": 250,
+      "successes": 101,
+      "success_rate": 0.404,
+      "tasks": [
+        {
+          "task": "T1",
+          "episodes": 25,
+          "successes": 4,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 542,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T1/summary.json",
+          "evidence_sha256": "1ea3c9d3e8f027013b40262fcd9d85b7e595890ea6e5ffb4cbf1708d5dfc3d5e"
+        },
+        {
+          "task": "T2",
+          "episodes": 25,
+          "successes": 8,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 528,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T2/summary.json",
+          "evidence_sha256": "5f47b19101b4a1b97bf0ff344e97123d167ab21944b0d2cccd5a07d17effec19"
+        },
+        {
+          "task": "T3",
+          "episodes": 25,
+          "successes": 2,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 760,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T3/summary.json",
+          "evidence_sha256": "d8cbc00810126e96dfe5c62caa6b014c915c5b19946445f289ad73e89d6767c3"
+        },
+        {
+          "task": "T4",
+          "episodes": 25,
+          "successes": 11,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 516,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T4/summary.json",
+          "evidence_sha256": "2158391e93a489db12b4813ae7d7e172ce0198cf7582ca0557bbb761ce436827"
+        },
+        {
+          "task": "T5",
+          "episodes": 25,
+          "successes": 22,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 812,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T5/summary.json",
+          "evidence_sha256": "87fc316bce76cc2027bb14d083b64c460839927becfe18a7b97a9bd75eb50065"
+        },
+        {
+          "task": "T6",
+          "episodes": 25,
+          "successes": 25,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 428,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T6/summary.json",
+          "evidence_sha256": "b4a45562063907d436cca295dca1ca72524c70cfdf693ec0682357a194c70f9a"
+        },
+        {
+          "task": "T7",
+          "episodes": 25,
+          "successes": 3,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 1254,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T7/summary.json",
+          "evidence_sha256": "ca92793d6d770ff58d52d8e45f5431db071dbd3e339377bf93e83e2bdaf7b816"
+        },
+        {
+          "task": "T8",
+          "episodes": 25,
+          "successes": 18,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 594,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T8/summary.json",
+          "evidence_sha256": "26705c334c548b2b54b57263f4213a3f0efac2712afef4296a339b8a6521dd42"
+        },
+        {
+          "task": "T9",
+          "episodes": 25,
+          "successes": 4,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 1044,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T9/summary.json",
+          "evidence_sha256": "b6ff2735fd39419c2fb327fc84e8ce9e8b8f8969d3e62f2dba7247659858c4e3"
+        },
+        {
+          "task": "T10",
+          "episodes": 25,
+          "successes": 4,
+          "seeds": [
+            200000,
+            200024
+          ],
+          "horizon_steps": 1296,
+          "evidence": "vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/T10/summary.json",
+          "evidence_sha256": "82227d553e6b6478d604194fd68f27915ee4bc449dfaf6f6cd1fc54dfc2bf3ae"
+        }
+      ],
+      "training_steps": 25000,
+      "original_episodes": 250,
+      "recovery_episodes": 250,
+      "initial_policy": "lerobot/smolvla_base",
+      "chunk_size": 50,
+      "n_action_steps": 50,
+      "paired_with_original": false
+    },
+    {
+      "id": "recovery_only_finetune",
+      "training_status": "complete",
+      "baseline_training_steps": 25000,
+      "additional_training_steps": 5000,
+      "recovery_episodes": 250,
+      "baseline_episodes_in_additional_training": 0,
+      "evaluation_status": "cancelled",
+      "experiment_disposition": "discarded",
+      "resume_allowed": false,
+      "planned_episodes": 250,
+      "completed_episodes": 103,
+      "completed_successes": 7,
+      "final_aggregate_success_rate": null,
+      "tasks": [
+        {
+          "task": "T1",
+          "episodes": 25,
+          "successes": 1,
+          "task_completed": true,
+          "evidence": "vla/runs/eval_smolvla_recovery_only_finetune_action50_n25_20261130/T1/episodes.json",
+          "evidence_sha256": "a85eb8835b5313ef18c69228abec82b5a3ea7d6f9875d085a71da080191ccf79"
+        },
+        {
+          "task": "T2",
+          "episodes": 25,
+          "successes": 0,
+          "task_completed": true,
+          "evidence": "vla/runs/eval_smolvla_recovery_only_finetune_action50_n25_20261130/T2/episodes.json",
+          "evidence_sha256": "ce437c4da24a425576a7dd9945c6a002862ba8aefd60cbbaf0083b4822686e05"
+        },
+        {
+          "task": "T3",
+          "episodes": 25,
+          "successes": 0,
+          "task_completed": true,
+          "evidence": "vla/runs/eval_smolvla_recovery_only_finetune_action50_n25_20261130/T3/episodes.json",
+          "evidence_sha256": "d14aea863810b30f0eb825675057fe9f561828a8eadf4c566cd7e9e9d1d3d0bd"
+        },
+        {
+          "task": "T4",
+          "episodes": 25,
+          "successes": 5,
+          "task_completed": true,
+          "evidence": "vla/runs/eval_smolvla_recovery_only_finetune_action50_n25_20261130/T4/episodes.json",
+          "evidence_sha256": "9f3a2cff25a9293f3ef6362ae2fec65773a59b38f522a86e03b126387b853ce1"
+        },
+        {
+          "task": "T5",
+          "episodes": 3,
+          "successes": 1,
+          "task_completed": false,
+          "evidence": "vla/runs/eval_smolvla_recovery_only_finetune_action50_n25_20261130/T5/episodes.json",
+          "evidence_sha256": "699297e090db96d88042fc94061df9bc2644a3eb4709ea1ad8f6e2674aab485f"
+        }
+      ],
+      "cancellation_evidence": "vla/runs/eval_smolvla_recovery_only_finetune_action50_n25_20261130/cancellation.json",
+      "cancellation_sha256": "79c7671cfe57e9002cd1496cb3f606aab5d820264af58f141edad6b9ce71ad24"
+    },
+    {
+      "id": "joint_target_slew",
+      "status": "complete",
+      "episodes": 75,
+      "successes": 31,
+      "success_rate": 0.41333333333333333,
+      "tasks": [
+        {
+          "task": "T1",
+          "episodes": 25,
+          "successes": 21,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 542,
+          "evidence": "vla/runs/eval_smolvla_joint_slew08_action50_T1_T3_T7_n25_20261130/T1/summary.json",
+          "evidence_sha256": "691284f86e34133906be7ef2ce9597f88e8c265c05e9b3447926a80c03b2c83f"
+        },
+        {
+          "task": "T3",
+          "episodes": 25,
+          "successes": 4,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 760,
+          "evidence": "vla/runs/eval_smolvla_joint_slew08_action50_T1_T3_T7_n25_20261130/T3/summary.json",
+          "evidence_sha256": "a3ad98214a4f23f147e7e7c09704b539290a9968e25ced825d3d2442918c04be"
+        },
+        {
+          "task": "T7",
+          "episodes": 25,
+          "successes": 6,
+          "seeds": [
+            100000,
+            100024
+          ],
+          "horizon_steps": 1254,
+          "evidence": "vla/runs/eval_smolvla_joint_slew08_action50_T1_T3_T7_n25_20261130/T7/summary.json",
+          "evidence_sha256": "81cfbd1cf5ab51406d11c34b0e4a7b68f765358e0e5550973afa9485287ab8d0"
+        }
+      ],
+      "additional_training_steps": 0,
+      "joint_target_speed_rad_s": 0.8,
+      "chunk_size": 50,
+      "n_action_steps": 50,
+      "paired": {
+        "episodes": 75,
+        "baseline_successes": 28,
+        "candidate_successes": 31,
+        "baseline_rate": 0.37333333333333335,
+        "candidate_rate": 0.41333333333333333,
+        "rate_difference_pp": 4.0,
+        "baseline_ci95": [
+          0.26430191165650824,
+          0.49269536998870556
+        ],
+        "candidate_ci95": [
+          0.3007536336890517,
+          0.532972858659621
+        ],
+        "both_success": 25,
+        "both_failure": 41,
+        "failure_to_success": 6,
+        "success_to_failure": 3,
+        "mcnemar_exact_two_sided_p": 0.5078125,
+        "discordant_pairs": 9
+      },
+      "paired_evidence": "vla/runs/eval_smolvla_joint_slew08_action50_T1_T3_T7_n25_20261130/analysis/comparison.json"
+    },
+    {
+      "id": "state_observer",
+      "status": "complete",
+      "baseline_training_steps": 25000,
+      "additional_training_steps_per_arm": 5000,
+      "training_episodes": 450,
+      "chunk_size": 50,
+      "n_action_steps": 50,
+      "control": {
+        "id": "control",
+        "status": "complete",
+        "episodes": 75,
+        "successes": 28,
+        "success_rate": 0.37333333333333335,
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 25,
+            "successes": 15,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 542,
+            "evidence": "vla/runs/state_observer_20261201/control/eval/T1/summary.json",
+            "evidence_sha256": "897ff7a5b6541ce374264c9e929b13568d6ace22079db8b67f92e28a0f1c3f0c"
+          },
+          {
+            "task": "T3",
+            "episodes": 25,
+            "successes": 9,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 760,
+            "evidence": "vla/runs/state_observer_20261201/control/eval/T3/summary.json",
+            "evidence_sha256": "057dc5a3cafd36468f824a3e2f0a6916b6abd028c660a0fe55d8bf4928082635"
+          },
+          {
+            "task": "T7",
+            "episodes": 25,
+            "successes": 4,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 1254,
+            "evidence": "vla/runs/state_observer_20261201/control/eval/T7/summary.json",
+            "evidence_sha256": "eb12d8f5e67d03f6f27c54fe379724fc3fdacd1f2e6677ddef444b546a1a0eb1"
+          }
+        ]
+      },
+      "candidate": {
+        "id": "candidate",
+        "status": "complete",
+        "episodes": 75,
+        "successes": 33,
+        "success_rate": 0.44,
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 25,
+            "successes": 21,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 542,
+            "evidence": "vla/runs/state_observer_20261201/candidate/eval/T1/summary.json",
+            "evidence_sha256": "064805adb3ada4ab96d67aff14091badca221bcf9cd707ebe3fefb38205675b2"
+          },
+          {
+            "task": "T3",
+            "episodes": 25,
+            "successes": 5,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 760,
+            "evidence": "vla/runs/state_observer_20261201/candidate/eval/T3/summary.json",
+            "evidence_sha256": "ab59facefdcaf3c767c96a0619ab9836483184109ecea047eabcf71b4e5e767f"
+          },
+          {
+            "task": "T7",
+            "episodes": 25,
+            "successes": 7,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 1254,
+            "evidence": "vla/runs/state_observer_20261201/candidate/eval/T7/summary.json",
+            "evidence_sha256": "189f254756d2a2dc6e575b26b288196773f5ef1cd10aafe18a8dce094482c1a9"
+          }
+        ]
+      },
+      "paired": {
+        "episodes": 75,
+        "control_successes": 28,
+        "candidate_successes": 33,
+        "control_rate": 0.37333333333333335,
+        "candidate_rate": 0.44,
+        "difference_pp": 6.666666666666667,
+        "control_ci95": [
+          0.26430191165650824,
+          0.49269536998870556
+        ],
+        "candidate_ci95": [
+          0.3254671980158732,
+          0.5594177779667648
+        ],
+        "both_success": 23,
+        "both_failure": 37,
+        "failure_to_success": 10,
+        "success_to_failure": 5,
+        "mcnemar_exact_two_sided_p": 0.3017578125
+      },
+      "paired_evidence": "vla/runs/state_observer_20261201/analysis/comparison.json",
+      "comparison_sha256": "e2f5183d1580e356679ee23acb06a2ba1daf0957e859ebd14cd833196d62afcb",
+      "task_pairs": [
+        {
+          "task": "T1",
+          "paired": {
+            "episodes": 25,
+            "control_successes": 15,
+            "candidate_successes": 21,
+            "control_rate": 0.6,
+            "candidate_rate": 0.84,
+            "difference_pp": 24.0,
+            "control_ci95": [
+              0.38665349625683987,
+              0.788745193534858
+            ],
+            "candidate_ci95": [
+              0.6391715455407279,
+              0.9546205476282904
+            ],
+            "both_success": 15,
+            "both_failure": 4,
+            "failure_to_success": 6,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 0.03125
+          }
+        },
+        {
+          "task": "T3",
+          "paired": {
+            "episodes": 25,
+            "control_successes": 9,
+            "candidate_successes": 5,
+            "control_rate": 0.36,
+            "candidate_rate": 0.2,
+            "difference_pp": -16.0,
+            "control_ci95": [
+              0.17971682058365537,
+              0.5747936504461505
+            ],
+            "candidate_ci95": [
+              0.06831146401248402,
+              0.4070374322786773
+            ],
+            "both_success": 5,
+            "both_failure": 16,
+            "failure_to_success": 0,
+            "success_to_failure": 4,
+            "mcnemar_exact_two_sided_p": 0.125
+          }
+        },
+        {
+          "task": "T7",
+          "paired": {
+            "episodes": 25,
+            "control_successes": 4,
+            "candidate_successes": 7,
+            "control_rate": 0.16,
+            "candidate_rate": 0.28,
+            "difference_pp": 12.0,
+            "control_ci95": [
+              0.04537945237170958,
+              0.3608284544592721
+            ],
+            "candidate_ci95": [
+              0.12071668850406661,
+              0.49387682180625553
+            ],
+            "both_success": 3,
+            "both_failure": 17,
+            "failure_to_success": 4,
+            "success_to_failure": 1,
+            "mcnemar_exact_two_sided_p": 0.375
+          }
+        }
+      ]
+    },
+    {
+      "id": "gt_pose",
+      "status": "complete",
+      "baseline_training_steps": 25000,
+      "additional_training_steps_per_arm": 5000,
+      "training_episodes": 450,
+      "chunk_size": 50,
+      "n_action_steps": 50,
+      "control": {
+        "id": "control",
+        "status": "complete",
+        "episodes": 75,
+        "successes": 30,
+        "success_rate": 0.4,
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 25,
+            "successes": 18,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 542,
+            "evidence": "vla/runs/gt_pose_20261202/control/eval/T1/summary.json",
+            "evidence_sha256": "e9dbceafcf73422bc47e3b5cab3269b5aeed9a2d7eda4a1a12a58cd85192d588"
+          },
+          {
+            "task": "T3",
+            "episodes": 25,
+            "successes": 6,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 760,
+            "evidence": "vla/runs/gt_pose_20261202/control/eval/T3/summary.json",
+            "evidence_sha256": "a0d65b06887b3a5174c071580d94f444f84619bd947ee1108802b013affca65a"
+          },
+          {
+            "task": "T7",
+            "episodes": 25,
+            "successes": 6,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 1254,
+            "evidence": "vla/runs/gt_pose_20261202/control/eval/T7/summary.json",
+            "evidence_sha256": "18f64c8a03198dad7b02895f45096cde30f329730fffdecc47f372955a306c18"
+          }
+        ]
+      },
+      "candidate": {
+        "id": "candidate",
+        "status": "complete",
+        "episodes": 75,
+        "successes": 33,
+        "success_rate": 0.44,
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 25,
+            "successes": 18,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 542,
+            "evidence": "vla/runs/gt_pose_20261202/candidate/eval/T1/summary.json",
+            "evidence_sha256": "f154d04d0ee62c410ebc75755708e6597cb942f34bdbec2b9d0f9af4e404be36"
+          },
+          {
+            "task": "T3",
+            "episodes": 25,
+            "successes": 7,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 760,
+            "evidence": "vla/runs/gt_pose_20261202/candidate/eval/T3/summary.json",
+            "evidence_sha256": "72c564f21f5dd434c479e1618b196b8568f49310117b4e1f7e1d52b00736012f"
+          },
+          {
+            "task": "T7",
+            "episodes": 25,
+            "successes": 8,
+            "seeds": [
+              100000,
+              100024
+            ],
+            "horizon_steps": 1254,
+            "evidence": "vla/runs/gt_pose_20261202/candidate/eval/T7/summary.json",
+            "evidence_sha256": "b4cde6aa82f5161ae2217655013e73088977cc2c4f0bf4d9b7a4a6b19c6fa249"
+          }
+        ]
+      },
+      "paired": {
+        "episodes": 75,
+        "control_successes": 30,
+        "candidate_successes": 33,
+        "control_rate": 0.4,
+        "candidate_rate": 0.44,
+        "difference_pp": 4.0,
+        "control_ci95": [
+          0.28851922742842123,
+          0.5196295307456509
+        ],
+        "candidate_ci95": [
+          0.3254671980158732,
+          0.5594177779667648
+        ],
+        "both_success": 27,
+        "both_failure": 39,
+        "failure_to_success": 6,
+        "success_to_failure": 3,
+        "mcnemar_exact_two_sided_p": 0.5078125
+      },
+      "paired_evidence": "vla/runs/gt_pose_20261202/analysis/comparison.json",
+      "comparison_sha256": "f6f5f2ad69f660087022bbad849de5074854ae7ae5996085ce9a68ab8bdf31ae",
+      "task_pairs": [
+        {
+          "task": "T1",
+          "paired": {
+            "episodes": 25,
+            "control_successes": 18,
+            "candidate_successes": 18,
+            "control_rate": 0.72,
+            "candidate_rate": 0.72,
+            "difference_pp": 0.0,
+            "control_ci95": [
+              0.5061231781937445,
+              0.8792833114959333
+            ],
+            "candidate_ci95": [
+              0.5061231781937445,
+              0.8792833114959333
+            ],
+            "both_success": 16,
+            "both_failure": 5,
+            "failure_to_success": 2,
+            "success_to_failure": 2,
+            "mcnemar_exact_two_sided_p": 1.0
+          }
+        },
+        {
+          "task": "T3",
+          "paired": {
+            "episodes": 25,
+            "control_successes": 6,
+            "candidate_successes": 7,
+            "control_rate": 0.24,
+            "candidate_rate": 0.28,
+            "difference_pp": 4.0,
+            "control_ci95": [
+              0.09356443933174285,
+              0.4512880178166864
+            ],
+            "candidate_ci95": [
+              0.12071668850406661,
+              0.49387682180625553
+            ],
+            "both_success": 5,
+            "both_failure": 17,
+            "failure_to_success": 2,
+            "success_to_failure": 1,
+            "mcnemar_exact_two_sided_p": 1.0
+          }
+        },
+        {
+          "task": "T7",
+          "paired": {
+            "episodes": 25,
+            "control_successes": 6,
+            "candidate_successes": 8,
+            "control_rate": 0.24,
+            "candidate_rate": 0.32,
+            "difference_pp": 8.0,
+            "control_ci95": [
+              0.09356443933174285,
+              0.4512880178166864
+            ],
+            "candidate_ci95": [
+              0.14949542261356955,
+              0.5350007174973723
+            ],
+            "both_success": 6,
+            "both_failure": 17,
+            "failure_to_success": 2,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 0.5
+          }
+        }
+      ]
+    }
+  ],
+  "report": {
+    "path": "vla/reports/failure_analysis_20261127/failure_analysis.html",
+    "sha256": "c12afe4a76a874089ed71fe477887e35fdab7eb6c8dab7e0983c434fe7ea9a37",
+    "headings": [
+      "1. 평가 결과와 우선순위",
+      "2. 어느 단계에서 실패하는가",
+      "3. 핵심 진단: 초기 실패가 이후 동작까지 이어짐",
+      "4. 원인 가설과 다음 검증 실험",
+      "5. 실제 실패 영상의 시간별 표본",
+      "6. 실패 226회 상세 기록",
+      "7. 분석 방법, 재현 조건과 해석 한계",
+      "8. 후속 평가: 실행 길이 50 → 10",
+      "후속 평가: 관측 상태 예측의 행동 연결",
+      "후속 평가: 정답 위치 입력의 효과"
+    ],
+    "latest_gt_append_status": "APPENDED",
+    "latest_gt_append_sha_matches": true,
+    "included_experiment_sections": [
+      "baseline",
+      "action10",
+      "state_observer",
+      "gt_pose"
+    ],
+    "not_included_as_appended_sections": [
+      "recovery_mix",
+      "recovery_only_finetune",
+      "joint_target_slew"
+    ]
+  },
+  "comparability_notes": [
+    "Do not rank across different task sets, seeds, training budgets, or privileged-input conditions.",
+    "Recovery-only evaluation was explicitly discarded after 103/250 episodes; no final all-task score exists.",
+    "Public seeds informed hypotheses; pilot comparisons are not an independent holdout.",
+    "All paired p-values are exploratory exact two-sided McNemar tests; multiple testing was not corrected.",
+    "Same nominal seeds do not remove RTX rendering nondeterminism."
+  ]
+}

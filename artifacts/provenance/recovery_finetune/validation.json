@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "additional_steps": 5000,
+  "baseline_steps": 25000,
+  "baseline_policy": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_recovery_only_finetune_20261130/checkpoints/005000/pretrained_model",
+  "recovery_episodes": 250,
+  "recovery_frames": 98173,
+  "baseline_episodes_in_training": 0,
+  "normalization_preserved": true,
+  "final_logged_loss": 0.062,
+  "peak_total_mib": 6728,
+  "peak_torch_reserved_gib": 6.1,
+  "model_sha256": "d787b40dec15d41a5931683f3aa19d6cf5f5da66437bb4e2005460c3b6622527",
+  "configuration_check": {
+    "status": "PASS",
+    "steps": 5000,
+    "base_step": 25000,
+    "selected_episodes": 250,
+    "fresh_optimizer": true,
+    "learning_rate": 1e-05,
+    "warmup_steps": 200,
+    "decay_lr": 1e-06,
+    "chunk_size": 50,
+    "n_action_steps": 50
+  },
+  "initial_weights_verified": true,
+  "normalization_check": {
+    "status": "PASS",
+    "normalization_matches_original_checkpoint": true,
+    "comparison": "Exact dtype and numeric equality; only unused scalar metadata permits () versus (1,)",
+    "processors": {
+      "policy_preprocessor": [
+        {
+          "tensor_count": 100,
+          "exact_shape_and_value_matches": 45,
+          "unused_scalar_shape_changes": [
+            "action.count",
+            "episode_index.count",
+            "episode_index.max",
+            "episode_index.mean",
+            "episode_index.min",
+            "episode_index.q01",
+            "episode_index.q10",
+            "episode_index.q50",
+            "episode_index.q90",
+            "episode_index.q99",
+            "episode_index.std",
+            "frame_index.count",
+            "frame_index.max",
+            "frame_index.mean",
+            "frame_index.min",
+            "frame_index.q01",
+            "frame_index.q10",
+            "frame_index.q50",
+            "frame_index.q90",
+            "frame_index.q99",
+            "frame_index.std",
+            "index.count",
+            "index.max",
+            "index.mean",
+            "index.min",
+            "index.q01",
+            "index.q10",
+            "index.q50",
+            "index.q90",
+            "index.q99",
+            "index.std",
+            "observation.images.front.count",
+            "observation.images.left.count",
+            "observation.images.right.count",
+            "observation.state.count",
+            "task_index.count",
+            "task_index.max",
+            "task_index.mean",
+            "task_index.min",
+            "task_index.q01",
+            "task_index.q10",
+            "task_index.q50",
+            "task_index.q90",
+            "task_index.q99",
+            "task_index.std",
+            "timestamp.count",
+            "timestamp.max",
+            "timestamp.mean",
+            "timestamp.min",
+            "timestamp.q01",
+            "timestamp.q10",
+            "timestamp.q50",
+            "timestamp.q90",
+            "timestamp.q99",
+            "timestamp.std"
+          ],
+          "all_values_and_dtypes_exact": true
+        }
+      ],
+      "policy_postprocessor": [
+        {
+          "tensor_count": 100,
+          "exact_shape_and_value_matches": 100,
+          "unused_scalar_shape_changes": [],
+          "all_values_and_dtypes_exact": true
+        }
+      ]
+    }
+  },
+  "effective_recovery_epochs": 0.8148880038299736,
+  "completed_at": "2026-11-30T10:24:12+09:00",
+  "post_training_revalidation": {
+    "checked_at": "2026-11-30T10:24:12+09:00",
+    "original_error": "RuntimeError('Original normalization not preserved')",
+    "reason": "Inactive singleton metadata changed shape (1,) to (); all values and dtypes exactly preserved.",
+    "changed_validation_sources": [
+      {
+        "path": "/home/jm/robot_sim/vla/queue_recovery_finetune.py",
+        "training_source_sha256": "565985619e7c7a181f807f2ee08f4f3d9addfbbbd22349550c571338da1894c8",
+        "corrected_validator_sha256": "48e75cd61343d23e5248bb8ea346eb8eb2d8d1437ec75ce52688db8b7b4578f0"
+      }
+    ],
+    "all_other_training_sources_unchanged": true,
+    "checker_source": "/home/jm/robot_sim/vla/verify_finetune_normalization.py",
+    "checker_sha256": "e8014c0fe1b4da9299028910509c7bee825469308691605d839177eafd3dc9b8",
+    "retraining_performed": false,
+    "model_or_processor_artifacts_modified": false
+  }
+}

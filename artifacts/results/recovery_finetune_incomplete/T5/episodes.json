@@ -1,0 +1,50 @@
+[
+  {
+    "task": "T5",
+    "seed": 200000,
+    "success": true,
+    "steps": 212,
+    "sim_seconds": 14.13,
+    "wall_seconds": 27.5,
+    "self_contact_frames": {},
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "action_count": 211,
+    "inference_count": 5,
+    "select_action_wall_seconds": 1.739075,
+    "diagnostic_capture_seconds": 0.050623,
+    "raw_predicate_true_frames": 22
+  },
+  {
+    "task": "T5",
+    "seed": 200001,
+    "success": false,
+    "steps": 812,
+    "sim_seconds": 54.13,
+    "wall_seconds": 277.0,
+    "self_contact_frames": {},
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "action_count": 812,
+    "inference_count": 17,
+    "select_action_wall_seconds": 5.406756,
+    "diagnostic_capture_seconds": 0.192258,
+    "raw_predicate_true_frames": 0
+  },
+  {
+    "task": "T5",
+    "seed": 200002,
+    "success": false,
+    "steps": 812,
+    "sim_seconds": 54.13,
+    "wall_seconds": 282.0,
+    "self_contact_frames": {},
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "action_count": 812,
+    "inference_count": 17,
+    "select_action_wall_seconds": 5.430885,
+    "diagnostic_capture_seconds": 0.191856,
+    "raw_predicate_true_frames": 0
+  }
+]

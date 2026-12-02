@@ -1,0 +1,137 @@
+# 환경과 재현 절차
+
+이 문서는 실제 실행 기록에 근거한다. 이번 저장소 공개 과정에서는 재학습·시뮬레이션을 새로 실행하지 않았다. 원본 환경은 유지했다.
+
+## 공개 파일로 바로 확인하기
+
+```bash
+git clone https://github.com/Stick-0/rby1-vla-study.git
+cd rby1-vla-study
+python3 scripts/verify_archive.py
+# 그림 재생성에만 numpy와 matplotlib이 필요하다.
+python3 scripts/plot_results.py
+```
+
+`reports/failure_analysis.html`을 브라우저에서 열면 표 필터와 그림을 볼 수 있다. `verify_archive.py`는 집계·짝 비교·링크·파일 해시를 확인한다. 물리 시뮬레이션의 성공 판정을 재실행하는 검증은 아니다.
+
+## 설치 환경과 고정한 외부 의존성
+
+현재 설치 기록 `vla/setup/result.json`에서 확인한 commit:
+
+| 의존성 | 원본 저장소 | commit |
+| --- | --- | --- |
+| 환경·수집·평가 | cailab-hy/lightwheel_rby1_transfer | `6e869d5c95341c740e38fa8bebcc658bfaa6c64f` |
+| RB-Y1 asset | cailab-hy/rby1-sim-isaac | `146bec3b6530df919bcda1b0e8a646fcbe6766bf` |
+| Isaac Lab 2.3 | cailab-hy/IsaacLab_RS | `e83a5d2f11ca1b5f03b690e1978479e620c500e2` |
+| LeRobot 0.4.3 | huggingface/lerobot | `0b067df57d21d3a02d6c511f1609172fa39ac29b` |
+
+기록된 환경은 Python 3.11.16, Isaac Sim 5.1, PyTorch 2.7.0+cu128, NumPy 1.26.0, SciPy 1.15.3, Pinocchio 4.1.0, FFmpeg 7.1.1이며 실제 프로젝트 GPU는 RTX 4090이다. 강의 매뉴얼의 RTX 3090 시간·메모리 수치를 이 실험의 측정값으로 표기하지 않는다.
+
+`vla_lab/requirements-lock.txt`는 314개 항목의 당시 환경 기록이다. 현재 새 환경의 해결 가능한 최소 의존성 목록으로 검증된 것은 아니다. 원래 매뉴얼은 네이티브 의존성을 먼저 설치하고 pip lock을 `--no-deps`로 설치한다. GPU 실험 전 실제 import·asset·모델·1회 수집·변환 검증이 필요하다.
+
+준비 순서는 다음과 같다.
+
+1. Conda 환경 생성 및 Isaac Sim 실행 환경 준비. EULA 동의는 설치 사용자가 직접 수행.
+2. 위 네 저장소를 지정 commit으로 checkout. 움직이는 `main`/`git pull` 대신 commit 고정.
+3. Pinocchio/FFmpeg와 pip lock 설치, LeRobot·IsaacLab 패키지 editable 설치.
+4. `RBY1_ISAACLAB_ROOT`, `RBY1_SIM_ROOT`, `RBY1_LEROBOT_ROOT`, `RBY1_PYTHON`을 실제 환경에 설정.
+5. Lightwheel asset 다운로드 및 Hugging Face 모델 다운로드.
+6. 설치 점검, 1회 수집과 변환 검증 통과 후 장시간 작업 시작.
+
+다운로드가 필요한 모델과 설치 당시 revision:
+
+- `lerobot/smolvla_base`: `5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6`
+- `HuggingFaceTB/SmolVLM2-500M-Video-Instruct`: `4cde9d208e19519c36917aa170fffc7e381aa0ad`
+
+모델·Lightwheel cache·Isaac Sim·USD asset은 공개 저장소에 넣지 않는다. asset 다운로드 도구는 원본에서 고정한 version ID를 유지한다. 최초 모델 다운로드 시에는 offline 환경변수를 해제해야 하며, 준비 뒤 실행 스크립트의 offline 모드를 사용한다.
+
+## 기본 수집 → 변환 → 병합 → 학습 → 평가
+
+아래는 upstream에 실제 존재하는 명령을 개인 경로 없이 표현한 것이다. `$VLA_WORK`는 네 의존성 저장소를 둔 작업 폴더, `$VLA_DATA`와 `$VLA_RUNS`는 사용자가 선택한 생성물 경로다. 아래 변수는 실행 전에 실제 경로로 설정한다.
+
+```bash
+export VLA_WORK=/path/to/vla-work
+export VLA_DATA="$VLA_WORK/vla/datasets/vla_lab"
+export VLA_RUNS="$VLA_WORK/vla/runs"
+export RBY1_ISAACLAB_ROOT="$VLA_WORK/vla/runtime/IsaacLab_RS"
+export RBY1_SIM_ROOT="$VLA_WORK/rby1-sim-isaac"
+export RBY1_LEROBOT_ROOT="$VLA_WORK/lerobot"
+export RBY1_PYTHON="$CONDA_PREFIX/bin/python"
+cd "$VLA_WORK/lightwheel_rby1_transfer"
+
+./vla_lab/check_env.sh
+./vla_lab/check_install.sh
+./vla_lab/fetch_assets.sh
+./vla_lab/check_install.sh
+
+./vla_lab/collect_oracle.sh --task T1 --num-demos 1 --seed-start 0 \
+  --output "$VLA_DATA/_smoke/T1/oracle"
+./export_dataset.sh --output "$VLA_DATA/_smoke/T1/oracle" --format rby1 --validate
+
+for task in T{1..10}; do
+  ./vla_lab/collect_oracle.sh --task "$task" --num-demos 50 --seed-start 0 \
+    --output "$VLA_DATA/$task/oracle"
+  ./export_dataset.sh --output "$VLA_DATA/$task/oracle" --format rby1 --validate
+done
+
+./run_python.sh vla_lab/scripts/merge_datasets.py \
+  --inputs "$VLA_DATA"/T{1,2,3,4,5,6,7,8,9,10}/oracle \
+  --output "$VLA_DATA/merged/RBY1-T1-T10-Oracle"
+./run_python.sh vla_lab/scripts/summarize_dataset.py \
+  --root "$VLA_DATA/merged/RBY1-T1-T10-Oracle"
+./replay_dataset.sh --root "$VLA_DATA/T1/oracle" --episode 0,1 \
+  --mode action --headless --video "$VLA_RUNS/replay/"
+
+VLA_DATASET_ROOT="$VLA_DATA/merged/RBY1-T1-T10-Oracle" \
+  ./vla_lab/train_smolvla.sh --output_dir "$VLA_RUNS/smolvla_t1_t10"
+./vla_lab/eval_smolvla.sh \
+  --policy-path "$VLA_RUNS/smolvla_t1_t10/checkpoints/last/pretrained_model" \
+  --output "$VLA_RUNS/eval_smolvla_t1_t10"
+```
+
+수집기는 `<output>_raw`에 원본을 기록한다. 변환 결과 `<output>/meta/info.json`과 replay용 메타데이터를 함께 확인한다. raw 경로와 변환 경로를 혼동하면 과거와 같은 FileNotFoundError가 난다. 홈 폴더 alias를 만들기보다 명령마다 같은 명시적 경로를 사용한다.
+
+기준 자료는 10 tasks × 50 성공 시범 = 500 episodes, 188,315 frames, 15Hz, state/action 16차원, RGB 카메라 3개다. 수집 seed는 0부터 시작하고 실패 시도를 기록하므로 task별 저장 seed 목록이 단순히 0~49와 같다고 가정하지 않는다. 검증은 raw 수치 일치, 영상 frame 수, 성공 판정 재계산, task 지시문·episode/frame 연속성을 포함한다.
+
+기준 학습은 25,000 steps, batch 16, action chunk 50, n_action_steps 50이다. 기본 평가는 10 tasks × 50 seeds(100000~100049)이며 원래 success 판정과 task별 horizon을 유지한다. 지표 비교에는 실제 측정 파일을 사용하고, 강의 README의 조교 baseline 57.2%를 사용자의 실험 결과와 섞지 않는다.
+
+## 추가 실험의 재현 범위
+
+목표 관절각 변화 제한 실험은 원본 25k 모델에 추론 시 0.8rad/s에 해당하는 명령 변화 제한을 적용한다. 실제 관절 속도 상한을 보장하지 않는다. 시각 보조 상태 및 GT pose 실험은 원본 25k에서 C0/C1를 각각 5,000 steps 추가 학습했다. C0/C1의 sample 순서·noise/time·초기 모델을 맞췄고 action50을 유지했다. T1/T3/T7 × 각 25 seeds(100000~100024)로 평가한다.
+
+시각 보조 상태는 과거 RGB와 정규화 관절 이력 `[-10,-5,0]`으로 왼손 파지·배치 완료 확률을 추정한다. 원본 훈련 영상의 sparse interval annotation과 별도 warmup을 사용한다. 라벨 근거 영상·검사 프레임을 미배포하면 이 부분은 완전한 재학습 재현을 제공하지 못하므로 공개 범위를 명시한다.
+
+GT pose는 현재 물체와 목표의 상대 위치·회전, drawer 상태 등 21차원을 별도 projection으로 16차원에 연결한다. T1/T3/T7에서만 지원 플래그가 1이고 나머지 task는 조건 벡터가 정확히 0이다. 시뮬레이터 GT 입력을 쓰는 진단 실험이며, 일반 RGB-only 성능으로 해석하지 않는다. 정확한 학습 sidecar를 만들려면 원본 raw `success_state.jsonl`이 필요하다. 병합 LeRobot 영상·parquet만으로 원본 GT 로그를 대체할 수 없다.
+
+추가 업데이트는 task별 local episodes 0~44의 450 episodes를 사용하고 45~49의 50 episodes를 분리한다. 원본 25k 모델은 이미 500 episodes 전체로 학습했으므로 이 50개는 완전한 미관측 평가셋이 아니다.
+
+현재 실험 runner는 원본 모델 SHA와 dataset의 크기·mtime·SHA를 강제 확인한다. 새로 학습한 모델을 넣으면 동일 절차라도 해시가 달라 실패할 수 있다. 공개 파일에서 이를 조용히 우회하지 않는다. 다음 두 재현 범위를 구분한다.
+
+- **공개 결과 재집계:** 경량 episode outcomes와 프로토콜에서 성공 횟수·paired outcome·exact McNemar p를 다시 계산하고 저장된 구간을 그림으로 표시. GPU·데이터·checkpoint 불필요.
+- **새 실험 재현:** 외부 asset, 원본 수집, 25k 학습부터 새 run ID로 수행. 새 모델·데이터의 provenance manifest를 생성하고 그 실행에서 C0/C1를 비교. 수치·파일의 비트 단위 동일성은 보장하지 않음.
+
+기존 25k 및 최종 checkpoint를 배포하지 않으므로 즉시 정책 replay를 제공한다고 쓰지 않는다. 현행 strict analyzer는 전체 NPZ trace와 diagnostics를 요구한다. NPZ를 제외할 경우 경량 JSON 결과는 이 저장소의 `scripts/verify_archive.py`로 재집계한다. 경량 파일만으로 물리적 성공 판정이나 영상의 실패 단계를 완전히 재검증할 수 있다는 주장은 피한다.
+
+
+## 보존한 코드의 설치 위치와 실행 한계
+
+`overlay/` 아래는 원본 workspace의 상대 구조를 유지한 기록용 코드다. **새 작업 폴더**에 기반 프로젝트를 준비한 뒤 `overlay/vla`는 `$VLA_WORK/vla`, `overlay/lightwheel_rby1_transfer/vla_lab`은 기반 실습 저장소의 같은 경로에 놓는다. 기존 연구 workspace 위에 덮어쓰는 절차가 아니다.
+
+다음 항목은 새 환경에 맞춰 명시적으로 준비해야 한다.
+
+- `vla/activate.sh`, `resume_gt_pose.sh`, 일부 supervisor의 `/home/jm/robot_sim` 및 `/home/jm/miniforge3` 경로. 현재 보존본은 원래 실행 경로를 유지한다.
+- 고정 run ID와 원본 체크포인트·데이터 SHA. 새 학습 결과는 새 run ID와 새 provenance manifest를 만든다. 원본 SHA 확인을 조용히 무력화하지 않는다.
+- 관측기의 라벨·원본 학습 영상, GT의 raw `success_state.jsonl`. 이 저장소에는 전체 데이터가 없다.
+- 분석 스크립트의 원시 NPZ·상태 로그 의존성. 공개 집계 검증은 경량 검증기를 사용한다.
+- 취소·폐기한 recovery runner는 자동 실행하지 않는다. 코드 보존은 해당 실험 재개를 뜻하지 않는다.
+
+기반 수집·학습 명령은 위 upstream의 고정 commit을 사용한다. 후속 구조 실험의 정확한 학습량·seed·입력 정의는 [실험 기록](EXPERIMENTS.md), [모델 입출력](MODEL_IO.md), 각 `experiment_protocol.json`과 `training_manifest.json`에서 확인한다.
+
+## 파일과 출처 확인
+
+```bash
+python3 scripts/verify_archive.py
+sha256sum -c artifacts/provenance/files.sha256
+```
+
+원본 복사 목록은 [copied_files.json](../artifacts/provenance/copied_files.json), 공개 범위는 [PUBLICATION.md](PUBLICATION.md)다. 현재 결과의 손실 구현은 자료 지정 v0.4.3 그대로이며 [패딩 키 수정 실험](NEXT_STEPS.md)은 아직 미실행이다.

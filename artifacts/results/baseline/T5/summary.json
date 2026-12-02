@@ -1,0 +1,18 @@
+{
+  "task": "T5",
+  "instruction": "Open the microwave.",
+  "policy_path": "/home/jm/vla_lab_runs/smolvla_t1_t10/checkpoints/last/pretrained_model",
+  "episodes": 50,
+  "successes": 40,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 812,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 122.1,
+  "videos": {
+    "success": "T5_success_seed100000.mp4",
+    "failure": "T5_failure_seed100001.mp4"
+  }
+}

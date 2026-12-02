@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "feature_names": [
+    "object_minus_left_tcp_robot_x_per_0.5m",
+    "object_minus_left_tcp_robot_y_per_0.5m",
+    "object_minus_left_tcp_robot_z_per_0.5m",
+    "object_rotation_robot_column0_x",
+    "object_rotation_robot_column0_y",
+    "object_rotation_robot_column0_z",
+    "object_rotation_robot_column1_x",
+    "object_rotation_robot_column1_y",
+    "object_rotation_robot_column1_z",
+    "goal_minus_object_robot_x_per_0.5m",
+    "goal_minus_object_robot_y_per_0.5m",
+    "goal_minus_object_robot_z_per_0.5m",
+    "goal_rotation_robot_column0_x",
+    "goal_rotation_robot_column0_y",
+    "goal_rotation_robot_column0_z",
+    "goal_rotation_robot_column1_x",
+    "goal_rotation_robot_column1_y",
+    "goal_rotation_robot_column1_z",
+    "top_drawer_joint_per_0.25m",
+    "drawer_present",
+    "gt_supported_task"
+  ],
+  "supported_tasks": [
+    "T1",
+    "T3",
+    "T7"
+  ],
+  "dimension": 21,
+  "coordinate_frame": "robot base axes; offsets only for positions; rotation is world-to-robot times body quaternion rotation",
+  "rotation_encoding": "first column xyz then second column xyz; quaternion wxyz normalized",
+  "position_scale_m": 0.5,
+  "drawer_scale_m": 0.25,
+  "left_tcp_source": "ee_frame.data.target_pos_w indexed by target_frame_names=left; measured current physical frame",
+  "slots": {
+    "T1": {
+      "object": "rigid_objects.akita_black_bowl.data.body_com_pose[0]",
+      "goal": "rigid_objects.plate.data.body_com_pose[0]"
+    },
+    "T3": {
+      "object": "root_states.articulation.ketchup_island_group_1.root_pose[0]",
+      "goal": "rigid_objects.basket.data.body_com_pose[0]"
+    },
+    "T7": {
+      "object": "rigid_objects.akita_black_bowl.data.body_com_pose[0]",
+      "goal": "articulations.storage_furniture_right_group_1.data.body_com_pose[0]",
+      "joint": "StorageFurniture136_Drawer001_joint"
+    }
+  },
+  "unsupported_tasks": "T2,T4,T5,T6,T8,T9,T10 retain original action rehearsal with all 21 features zero",
+  "information_boundary": "Explicit simulator privileged input; no success flag, contact force, oracle phase, future state or scene seed"
+}

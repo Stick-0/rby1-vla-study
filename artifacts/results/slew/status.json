@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "pid": 1297183,
+  "started_at": "2026-11-30T19:22:14+09:00",
+  "resumed_at": null,
+  "updated_at": "2026-11-30T20:55:33+09:00",
+  "output_directory": "/home/jm/robot_sim/vla/runs/eval_smolvla_joint_slew08_action50_T1_T3_T7_n25_20261130",
+  "target_episodes": 75,
+  "evaluated": 75,
+  "successes": 31,
+  "n_action_steps": 50,
+  "chunk_size": 50,
+  "episodes_per_task": 25,
+  "seed_start": 100000,
+  "seed_end": 100024,
+  "independent_holdout": false,
+  "current_task": null,
+  "task_pid": null,
+  "gpu_limit_mib": 16384,
+  "tasks": {
+    "T1": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 21,
+      "last_seed": 100024
+    },
+    "T3": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 4,
+      "last_seed": 100024
+    },
+    "T7": {
+      "status": "complete",
+      "evaluated": 25,
+      "successes": 6,
+      "last_seed": 100024
+    }
+  },
+  "gpu_peak_mib": 5472,
+  "free_disk_gib": 28.613079071044922,
+  "owned_processes": [],
+  "gpu_processes": [],
+  "child_alive": false,
+  "evaluation_finished_at": "2026-11-30T20:55:27+09:00",
+  "analysis_json": "/home/jm/robot_sim/vla/runs/eval_smolvla_joint_slew08_action50_T1_T3_T7_n25_20261130/analysis/comparison.json",
+  "analysis_html": "/home/jm/robot_sim/vla/runs/eval_smolvla_joint_slew08_action50_T1_T3_T7_n25_20261130/analysis/report.html",
+  "finished_at": "2026-11-30T20:55:33+09:00",
+  "macro_average": 0.41333333333333333
+}

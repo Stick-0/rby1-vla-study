@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "offline": true,
+  "input": "synthetic zero images/state and T1 language instruction",
+  "training_performed": false,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.0+cu128",
+  "snapshots": {
+    "lerobot/smolvla_base": "/home/jm/.cache/huggingface/hub/models--lerobot--smolvla_base/snapshots/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+    "HuggingFaceTB/SmolVLM2-500M-Video-Instruct": "/home/jm/.cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/snapshots/4cde9d208e19519c36917aa170fffc7e381aa0ad"
+  },
+  "action_shape": [
+    1,
+    50,
+    16
+  ],
+  "all_finite": true,
+  "seconds": 4.21,
+  "peak_allocated_gib": 1.513
+}

@@ -1,0 +1,165 @@
+{
+  "experiment": "Causal visual/joint state observer conditioning pilot",
+  "hypothesis": "Explicit prediction of visually held object and completed placement can improve grasp-to-placement behavior when fed into SmolVLA actions.",
+  "base_policy": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "base_policy_sha256": "8f6df521bb3292dacdbfb41a9260f24f12f353362666b5c550cbce6851f56812",
+  "dataset": "/home/jm/robot_sim/vla/datasets/vla_lab/merged/RBY1-T1-T10-Oracle",
+  "authorization": "User approved proceeding with the proposed course-compliant observer experiment.",
+  "arms": {
+    "control": {
+      "conditioning_gate": 0
+    },
+    "candidate": {
+      "conditioning_gate": 1
+    }
+  },
+  "comparison": "Both arms share pretrained observer initialization and auxiliary loss. Only feeding predicted state into the action policy differs. This does not isolate temporal history from state supervision.",
+  "inputs": {
+    "rgb_views": [
+      "front",
+      "left",
+      "right"
+    ],
+    "measured_joint_state_dim": 16,
+    "history_offsets_frames": [
+      -10,
+      -5,
+      0
+    ],
+    "fps": 15,
+    "image_side": 96
+  },
+  "excluded_training_information": [
+    "simulator object pose",
+    "oracle phase",
+    "success predicates",
+    "evaluation trajectories",
+    "evaluation scene seeds",
+    "episode-relative time as model input"
+  ],
+  "targets": [
+    "left_object_held_visual",
+    "placement_completed_visual"
+  ],
+  "annotation": {
+    "tasks": [
+      "T1",
+      "T3",
+      "T7"
+    ],
+    "local_episodes_per_task": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      45,
+      49
+    ],
+    "train_episodes": 15,
+    "validation_episodes": 6,
+    "labeled_train_frames": 1496,
+    "labeled_validation_frames": 600,
+    "unknown_frames_masked": true,
+    "labels_sha256": "ed3ee7037464bb9c94d145d5c0dea25e17edd5a9dff4bc604303963a1aba6eab",
+    "note": "Sparse visual weak intervals, with at least three directly inspected frames including endpoints. Intermediate frames are interpolated annotations. They are not simulator physical grasp labels."
+  },
+  "observer_warmup": {
+    "steps": 1000,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "validation_sampling_stride": 5,
+    "validation_gate": {
+      "minimum_each_target_recall": 0.5,
+      "minimum_each_target_specificity": 0.5,
+      "minimum_mean_balanced_accuracy": 0.7
+    }
+  },
+  "policy_training": {
+    "steps_per_arm": 5000,
+    "batch_size": 16,
+    "seed": 1000,
+    "policy_learning_rate": 1e-05,
+    "observer_learning_rate": 0.0001,
+    "warmup_steps": 200,
+    "cosine_end_ratio": 0.1,
+    "aux_weight": 0.1,
+    "train_episodes": 450,
+    "held_out_episodes": 50,
+    "split": "Local episodes 45..49 per task held out from all new updates; original 25k policy already saw their original action demonstrations.",
+    "action_loss": "Unmodified course SmolVLA including existing padding behavior, identical in both arms",
+    "checkpoint": "Final fixed step only; no evaluation-based checkpoint selection"
+  },
+  "evaluation": {
+    "tasks": [
+      "T1",
+      "T3",
+      "T7"
+    ],
+    "episodes_per_task_per_arm": 25,
+    "total": 150,
+    "seeds": [
+      100000,
+      100001,
+      100002,
+      100003,
+      100004,
+      100005,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100011,
+      100012,
+      100013,
+      100014,
+      100015,
+      100016,
+      100017,
+      100018,
+      100019,
+      100020,
+      100021,
+      100022,
+      100023,
+      100024
+    ],
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "fps": 15,
+    "unchanged": [
+      "environment",
+      "camera configuration",
+      "success predicates",
+      "official horizons"
+    ],
+    "interpretation": "Known diagnostic evaluation seeds; pilot, not independent held-out or final course evaluation. Baseline historical results are reference only; C0/C1 is the matched comparison."
+  },
+  "resource_limits": {
+    "gpu_compute_mib": 16384,
+    "torch_allocator_gib": 14,
+    "disk_reserve_gib": 5
+  },
+  "pipeline": [
+    "observer warmup and held-out gate",
+    "control 5000 updates",
+    "candidate 5000 updates",
+    "control 75 evaluations",
+    "candidate 75 evaluations",
+    "paired analysis and HTML"
+  ],
+  "limitations": [
+    "Original demonstrations are success-only; failed-grasp negatives are not directly represented.",
+    "Only sparse stable intervals in three tasks have auxiliary labels.",
+    "Zero-RGB evaluation is an ablation, not a trained joint-only baseline or proof of visual grounding.",
+    "Action feedback remains limited by the unchanged 50-action queue.",
+    "GPU training can have numerical nondeterminism despite matched seed, sampling order and initial noise stream.",
+    "No claim of T1..T10 improvement without a later full evaluation."
+  ],
+  "outputs": {
+    "status": "/home/jm/robot_sim/vla/runs/state_observer_20261201/status.json",
+    "report": "/home/jm/robot_sim/vla/runs/state_observer_20261201/analysis/report.html",
+    "append_report": "/home/jm/robot_sim/vla/reports/failure_analysis_20261127/failure_analysis.html"
+  }
+}

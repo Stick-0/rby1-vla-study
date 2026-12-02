@@ -1,0 +1,23 @@
+{
+  "task": "T6",
+  "instruction": "Turn on the stove.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 23,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 428,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 6.3,
+  "videos": {
+    "success": "T6_success_seed100000.mp4",
+    "failure": "T6_failure_seed100011.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 10,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 586,
+  "select_action_wall_seconds": 84.02698799999999
+}

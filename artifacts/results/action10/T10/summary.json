@@ -1,0 +1,23 @@
+{
+  "task": "T10",
+  "instruction": "Pick up the alphabet soup and the tomato sauce, and put them in the basket.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 3,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 1296,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 126.6,
+  "videos": {
+    "success": "T10_success_seed100002.mp4",
+    "failure": "T10_failure_seed100000.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 10,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 3051,
+  "select_action_wall_seconds": 439.71765600000003
+}

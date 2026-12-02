@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "pid": 424485,
+  "started_at": "2026-11-26T11:19:15+09:00",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" && cd ~/lightwheel_rby1_transfer && exec \"$RBY1_PYTHON\" vla_lab/scripts/vram_monitor.py --out \"$2\" -- ./vla_lab/train_smolvla.sh --output_dir ~/vla_lab_runs/smolvla_t1_t10",
+    "vla-train",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/vla/runs/train_smolvla_20261126/vram.csv"
+  ],
+  "environment": "lerobot-vla",
+  "output_directory": "/home/jm/vla_lab_runs/smolvla_t1_t10",
+  "physical_output_directory": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10",
+  "log": "/home/jm/robot_sim/vla/runs/train_smolvla_20261126/train.log",
+  "vram_log": "/home/jm/robot_sim/vla/runs/train_smolvla_20261126/vram.csv",
+  "target_steps": 25000,
+  "batch_size": 16,
+  "seed": 1000,
+  "checkpoint_interval": 5000,
+  "pytorch_memory_cap_gib": 7.0,
+  "last_completed_logged_step": 25000,
+  "checkpoints": [
+    "005000",
+    "010000",
+    "015000",
+    "020000",
+    "025000"
+  ],
+  "updated_at": "2026-11-26T12:50:46+09:00",
+  "monitor_pid": 424486,
+  "last_loss": 0.007,
+  "last_metric_line": "INFO 2026-11-26 12:50:35 ot_train.py:423 step:25K smpl:400K ep:1K epch:2.12 loss:0.007 grdn:0.179 lr:2.5e-06 updt_s:0.206 data_s:0.011",
+  "exit_code": 0,
+  "finished_at": "2026-11-26T12:50:46+09:00",
+  "last_checkpoint": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000"
+}

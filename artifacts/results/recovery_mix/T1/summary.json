@@ -1,0 +1,23 @@
+{
+  "task": "T1",
+  "instruction": "put the black bowl on the plate.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/smolvla_failure_recovery_t1_t10_20261129/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 4,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 542,
+  "seeds": [
+    200000,
+    200024
+  ],
+  "wall_minutes": 24.4,
+  "videos": {
+    "success": "T1_success_seed200001.mp4",
+    "failure": "T1_failure_seed200000.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 255,
+  "select_action_wall_seconds": 83.10107099999998
+}

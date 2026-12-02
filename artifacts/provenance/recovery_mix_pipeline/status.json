@@ -1,0 +1,181 @@
+{
+  "status": "complete",
+  "pid": 765376,
+  "started_at": "2026-11-29T15:08:55+09:00",
+  "steps": {
+    "postprocess": {
+      "status": "complete",
+      "started_at": "2026-11-29T15:08:55+09:00",
+      "command": [
+        "/home/jm/miniforge3/envs/lerobot-vla/bin/python",
+        "/home/jm/robot_sim/vla/postprocess_failure_recovery.py",
+        "--run-dir",
+        "/home/jm/robot_sim/vla/runs/postprocess_failure_recovery_20261129",
+        "--dataset-root",
+        "/home/jm/robot_sim/vla/datasets/vla_lab_failure_recovery_20261128",
+        "--collection-run",
+        "/home/jm/robot_sim/vla/runs/failure_recovery_20261128"
+      ],
+      "log": "/home/jm/robot_sim/vla/runs/failure_recovery_pipeline_20261129/postprocess.log",
+      "process_identity": {
+        "pid": 765377,
+        "start_ticks": 34124362,
+        "pgrp": 765377
+      },
+      "exit_code": 0,
+      "finished_at": "2026-11-29T19:36:39+09:00",
+      "validation": {
+        "status": "PASS",
+        "report": "/home/jm/robot_sim/vla/runs/postprocess_failure_recovery_20261129/merged_validation.json",
+        "report_sha256": "1e43dc0d253f97a6fea7fce7519429f4601445be8c8bb21a618b74f0c478eff0"
+      }
+    },
+    "train": {
+      "status": "complete",
+      "started_at": "2026-11-29T19:36:39+09:00",
+      "command": [
+        "/home/jm/miniforge3/envs/lerobot-vla/bin/python",
+        "/home/jm/robot_sim/vla/train_failure_recovery_policy.py",
+        "--run-dir",
+        "/home/jm/robot_sim/vla/runs/train_smolvla_failure_recovery_20261129",
+        "--dataset",
+        "/home/jm/robot_sim/vla/datasets/vla_lab_failure_recovery_20261128/merged/RBY1-T1-T10-FailureRecovery",
+        "--output",
+        "/home/jm/robot_sim/vla/runs/smolvla_failure_recovery_t1_t10_20261129",
+        "--postprocess-run",
+        "/home/jm/robot_sim/vla/runs/postprocess_failure_recovery_20261129",
+        "--cancel-file",
+        "/home/jm/robot_sim/vla/runs/failure_recovery_pipeline_20261129/CANCEL_PIPELINE"
+      ],
+      "log": "/home/jm/robot_sim/vla/runs/failure_recovery_pipeline_20261129/train.log",
+      "process_identity": {
+        "pid": 1180048,
+        "start_ticks": 35730752,
+        "pgrp": 1180048
+      },
+      "exit_code": 0,
+      "finished_at": "2026-11-29T21:32:08+09:00",
+      "validation": {
+        "status": "PASS",
+        "report": "/home/jm/robot_sim/vla/runs/train_smolvla_failure_recovery_20261129/validation.json",
+        "report_sha256": "7631e1beb05bdfdf6a580d62bbf9e86bce05636d4f09818e561f4ad210ba503e"
+      }
+    },
+    "evaluate": {
+      "status": "complete",
+      "started_at": "2026-11-29T21:32:09+09:00",
+      "command": [
+        "/home/jm/miniforge3/envs/lerobot-vla/bin/python",
+        "/home/jm/robot_sim/vla/evaluate_failure_recovery_policy.py",
+        "--run-dir",
+        "/home/jm/robot_sim/vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129",
+        "--policy",
+        "/home/jm/robot_sim/vla/runs/smolvla_failure_recovery_t1_t10_20261129/checkpoints/last/pretrained_model",
+        "--seed-start",
+        "200000",
+        "--episodes",
+        "25",
+        "--n-action-steps",
+        "50",
+        "--collection-validation",
+        "/home/jm/robot_sim/vla/runs/failure_recovery_20261128/t7_supplement_20261129/final_collection_validation.json",
+        "--training-validation",
+        "/home/jm/robot_sim/vla/runs/train_smolvla_failure_recovery_20261129/validation.json",
+        "--min-free-gib",
+        "2"
+      ],
+      "log": "/home/jm/robot_sim/vla/runs/failure_recovery_pipeline_20261129/evaluate.log",
+      "process_identity": {
+        "pid": 1210775,
+        "start_ticks": 36423711,
+        "pgrp": 1210775
+      },
+      "exit_code": 0,
+      "finished_at": "2026-11-30T05:17:46+09:00",
+      "validation": {
+        "status": "PASS",
+        "report": "/home/jm/robot_sim/vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/validation.json",
+        "report_sha256": "d634f4a557b765707870a647a508200d8dfd822712c877dbbbb71bb957ac87dc"
+      }
+    }
+  },
+  "dataset_root": "/home/jm/robot_sim/vla/datasets/vla_lab_failure_recovery_20261128",
+  "merged_output": "/home/jm/robot_sim/vla/datasets/vla_lab_failure_recovery_20261128/merged/RBY1-T1-T10-FailureRecovery",
+  "model_output": "/home/jm/robot_sim/vla/runs/smolvla_failure_recovery_t1_t10_20261129",
+  "training_run": "/home/jm/robot_sim/vla/runs/train_smolvla_failure_recovery_20261129",
+  "evaluation_run": "/home/jm/robot_sim/vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129",
+  "scope": "conversion_merge_training_evaluation",
+  "target_training_steps": 25000,
+  "evaluation": {
+    "episodes_per_task": 25,
+    "action_steps": 50,
+    "seed_range": [
+      200000,
+      200024
+    ]
+  },
+  "updated_at": "2026-11-30T05:17:46+09:00",
+  "current_step": null,
+  "stage_progress": {
+    "status": "running",
+    "current_task": "T10",
+    "evaluated": 249,
+    "successes": 101,
+    "updated_at": "2026-11-30T05:17:31+09:00",
+    "tasks": {
+      "T1": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 4
+      },
+      "T2": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 8
+      },
+      "T3": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 2
+      },
+      "T4": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 11
+      },
+      "T5": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 22
+      },
+      "T6": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 25
+      },
+      "T7": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 3
+      },
+      "T8": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 18
+      },
+      "T9": {
+        "status": "complete",
+        "evaluated": 25,
+        "successes": 4
+      },
+      "T10": {
+        "status": "running",
+        "evaluated": 24,
+        "successes": 4
+      }
+    }
+  },
+  "finished_at": "2026-11-30T05:17:46+09:00",
+  "results": "/home/jm/robot_sim/vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/results.json",
+  "validation": "/home/jm/robot_sim/vla/runs/eval_smolvla_failure_recovery_action50_n25_20261129/validation.json"
+}

@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-11-25T17:21:14.353871+09:00",
+  "environment": "lerobot-vla",
+  "activation": "source /home/jm/robot_sim/vla/activate.sh",
+  "repositories": {
+    "lightwheel_rby1_transfer": {
+      "path": "/home/jm/robot_sim/lightwheel_rby1_transfer",
+      "commit": "6e869d5c95341c740e38fa8bebcc658bfaa6c64f"
+    },
+    "rby1-sim-isaac": {
+      "path": "/home/jm/robot_sim/rby1-sim-isaac",
+      "commit": "146bec3b6530df919bcda1b0e8a646fcbe6766bf"
+    },
+    "IsaacLab_RS": {
+      "path": "/home/jm/robot_sim/vla/runtime/IsaacLab_RS",
+      "commit": "e83a5d2f11ca1b5f03b690e1978479e620c500e2"
+    },
+    "lerobot": {
+      "path": "/home/jm/robot_sim/lerobot",
+      "commit": "0b067df57d21d3a02d6c511f1609172fa39ac29b"
+    }
+  },
+  "locked_packages": 314,
+  "lock_mismatches": [],
+  "lock_sha256": "45bd6b3f95bdb4b70a281539b6fd77a4881fc26abdd484960ab557705101ad92",
+  "install_check": "all OK",
+  "lightwheel_usd_count": 16,
+  "smoke": {
+    "task": "T1",
+    "attempts": 1,
+    "saved": 1,
+    "oracle_success_rate": 1.0,
+    "seeds": [
+      0,
+      0
+    ],
+    "failures_by_stage": {},
+    "mean_seconds_saved": 17.2,
+    "wall_minutes_this_run": 0.5,
+    "output": "/home/jm/robot_sim/vla/datasets/vla_lab/_smoke/T1/oracle",
+    "raw": "/home/jm/robot_sim/vla/datasets/vla_lab/_smoke/T1/oracle_raw"
+  },
+  "raw_arrays_finite": true,
+  "data_conversion": "PASS; numeric arrays exact; three videos decode correctly",
+  "offline_model": {
+    "status": "PASS",
+    "offline": true,
+    "input": "synthetic zero images/state and T1 language instruction",
+    "training_performed": false,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "torch": "2.7.0+cu128",
+    "snapshots": {
+      "lerobot/smolvla_base": "/home/jm/.cache/huggingface/hub/models--lerobot--smolvla_base/snapshots/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+      "HuggingFaceTB/SmolVLM2-500M-Video-Instruct": "/home/jm/.cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/snapshots/4cde9d208e19519c36917aa170fffc7e381aa0ad"
+    },
+    "action_shape": [
+      1,
+      50,
+      16
+    ],
+    "all_finite": true,
+    "seconds": 4.21,
+    "peak_allocated_gib": 1.513
+  },
+  "available_disk_gib": 601.7,
+  "pip_check_note": "Known dependency-metadata conflicts remain under the course lock; see logs/pip_check_vla.txt. All 314 locked packages match and runtime checks passed.",
+  "original_environment_changes": "Added ffmpeg 7.1.1 and native dependencies to lerobot-arena; original pip package versions unchanged. Pinocchio 2.7.0 preserved there.",
+  "original_source_changes": "Original IsaacLab_RS user edits preserved; dedicated clean e83a5d2 checkout used for VLA. Transfer repository .assets symlinks point to this machine.",
+  "manual_path_compatibility": {
+    "configured_at": "2026-11-26T11:14:35+09:00",
+    "record": "/home/jm/robot_sim/vla/setup/path_aliases.json",
+    "verification": "PASS: exact manual summarize command; 500 episodes, 188315 frames, 10 tasks",
+    "storage": "Actual files remain in /home/jm/robot_sim; home locations are symbolic links."
+  }
+}

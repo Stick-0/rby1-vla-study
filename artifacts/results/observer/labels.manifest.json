@@ -1,0 +1,2378 @@
+{
+  "status": "PASS",
+  "schema_version": 1,
+  "dataset_root": "/home/jm/robot_sim/vla/datasets/vla_lab/merged/RBY1-T1-T10-Oracle",
+  "dataset_info_sha256": "14120856e14ce540cd9d1731326d2e231e47ca05dea693902f59d7f7ab583e28",
+  "dataset_index_sources": {
+    "/home/jm/robot_sim/vla/datasets/vla_lab/merged/RBY1-T1-T10-Oracle/data/chunk-000/file-000.parquet": "9e3ce02665c55d542bfc0380ec3a8f9dcd7f7c7d56ce44f52e7ebebe30d03fb0"
+  },
+  "target_names": [
+    "left_object_held_visual",
+    "placement_completed_visual"
+  ],
+  "shape": [
+    188315,
+    2
+  ],
+  "valid_entries": 3331,
+  "reviewed_episode_count": 21,
+  "counts": {
+    "train": {
+      "T1": {
+        "left_object_held_visual": {
+          "positive": 205,
+          "negative": 355
+        },
+        "placement_completed_visual": {
+          "positive": 200,
+          "negative": 155
+        }
+      },
+      "T3": {
+        "left_object_held_visual": {
+          "positive": 205,
+          "negative": 210
+        },
+        "placement_completed_visual": {
+          "positive": 105,
+          "negative": 105
+        }
+      },
+      "T7": {
+        "left_object_held_visual": {
+          "positive": 205,
+          "negative": 316
+        },
+        "placement_completed_visual": {
+          "positive": 211,
+          "negative": 105
+        }
+      }
+    },
+    "aux_validation": {
+      "T1": {
+        "left_object_held_visual": {
+          "positive": 82,
+          "negative": 142
+        },
+        "placement_completed_visual": {
+          "positive": 80,
+          "negative": 62
+        }
+      },
+      "T3": {
+        "left_object_held_visual": {
+          "positive": 82,
+          "negative": 84
+        },
+        "placement_completed_visual": {
+          "positive": 42,
+          "negative": 42
+        }
+      },
+      "T7": {
+        "left_object_held_visual": {
+          "positive": 82,
+          "negative": 128
+        },
+        "placement_completed_visual": {
+          "positive": 86,
+          "negative": 42
+        }
+      }
+    }
+  },
+  "annotation_sources": [
+    {
+      "path": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json",
+      "sha256": "bc1954b38c8c1d76a91b4a3f9a0b214b8d9581222271a07a9622ad0da7d45d5d"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json",
+      "sha256": "760d40700851c21cdcc18342144b72cad885ef4e96413ac120f309fbc123e8a2"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json",
+      "sha256": "bd54d315d74e4f7670e760ba32ba4b0d4a5105db0115a367765eacd6d332a49f"
+    }
+  ],
+  "evidence": {
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg": {
+      "image_sha256": "b065877bbf5a4b0b7f81bbd8cc48e2573f712385465e66368268da5141250b7f",
+      "source_manifest_sha256": "5255630553b1eed7472c68f0f10d1c72207cefa0289ef5f1b6ef7eb739e496b8"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg": {
+      "image_sha256": "3aaf7bb9b343c902624c0ec17d82e3720ab272bb75e09ef2af46340838d3f211",
+      "source_manifest_sha256": "fb3805677b2d07c705f6e3c78171627ac05ffdc40233a483aa21ac502c311411"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg": {
+      "image_sha256": "b5b73c3599b690dd37714b7f97f04e5c939491dc84f5d9d4b5565360ccd052b7",
+      "source_manifest_sha256": "eb3973353e6010d72959ce189328510dd63599e2eaea5bac5717963070aa70a1"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg": {
+      "image_sha256": "1f4d8f11eb536d6042110369e5b874de158c64b497c266f35800cf9c0e8982fb",
+      "source_manifest_sha256": "687d44c6afadb8065a1efa8d408e12705d100d137208f9b1b1c9e2428b5a60c1"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg": {
+      "image_sha256": "21aa1ff4525822008c81430f6d66b6374bbf90fccb50c03f752127a2790e7a23",
+      "source_manifest_sha256": "0111d7574d28f92637cfbc5ee50976472f33337c45bdd729d21589bbf12d5bc0"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg": {
+      "image_sha256": "6e7f59aef11d5cdaffb1aec4192252d441c9615ba6e021f4e9e145dad73f6a31",
+      "source_manifest_sha256": "3668a58079f81b085a4706014e52ce90731c66219900c4478c5782aa190176a4"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg": {
+      "image_sha256": "edc5a9287a2a4d65f137b5fa23e8d3d452f3173a9c88f1dbdec8914a6dc64b1f",
+      "source_manifest_sha256": "bec49a7d27b38a88f7e1346f613c8d9a31da6e1ea4808df453e31b2d47e43912"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg": {
+      "image_sha256": "9339bc8265c36ab57bb6933e7a3a7d9376c183f3c747a7fabf3fd0951ec03dfd",
+      "source_manifest_sha256": "167ac646959f5700a9f4992a103a488cbafde848069472f04b489445c42d80d5"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg": {
+      "image_sha256": "e5dbce2e752358b881af6b78f7b64e8babda09f3a6f64d4e9b4bca8fa83b037c",
+      "source_manifest_sha256": "5dac942c6fbc746f0f695a29c902754f790344ba80fac91ab370ef15b66ddc05"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg": {
+      "image_sha256": "8edac1d221609a469cc04df9f59a4770c553047caf49ce69dac0e2d0b673530d",
+      "source_manifest_sha256": "0c4d955e2a0f2c816cb62cbf0645cd57e680b049e7c020c3d99dc999ffaaba59"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg": {
+      "image_sha256": "b02bc31dc32a64b82c60d310da3610557275af26d37a471587f38a1977491d5f",
+      "source_manifest_sha256": "1f9e475b17a5da89a6759cf08de4bfe52de4a4e6c67f7e969302168e6b28ac8f"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg": {
+      "image_sha256": "dbdb12137dc7b7d4f33a6e2edf19cf210396a37acd84f076c2cd3a4c25b66c95",
+      "source_manifest_sha256": "848132c6c13657e8612c6430a2deaac247a5de5fcb47ead14d19183edb9ecc63"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg": {
+      "image_sha256": "03fb4b47a67461deca2d12aa1cd61bd62424911cffea8035f72b3af121bfd891",
+      "source_manifest_sha256": "f3636f0f0758bb0b3c367523a23ae177d008e47701638784481746caed7830b2"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg": {
+      "image_sha256": "a91881feb230e97e43875b173aca114977fe25c4b16e6fbf37e8b4e7b5f8a7e1",
+      "source_manifest_sha256": "0c13cc6082c49fb5442fe20e0dbed8b45c07aac4174668af28d836e44534f823"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep00_overview.jpg": {
+      "image_sha256": "3380bdc22dc17c20f962fb640e96794b9a4a2669bbc97806ca2944d289915f3e",
+      "source_manifest_sha256": "572a2be86bb05f0b236555285e20e068f3a797c7620832ecbf89ead0cc0d5933"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep00_held_and_placed.jpg": {
+      "image_sha256": "8fb8162687c93178fbbc8d6f54b7a26e0c0a094d375bc80e53ae8f760745a6dd",
+      "source_manifest_sha256": "a58b9922cbc1afa1f942443fe8414bfd4c2656a55e2bbfc74a66eb25350a06f5"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep10_overview.jpg": {
+      "image_sha256": "80adb4f909fda2c2d7b077d8099181a34f7a90b88daba444d0649f875b3b2ce4",
+      "source_manifest_sha256": "1fdf79338b9f7889694c677cb7b9268be8d43f78bbba4adcef564ca4e61388b5"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep10_held_and_placed.jpg": {
+      "image_sha256": "d0201f96e785f246bf4eb44dbded3d67bc676b631bd0d1dda7352a9ed1901d07",
+      "source_manifest_sha256": "a2e6b6952eb4edfa56e42dea92fe5bc9ad6071956767e32779cc851f9741b4b9"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep20_overview.jpg": {
+      "image_sha256": "6c9384c6b073e00c11c0b50fcc9fba61489996576a0c2bd3d09828f6b3025623",
+      "source_manifest_sha256": "fcba0f44982910b4be3af4b847ba7ac68f459d3f63fbf6aa2e11170d2de072ef"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep20_held_and_placed.jpg": {
+      "image_sha256": "03e61826f7a9124e2b39727338758a5f3159ff422f4eac62c457d9a425d735d0",
+      "source_manifest_sha256": "480f0bca18ae2f79bdf126b043628b336c28665931ddb35fe93312604beced02"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep30_overview.jpg": {
+      "image_sha256": "598a7d2ff468533600287ac1908b140f7e12afd4565aa15838ad6ffa71349d0b",
+      "source_manifest_sha256": "7f16c7c5befe60f511b64f24bfada39857191baa0efa962d37b8d1ed62a4917a"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep30_held_and_placed.jpg": {
+      "image_sha256": "73358545417eb2354f46b07cd6f3dacae5421050d6c407b291f612872133c5d3",
+      "source_manifest_sha256": "710e1fdb228fe3b02256ac3b19f42c6083b53eacd3930ca934d01cef37c0881e"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep40_overview.jpg": {
+      "image_sha256": "c5122301916536dfddc7d7f60e2df30312fe4606e897ddc1e0181a80b777afd6",
+      "source_manifest_sha256": "5ae195684e52f483427e99f7b71b7c6b45afaa8c1d734569463d90295fd0ba4c"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep40_held_and_placed.jpg": {
+      "image_sha256": "07bacc637ee105560f71f5503e6e63c73573e86c8396ac8931252e592222f2ed",
+      "source_manifest_sha256": "87fad95ab4f1cef2a8c8d1e54e1f865dcc6f705aa258fbad363536ca5e1f41dd"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep45_overview.jpg": {
+      "image_sha256": "b92837d00de6856744e45140e06ceddb9cf0b23c121b59e3134a7ca5c987354a",
+      "source_manifest_sha256": "9eb99888d65f215c9c917464e6cd9e798e7838e6f70288506dd425b98c04c9cd"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep45_held_and_placed.jpg": {
+      "image_sha256": "7c0a9ec537795e2ae3d3592b43af25a88220590d884f580cc997c65b523b79c5",
+      "source_manifest_sha256": "5c35ffa3eca435050b833507c9d94136498f5361bed61d43fb4da3a9e4373ccb"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep49_overview.jpg": {
+      "image_sha256": "050f40357646ec576c0314ce94d91a452e487a46b353ce6ae9fe7fa60f25a497",
+      "source_manifest_sha256": "244e92560c99093b42ecb3f491bab570dde6f9c3ea4207aa5503da1a8db49f9c"
+    },
+    "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep49_held_and_placed.jpg": {
+      "image_sha256": "3ee89e977b45b6deb1778cb8cab69f24ad25895f6b587150796cac078b2902d9",
+      "source_manifest_sha256": "2599c86e4d13af96efd9d5e0ecdde1108b338ae18accfe90a0a7ba3ce962e17a"
+    }
+  },
+  "annotations": [
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 218,
+      "end_frame_exclusive": 258,
+      "checked_frames": [
+        218,
+        238,
+        257
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 0,
+      "merged_episode_index": 0,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 218,
+      "end_frame_exclusive": 258,
+      "checked_frames": [
+        218,
+        238,
+        257
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep00_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 220,
+      "end_frame_exclusive": 260,
+      "checked_frames": [
+        220,
+        240,
+        259
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 10,
+      "merged_episode_index": 10,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 220,
+      "end_frame_exclusive": 260,
+      "checked_frames": [
+        220,
+        240,
+        259
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep10_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 222,
+      "end_frame_exclusive": 262,
+      "checked_frames": [
+        222,
+        242,
+        261
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 20,
+      "merged_episode_index": 20,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 222,
+      "end_frame_exclusive": 262,
+      "checked_frames": [
+        222,
+        242,
+        261
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep20_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 222,
+      "end_frame_exclusive": 262,
+      "checked_frames": [
+        222,
+        242,
+        261
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 30,
+      "merged_episode_index": 30,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 222,
+      "end_frame_exclusive": 262,
+      "checked_frames": [
+        222,
+        242,
+        261
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep30_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 219,
+      "end_frame_exclusive": 259,
+      "checked_frames": [
+        219,
+        239,
+        258
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 40,
+      "merged_episode_index": 40,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 219,
+      "end_frame_exclusive": 259,
+      "checked_frames": [
+        219,
+        239,
+        258
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep40_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 217,
+      "end_frame_exclusive": 257,
+      "checked_frames": [
+        217,
+        237,
+        256
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 45,
+      "merged_episode_index": 45,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 217,
+      "end_frame_exclusive": 257,
+      "checked_frames": [
+        217,
+        237,
+        256
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep45_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Both camera views show the bowl supported on the table while the left hand approaches; no carried object.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 100,
+      "end_frame_exclusive": 141,
+      "checked_frames": [
+        100,
+        120,
+        140
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Front and left wrist RGB show the bowl elevated and moving with the left hand from the starting location toward/above the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 228,
+      "end_frame_exclusive": 268,
+      "checked_frames": [
+        228,
+        248,
+        267
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Bowl remains supported on the plate; left hand is visibly empty and withdrawn.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 31,
+      "checked_frames": [
+        0,
+        15,
+        30
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Bowl is still at its starting place, outside the plate.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T1",
+      "local_episode_index": 49,
+      "merged_episode_index": 49,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 228,
+      "end_frame_exclusive": 268,
+      "checked_frames": [
+        228,
+        248,
+        267
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T1_ep49_overview.jpg"
+      ],
+      "reason": "Bowl remains on the plate after left hand withdrawal in all three checked RGB observations.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t1.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 140,
+      "end_frame_exclusive": 181,
+      "checked_frames": [
+        140,
+        160,
+        180
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 356,
+      "end_frame_exclusive": 377,
+      "checked_frames": [
+        356,
+        366,
+        376
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 356,
+      "end_frame_exclusive": 377,
+      "checked_frames": [
+        356,
+        366,
+        376
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 333,
+      "end_frame_exclusive": 354,
+      "checked_frames": [
+        333,
+        343,
+        353
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 333,
+      "end_frame_exclusive": 354,
+      "checked_frames": [
+        333,
+        343,
+        353
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 332,
+      "end_frame_exclusive": 353,
+      "checked_frames": [
+        332,
+        342,
+        352
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 332,
+      "end_frame_exclusive": 353,
+      "checked_frames": [
+        332,
+        342,
+        352
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 312,
+      "end_frame_exclusive": 333,
+      "checked_frames": [
+        312,
+        322,
+        332
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 312,
+      "end_frame_exclusive": 333,
+      "checked_frames": [
+        312,
+        322,
+        332
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 306,
+      "end_frame_exclusive": 327,
+      "checked_frames": [
+        306,
+        316,
+        326
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 306,
+      "end_frame_exclusive": 327,
+      "checked_frames": [
+        306,
+        316,
+        326
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 322,
+      "end_frame_exclusive": 343,
+      "checked_frames": [
+        322,
+        332,
+        342
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 322,
+      "end_frame_exclusive": 343,
+      "checked_frames": [
+        322,
+        332,
+        342
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 331,
+      "end_frame_exclusive": 352,
+      "checked_frames": [
+        331,
+        341,
+        351
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 331,
+      "end_frame_exclusive": 352,
+      "checked_frames": [
+        331,
+        341,
+        351
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_auditmix.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 0,
+      "merged_episode_index": 300,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep00_overview.jpg"
+      ],
+      "reason": "Front and left-wrist RGB show empty left fingers moving toward the drawer while the bowl remains on its original supporting surface; no object moves with the hand.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 0,
+      "merged_episode_index": 300,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep00_overview.jpg"
+      ],
+      "reason": "The bowl is visibly outside the closed drawer on the original supporting surface; goal placement has not occurred.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 0,
+      "merged_episode_index": 300,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 450,
+      "end_frame_exclusive": 491,
+      "checked_frames": [
+        450,
+        470,
+        490
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep00_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly retained between the left fingers, clear of its original supporting surface, and moves together with the left hand from above the drawer rim toward the drawer interior.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 0,
+      "merged_episode_index": 300,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 575,
+      "end_frame_exclusive": 616,
+      "checked_frames": [
+        575,
+        595,
+        615
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep00_held_and_placed.jpg"
+      ],
+      "reason": "The left fingers are visibly empty after withdrawal while the released bowl remains independently supported and stationary inside the open drawer.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 0,
+      "merged_episode_index": 300,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 575,
+      "end_frame_exclusive": 616,
+      "checked_frames": [
+        575,
+        595,
+        615
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep00_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly supported inside the open drawer after the left hand has withdrawn; its position remains stable across all three inspected frames.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 10,
+      "merged_episode_index": 310,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep10_overview.jpg"
+      ],
+      "reason": "Front and left-wrist RGB show empty left fingers moving toward the drawer while the bowl remains on its original supporting surface; no object moves with the hand.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 10,
+      "merged_episode_index": 310,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep10_overview.jpg"
+      ],
+      "reason": "The bowl is visibly outside the closed drawer on the original supporting surface; goal placement has not occurred.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 10,
+      "merged_episode_index": 310,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 450,
+      "end_frame_exclusive": 491,
+      "checked_frames": [
+        450,
+        470,
+        490
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep10_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly retained between the left fingers, clear of its original supporting surface, and moves together with the left hand from above the drawer rim toward the drawer interior.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 10,
+      "merged_episode_index": 310,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 575,
+      "end_frame_exclusive": 614,
+      "checked_frames": [
+        575,
+        595,
+        613
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep10_held_and_placed.jpg"
+      ],
+      "reason": "The left fingers are visibly empty after withdrawal while the released bowl remains independently supported and stationary inside the open drawer.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 10,
+      "merged_episode_index": 310,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 575,
+      "end_frame_exclusive": 614,
+      "checked_frames": [
+        575,
+        595,
+        613
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep10_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly supported inside the open drawer after the left hand has withdrawn; its position remains stable across all three inspected frames.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 20,
+      "merged_episode_index": 320,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep20_overview.jpg"
+      ],
+      "reason": "Front and left-wrist RGB show empty left fingers moving toward the drawer while the bowl remains on its original supporting surface; no object moves with the hand.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 20,
+      "merged_episode_index": 320,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep20_overview.jpg"
+      ],
+      "reason": "The bowl is visibly outside the closed drawer on the original supporting surface; goal placement has not occurred.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 20,
+      "merged_episode_index": 320,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 450,
+      "end_frame_exclusive": 491,
+      "checked_frames": [
+        450,
+        470,
+        490
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep20_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly retained between the left fingers, clear of its original supporting surface, and moves together with the left hand from above the drawer rim toward the drawer interior.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 20,
+      "merged_episode_index": 320,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 575,
+      "end_frame_exclusive": 617,
+      "checked_frames": [
+        575,
+        595,
+        616
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep20_held_and_placed.jpg"
+      ],
+      "reason": "The left fingers are visibly empty after withdrawal while the released bowl remains independently supported and stationary inside the open drawer.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 20,
+      "merged_episode_index": 320,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 575,
+      "end_frame_exclusive": 617,
+      "checked_frames": [
+        575,
+        595,
+        616
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep20_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly supported inside the open drawer after the left hand has withdrawn; its position remains stable across all three inspected frames.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 30,
+      "merged_episode_index": 330,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep30_overview.jpg"
+      ],
+      "reason": "Front and left-wrist RGB show empty left fingers moving toward the drawer while the bowl remains on its original supporting surface; no object moves with the hand.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 30,
+      "merged_episode_index": 330,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep30_overview.jpg"
+      ],
+      "reason": "The bowl is visibly outside the closed drawer on the original supporting surface; goal placement has not occurred.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 30,
+      "merged_episode_index": 330,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 450,
+      "end_frame_exclusive": 491,
+      "checked_frames": [
+        450,
+        470,
+        490
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep30_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly retained between the left fingers, clear of its original supporting surface, and moves together with the left hand from above the drawer rim toward the drawer interior.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 30,
+      "merged_episode_index": 330,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 575,
+      "end_frame_exclusive": 615,
+      "checked_frames": [
+        575,
+        595,
+        614
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep30_held_and_placed.jpg"
+      ],
+      "reason": "The left fingers are visibly empty after withdrawal while the released bowl remains independently supported and stationary inside the open drawer.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 30,
+      "merged_episode_index": 330,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 575,
+      "end_frame_exclusive": 615,
+      "checked_frames": [
+        575,
+        595,
+        614
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep30_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly supported inside the open drawer after the left hand has withdrawn; its position remains stable across all three inspected frames.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 40,
+      "merged_episode_index": 340,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep40_overview.jpg"
+      ],
+      "reason": "Front and left-wrist RGB show empty left fingers moving toward the drawer while the bowl remains on its original supporting surface; no object moves with the hand.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 40,
+      "merged_episode_index": 340,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep40_overview.jpg"
+      ],
+      "reason": "The bowl is visibly outside the closed drawer on the original supporting surface; goal placement has not occurred.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 40,
+      "merged_episode_index": 340,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 450,
+      "end_frame_exclusive": 491,
+      "checked_frames": [
+        450,
+        470,
+        490
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep40_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly retained between the left fingers, clear of its original supporting surface, and moves together with the left hand from above the drawer rim toward the drawer interior.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 40,
+      "merged_episode_index": 340,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 575,
+      "end_frame_exclusive": 624,
+      "checked_frames": [
+        575,
+        595,
+        623
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep40_held_and_placed.jpg"
+      ],
+      "reason": "The left fingers are visibly empty after withdrawal while the released bowl remains independently supported and stationary inside the open drawer.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 40,
+      "merged_episode_index": 340,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 575,
+      "end_frame_exclusive": 624,
+      "checked_frames": [
+        575,
+        595,
+        623
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep40_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly supported inside the open drawer after the left hand has withdrawn; its position remains stable across all three inspected frames.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 45,
+      "merged_episode_index": 345,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep45_overview.jpg"
+      ],
+      "reason": "Front and left-wrist RGB show empty left fingers moving toward the drawer while the bowl remains on its original supporting surface; no object moves with the hand.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 45,
+      "merged_episode_index": 345,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep45_overview.jpg"
+      ],
+      "reason": "The bowl is visibly outside the closed drawer on the original supporting surface; goal placement has not occurred.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 45,
+      "merged_episode_index": 345,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 450,
+      "end_frame_exclusive": 491,
+      "checked_frames": [
+        450,
+        470,
+        490
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep45_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly retained between the left fingers, clear of its original supporting surface, and moves together with the left hand from above the drawer rim toward the drawer interior.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 45,
+      "merged_episode_index": 345,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 575,
+      "end_frame_exclusive": 617,
+      "checked_frames": [
+        575,
+        595,
+        616
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep45_held_and_placed.jpg"
+      ],
+      "reason": "The left fingers are visibly empty after withdrawal while the released bowl remains independently supported and stationary inside the open drawer.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 45,
+      "merged_episode_index": 345,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 575,
+      "end_frame_exclusive": 617,
+      "checked_frames": [
+        575,
+        595,
+        616
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep45_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly supported inside the open drawer after the left hand has withdrawn; its position remains stable across all three inspected frames.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 49,
+      "merged_episode_index": 349,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep49_overview.jpg"
+      ],
+      "reason": "Front and left-wrist RGB show empty left fingers moving toward the drawer while the bowl remains on its original supporting surface; no object moves with the hand.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 49,
+      "merged_episode_index": 349,
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep49_overview.jpg"
+      ],
+      "reason": "The bowl is visibly outside the closed drawer on the original supporting surface; goal placement has not occurred.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 49,
+      "merged_episode_index": 349,
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 450,
+      "end_frame_exclusive": 491,
+      "checked_frames": [
+        450,
+        470,
+        490
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep49_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly retained between the left fingers, clear of its original supporting surface, and moves together with the left hand from above the drawer rim toward the drawer interior.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 49,
+      "merged_episode_index": 349,
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 575,
+      "end_frame_exclusive": 619,
+      "checked_frames": [
+        575,
+        595,
+        618
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep49_held_and_placed.jpg"
+      ],
+      "reason": "The left fingers are visibly empty after withdrawal while the released bowl remains independently supported and stationary inside the open drawer.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    },
+    {
+      "task": "T7",
+      "local_episode_index": 49,
+      "merged_episode_index": 349,
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 575,
+      "end_frame_exclusive": 619,
+      "checked_frames": [
+        575,
+        595,
+        618
+      ],
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T7_ep49_held_and_placed.jpg"
+      ],
+      "reason": "The bowl is visibly supported inside the open drawer after the left hand has withdrawn; its position remains stable across all three inspected frames.",
+      "label_type": "weak_RGB_interval_label",
+      "unknown_policy": "All frames outside explicitly inspected stable intervals remain unknown; drawer-handle interaction, occlusion and release transitions are not labeled as object grasp.",
+      "annotation_source": "/home/jm/robot_sim/vla/runs/state_observer_20261201/annotations_t7.json"
+    }
+  ],
+  "labels_path": "/home/jm/robot_sim/vla/runs/state_observer_20261201/labels.npz",
+  "annotation_method": "RGB-only manual weak interval labels; >=3 inspected frames including endpoints; intervening frames inferred, not exhaustively verified",
+  "unknown_policy": "All unannotated frame/target pairs have targets=0 and valid=False; unknown is not a negative label",
+  "target_definitions": {
+    "left_object_held_visual": "Visible unsupported target object moving with left hand; fixture handle/knob contact is not object held",
+    "placement_completed_visual": "Visible target object placed in the goal support/container and released with hand withdrawing; not exact simulator success"
+  },
+  "prohibited_label_sources": [
+    "action/gripper command",
+    "oracle phase",
+    "hidden simulator object state",
+    "normalized elapsed time",
+    "evaluation data"
+  ],
+  "aux_training_local_episodes": [
+    0,
+    10,
+    20,
+    30,
+    40
+  ],
+  "aux_validation_local_episodes": [
+    45,
+    49
+  ],
+  "validation_caveat": "Held-out from new observer and continuation updates; original 25k policy previously saw all 500 action demonstrations",
+  "partial": false,
+  "labels_sha256": "ed3ee7037464bb9c94d145d5c0dea25e17edd5a9dff4bc604303963a1aba6eab"
+}

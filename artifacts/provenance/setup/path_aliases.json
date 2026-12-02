@@ -1,0 +1,60 @@
+{
+  "configured_at": "2026-11-26T11:14:35+09:00",
+  "purpose": "Run the course manual paths unchanged while keeping all project data and run outputs in the current repository.",
+  "environment": "lerobot-vla",
+  "activation": "source /home/jm/robot_sim/vla/activate.sh",
+  "aliases": [
+    {
+      "manual_path": "/home/jm/datasets/vla_lab",
+      "actual_repository_path": "/home/jm/robot_sim/vla/datasets/vla_lab",
+      "type": "symbolic_link",
+      "created": true,
+      "same_directory_verified": true
+    },
+    {
+      "manual_path": "/home/jm/vla_lab_runs",
+      "actual_repository_path": "/home/jm/robot_sim/vla/runs",
+      "type": "symbolic_link",
+      "created": true,
+      "same_directory_verified": true
+    },
+    {
+      "manual_path": "/home/jm/lightwheel_rby1_transfer",
+      "actual_repository_path": "/home/jm/robot_sim/lightwheel_rby1_transfer",
+      "type": "symbolic_link",
+      "created": true,
+      "same_directory_verified": true
+    },
+    {
+      "manual_path": "/home/jm/IsaacLab_RS",
+      "actual_repository_path": "/home/jm/robot_sim/vla/runtime/IsaacLab_RS",
+      "type": "symbolic_link",
+      "created": true,
+      "same_directory_verified": true
+    },
+    {
+      "manual_path": "/home/jm/lerobot",
+      "actual_repository_path": "/home/jm/robot_sim/lerobot",
+      "type": "symbolic_link",
+      "created": true,
+      "same_directory_verified": true
+    },
+    {
+      "manual_path": "/home/jm/rby1-sim-isaac",
+      "actual_repository_path": "/home/jm/robot_sim/rby1-sim-isaac",
+      "type": "symbolic_link",
+      "created": true,
+      "same_directory_verified": true
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "verified_at": "2026-11-26T11:15:19+09:00",
+    "manual_summarize_command": "./run_python.sh vla_lab/scripts/summarize_dataset.py --root ~/datasets/vla_lab/merged/RBY1-T1-T10-Oracle",
+    "episodes": 500,
+    "frames": 188315,
+    "tasks": 10,
+    "all_500_raw_references_exist": true,
+    "log": "/home/jm/robot_sim/vla/setup/logs/manual_summarize_paths.log"
+  }
+}

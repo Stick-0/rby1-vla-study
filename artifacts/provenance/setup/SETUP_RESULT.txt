@@ -1,0 +1,92 @@
+VLA 프로젝트 사전 준비: 완료
+검증일: 2026-11-25 (Asia/Seoul)
+
+시작 명령
+  source /home/jm/robot_sim/vla/activate.sh
+
+위 명령은 lerobot-vla 환경을 활성화하고 실습 저장소로 이동합니다.
+자료의 conda activate lerobot-arena 대신 위 활성화 명령을 사용하세요.
+자료의 cd ~/lightwheel_rby1_transfer 및 ~/datasets/vla_lab 경로는 그대로 사용할 수 있습니다.
+2026-11-26 홈 경로를 현재 레포로 연결하여 원문 경로의 수집·변환·학습·평가 명령을 지원합니다.
+
+환경
+  Ubuntu 22.04.5 / NVIDIA RTX 4090 24GB / 드라이버 580.178.04
+  Python 3.11.16 / PyTorch 2.7.0+cu128 / CUDA runtime 12.8
+  Isaac Sim 5.1.0.0 / IsaacLab 2.3.0, e83a5d2 / LeRobot 0.4.3
+  Pinocchio 4.1.0 / FFmpeg 7.1.1 / NumPy 1.26.0 / SciPy 1.15.3
+  requirements-lock.txt의 314개 패키지: 모두 지정 버전과 일치
+
+설치·설정
+  실습 코드: /home/jm/robot_sim/lightwheel_rby1_transfer
+  로봇 자산: /home/jm/robot_sim/rby1-sim-isaac (자기충돌 layer 포함)
+  VLA 전용 IsaacLab: /home/jm/robot_sim/vla/runtime/IsaacLab_RS
+  LeRobot: /home/jm/robot_sim/lerobot
+  전용 conda 환경: /home/jm/miniforge3/envs/lerobot-vla
+  Lightwheel 고정 버전 USD 16개: /home/jm/.cache/lightwheel_sdk
+  SmolVLA 및 SmolVLM2 전체 모델 캐시: /home/jm/.cache/huggingface
+  기본 데이터 위치: /home/jm/robot_sim/vla/datasets/vla_lab
+  Isaac Sim의 기존 동일 버전 라이선스 동의 상태 확인
+
+자료 명령의 경로 연결 (실제 파일은 현재 레포에 유지)
+  ~/datasets/vla_lab -> /home/jm/robot_sim/vla/datasets/vla_lab
+  ~/vla_lab_runs -> /home/jm/robot_sim/vla/runs
+  ~/lightwheel_rby1_transfer -> /home/jm/robot_sim/lightwheel_rby1_transfer
+  ~/IsaacLab_RS -> /home/jm/robot_sim/vla/runtime/IsaacLab_RS
+  ~/lerobot -> /home/jm/robot_sim/lerobot
+  ~/rby1-sim-isaac -> /home/jm/robot_sim/rby1-sim-isaac
+  연결 기록: path_aliases.json
+  자료 원문 summarize_dataset.py 명령 실행 통과: 총 500 episodes, 188315 steps
+  실행 로그: logs/manual_summarize_paths.log
+
+실행 검증
+  1. check_env.sh: 코스 버전, GPU, 자기충돌 자산, 모델 확인
+  2. check_install.sh: 모든 항목 OK
+  3. T1 / seed 0 / 시범 1개: 첫 시도 SAVED, 258 frames, 성공률 1.0
+     시뮬레이션 길이 17.2초, 로봇 자기접촉 없음, 모든 수치 배열 유한값
+     실제 마지막 카메라 영상에서 그릇이 접시 위에 놓인 상태 확인
+  4. LeRobot v3 변환 --format rby1 --validate: 통과
+     원본과 상태·action 값 완전 일치, 카메라 3개 각각 258 frames / 15fps
+     PyAV 전체 프레임 및 TorchCodec 샘플 프레임 디코딩 통과
+  5. 모델 오프라인 CUDA 로딩 및 합성 입력 추론: 통과
+     16차원 state, 카메라 3개, T1 지시문 -> (1, 50, 16) action
+     NaN/Inf 없음. 이것은 설치 검증이며 학습된 RB-Y1 성능 평가가 아닙니다.
+
+시험 데이터
+  Raw: /home/jm/robot_sim/vla/datasets/vla_lab/_smoke/T1/oracle_raw
+  LeRobot: /home/jm/robot_sim/vla/datasets/vla_lab/_smoke/T1/oracle
+  변환 검증: /home/jm/robot_sim/vla/datasets/vla_lab/_smoke/T1/validation.json
+  같은 시험 출력 경로로 다시 실행하면 저장된 1개를 재사용합니다.
+  새 시험이 필요하면 --output을 다른 빈 경로로 지정하세요.
+
+환경 분리 이유
+  기존 lerobot-arena의 Pinocchio 2.7은 import 점검은 통과했으나
+  실제 로봇 모델 생성에서 API 불일치가 발생했습니다. 전용 lerobot-vla를
+  복제하고 코스 버전 4.1.0 및 전체 lock을 적용해 해결했습니다.
+  기존 IsaacLab_RS의 사용자 수정은 보존하고 별도 깨끗한 코스 체크아웃을 사용합니다.
+  기존 lerobot-arena에는 FFmpeg 7.1.1과 관련 native 의존성이 추가됐으며,
+  기존 pip 패키지 버전 및 Pinocchio 2.7은 유지됐습니다.
+  activate.sh는 ROS Python 3.10 경로가 VLA Python 3.11에 섞이지 않도록 설정합니다.
+
+의존성 메타데이터 경고
+  자료에서 안내한 고정 버전 구성 특성상 pip check 경고는 남아 있습니다.
+  실제 목록은 logs/pip_check_vla.txt에 기록했습니다. 이를 자동 해결하려고
+  numpy 등을 일괄 업그레이드하면 검증된 코스 환경이 달라집니다.
+  전체 lock 일치와 위 실제 실행 검증을 완료했습니다.
+
+재확인
+  source /home/jm/robot_sim/vla/activate.sh
+  ./vla_lab/check_env.sh
+  ./vla_lab/check_install.sh
+
+결과·로그
+  result.json: 설치 경로, 정확한 commit, 모델 revision, 검증 결과
+  logs/check_install_final.log: 최종 설치 점검
+  logs/collect_smoke_final.log: 성공한 시험 수집
+  logs/smoke_validation.json: 수집·변환·영상 검증
+  logs/model_check.json: 오프라인 모델 추론 검증
+  logs/package_audit.json: 314개 lock 검사 및 editable 경로
+
+위 검증 결과는 사전 설치·설정·시험 실행 시점의 기록입니다.
+2026-11-25: T1 성공 시범 50개 수집 완료 후 데이터를 현재 레포로 이동했습니다.
+T2~T10 연속 수집 현황: ../runs/T2_T10_oracle_20261125/status.json
+본 학습과 전체 평가는 아직 시작하지 않았습니다.

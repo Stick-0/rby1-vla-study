@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "target_names": [
+    "left_object_held_visual",
+    "placement_completed_visual"
+  ],
+  "annotations": [
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 140,
+      "end_frame_exclusive": 181,
+      "checked_frames": [
+        140,
+        160,
+        180
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 356,
+      "end_frame_exclusive": 377,
+      "checked_frames": [
+        356,
+        366,
+        376
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 0,
+      "merged_episode_index": 100,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep00_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 356,
+      "end_frame_exclusive": 377,
+      "checked_frames": [
+        356,
+        366,
+        376
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 333,
+      "end_frame_exclusive": 354,
+      "checked_frames": [
+        333,
+        343,
+        353
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 10,
+      "merged_episode_index": 110,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep10_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 333,
+      "end_frame_exclusive": 354,
+      "checked_frames": [
+        333,
+        343,
+        353
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 332,
+      "end_frame_exclusive": 353,
+      "checked_frames": [
+        332,
+        342,
+        352
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 20,
+      "merged_episode_index": 120,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep20_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 332,
+      "end_frame_exclusive": 353,
+      "checked_frames": [
+        332,
+        342,
+        352
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 312,
+      "end_frame_exclusive": 333,
+      "checked_frames": [
+        312,
+        322,
+        332
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 30,
+      "merged_episode_index": 130,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep30_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 312,
+      "end_frame_exclusive": 333,
+      "checked_frames": [
+        312,
+        322,
+        332
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 306,
+      "end_frame_exclusive": 327,
+      "checked_frames": [
+        306,
+        316,
+        326
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 40,
+      "merged_episode_index": 140,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep40_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 306,
+      "end_frame_exclusive": 327,
+      "checked_frames": [
+        306,
+        316,
+        326
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 322,
+      "end_frame_exclusive": 343,
+      "checked_frames": [
+        322,
+        332,
+        342
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 45,
+      "merged_episode_index": 145,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep45_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 322,
+      "end_frame_exclusive": 343,
+      "checked_frames": [
+        322,
+        332,
+        342
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Front and wrist views show the ketchup on the table outside the basket, separated from the visibly empty approaching left hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 0,
+      "start_frame": 0,
+      "end_frame_exclusive": 21,
+      "checked_frames": [
+        0,
+        10,
+        20
+      ],
+      "reason": "Ketchup is visibly on the original table support outside the empty basket; goal placement has not occurred."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 1,
+      "start_frame": 120,
+      "end_frame_exclusive": 161,
+      "checked_frames": [
+        120,
+        140,
+        160
+      ],
+      "reason": "Across front and wrist views the ketchup is visibly above its original table support and moves with the left hand toward/above the basket; object remains between fingers while background changes. Lowering/contact transition is excluded."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "left_object_held_visual",
+      "value": 0,
+      "start_frame": 331,
+      "end_frame_exclusive": 352,
+      "checked_frames": [
+        331,
+        341,
+        351
+      ],
+      "reason": "Left wrist/front views show the empty left hand withdrawn near the robot while the ketchup remains visibly in the basket, spatially separated from the hand."
+    },
+    {
+      "task": "T3",
+      "local_episode_index": 49,
+      "merged_episode_index": 149,
+      "evidence_paths": [
+        "/home/jm/robot_sim/vla/runs/state_observer_20261201/label_audit/T3_ep49_overview.jpg"
+      ],
+      "annotator": "audit_mix",
+      "annotation_kind": "RGB-only manual weak interval",
+      "target": "placement_completed_visual",
+      "value": 1,
+      "start_frame": 331,
+      "end_frame_exclusive": 352,
+      "checked_frames": [
+        331,
+        341,
+        351
+      ],
+      "reason": "Ketchup remains visibly inside the basket across all checked frames after the empty left hand has withdrawn; this is visual placement evidence, not simulator success-state access."
+    }
+  ],
+  "annotation_method": "Manually inspected original training front and left-wrist RGB montages; only listed frames directly checked; intervals between checked frames are weak annotations. No actions, oracle phase, or hidden object state was used.",
+  "training_local_episode_indices": [
+    0,
+    10,
+    20,
+    30,
+    40
+  ],
+  "aux_validation_local_episode_indices": [
+    45,
+    49
+  ]
+}
