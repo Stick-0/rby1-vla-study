@@ -1,6 +1,6 @@
 # 환경과 재현 절차
 
-이 문서는 실제 실행 기록에 근거한다. 이번 저장소 공개 과정에서는 재학습·시뮬레이션을 새로 실행하지 않았다. 원본 환경은 유지했다.
+이 문서는 저장소에 보존한 실험의 실제 실행 기록에 근거한다. 설치·실행 순서와 정확한 실험 조건을 구분하며, 각 결과의 변경점과 비교 범위는 [실험 기록](EXPERIMENTS.md)을 따른다.
 
 ## 공개 파일로 바로 확인하기
 
@@ -134,4 +134,4 @@ python3 scripts/verify_archive.py
 sha256sum -c artifacts/provenance/files.sha256
 ```
 
-원본 복사 목록은 [copied_files.json](../artifacts/provenance/copied_files.json), 공개 범위는 [PUBLICATION.md](PUBLICATION.md)다. 현재 결과의 손실 구현은 자료 지정 v0.4.3 그대로이며 [패딩 키 수정 실험](NEXT_STEPS.md)은 아직 미실행이다.
+원본 복사 목록은 [copied_files.json](../artifacts/provenance/copied_files.json), 공개 범위는 [PUBLICATION.md](PUBLICATION.md)다. 보존한 실험들은 자료 지정 v0.4.3 손실을 사용한다. 그 구현의 출처 감사는 [LOSS_PROVENANCE.md](LOSS_PROVENANCE.md), 후속 검증 아이디어는 [NEXT_STEPS.md](NEXT_STEPS.md)에 별도로 정리했다.
