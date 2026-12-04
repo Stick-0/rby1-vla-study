@@ -1,0 +1,23 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>관절 증분 행동 실험</title><style>body{max-width:1100px;margin:40px auto;padding:0 20px;font:16px/1.7 sans-serif;color:#172033}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #ccd3de}th{background:#eef2f8}pre{white-space:pre-wrap;background:#f3f5f8;padding:16px}</style><body><section id="joint-delta-20261203"><h2>관절 증분 행동 재학습 — T1~T10 각 25회</h2>
+<p>원본 성공 시연 500개로 공개 smolvla_base에서 25,000스텝 학습했다. 현재 RGB 3개·관절 상태 16D·언어 입력과 action50을 유지했다. GT·관측기·추가 slew 제한은 사용하지 않았다.</p>
+<p>팔 14개는 Δ[k] = 절대 목표[t+k] − 실측 관절각[t]로 표현했다. 정규화 전에 변환하고, 평가에서는 역정규화 뒤 청크 시작의 같은 기준각을 더해 복원했다. 청크 내에서 기준각을 갱신하거나 증분을 누적하지 않았다. 그리퍼 2개는 원래 명령을 유지했다.</p>
+<p><strong>대응 베이스라인 126/250 (50.4%) → 증분 모델 122/250 (48.8%), -1.6%p</strong></p>
+<p>동일 seed 100000~100024, 기존 태스크 horizon과 success_original. 실패→성공 36쌍, 성공→실패 40쌍; 양측 exact McNemar p=0.731009.</p>
+<table><thead><tr><th>태스크</th><th>절대값</th><th>증분값</th><th>차이</th><th>실패→성공 / 성공→실패</th></tr></thead><tbody><tr><td>T1</td><td>18/25</td><td>25/25</td><td>+28.0%p</td><td>7 / 0</td></tr><tr><td>T2</td><td>10/25</td><td>13/25</td><td>+12.0%p</td><td>6 / 3</td></tr><tr><td>T3</td><td>5/25</td><td>0/25</td><td>-20.0%p</td><td>0 / 5</td></tr><tr><td>T4</td><td>10/25</td><td>7/25</td><td>-12.0%p</td><td>2 / 5</td></tr><tr><td>T5</td><td>17/25</td><td>14/25</td><td>-12.0%p</td><td>6 / 9</td></tr><tr><td>T6</td><td>24/25</td><td>25/25</td><td>+4.0%p</td><td>1 / 0</td></tr><tr><td>T7</td><td>5/25</td><td>8/25</td><td>+12.0%p</td><td>5 / 2</td></tr><tr><td>T8</td><td>21/25</td><td>16/25</td><td>-20.0%p</td><td>2 / 7</td></tr><tr><td>T9</td><td>12/25</td><td>9/25</td><td>-12.0%p</td><td>3 / 6</td></tr><tr><td>T10</td><td>4/25</td><td>5/25</td><td>+4.0%p</td><td>4 / 3</td></tr></tbody></table>
+<p>이번 조건에서 관측 성공률이 낮아졌다. 단일 학습·평가 실행의 관측이며, 증분 표현의 일반적인 우월성 또는 무효를 확정하지 않는다.</p><p>학습 데이터·예산은 같으며 팔 행동의 정규화 통계는 증분 표현에 맞춰 다시 계산했다. 공개 평가 seed, 태스크당 25회, 단일 학습 seed라는 비교 한계가 있다. 실패 단계 분류는 사후 진단이다.</p>
+<h3>실패 단계 집계</h3><pre>{
+  &quot;baseline&quot;: {
+    &quot;grasp&quot;: 60,
+    &quot;transport&quot;: 14,
+    &quot;place&quot;: 45,
+    &quot;timeout&quot;: 2,
+    &quot;approach&quot;: 3
+  },
+  &quot;candidate&quot;: {
+    &quot;grasp&quot;: 67,
+    &quot;transport&quot;: 16,
+    &quot;approach&quot;: 10,
+    &quot;place&quot;: 35
+  }
+}</pre>
+<p>250개 episode의 유한 행동값·청크 기준각·증분 복원·그리퍼 유지·관절 한계 clipping·성공 기록을 검증했다.</p></section></body></html>

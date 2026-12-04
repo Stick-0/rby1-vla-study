@@ -1,0 +1,4085 @@
+{
+  "status": "complete",
+  "created_at": "2026-12-03T21:47:50.353959+09:00",
+  "experiment": "joint_delta_20261203",
+  "combined": {
+    "episodes": 250,
+    "baseline_successes": 126,
+    "candidate_successes": 122,
+    "baseline_rate": 0.504,
+    "candidate_rate": 0.488,
+    "difference_pp": -1.6,
+    "failure_to_success": 36,
+    "success_to_failure": 40,
+    "mcnemar_exact_two_sided_p": 0.7310088822226052
+  },
+  "tasks": {
+    "T1": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 18,
+        "candidate_successes": 25,
+        "baseline_rate": 0.72,
+        "candidate_rate": 1.0,
+        "difference_pp": 28.0,
+        "failure_to_success": 7,
+        "success_to_failure": 0,
+        "mcnemar_exact_two_sided_p": 0.015625
+      },
+      "failure_stages": {
+        "baseline": {
+          "grasp": 4,
+          "transport": 2,
+          "place": 1
+        },
+        "candidate": {}
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T1",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.018 m, pushed 0.07 m)"
+          },
+          {
+            "task": "T1",
+            "seed": 100006,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.271 m from the goal"
+          },
+          {
+            "task": "T1",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.017 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T1",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m)"
+          },
+          {
+            "task": "T1",
+            "seed": 100020,
+            "stage": "place",
+            "reason": "bowl: 0.070 m from the goal (needs < 0.065)"
+          },
+          {
+            "task": "T1",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.015 m)"
+          },
+          {
+            "task": "T1",
+            "seed": 100023,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.326 m from the goal"
+          }
+        ],
+        "candidate": []
+      }
+    },
+    "T2": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 10,
+        "candidate_successes": 13,
+        "baseline_rate": 0.4,
+        "candidate_rate": 0.52,
+        "difference_pp": 12.0,
+        "failure_to_success": 6,
+        "success_to_failure": 3,
+        "mcnemar_exact_two_sided_p": 0.5078125
+      },
+      "failure_stages": {
+        "baseline": {
+          "grasp": 11,
+          "transport": 3,
+          "timeout": 1
+        },
+        "candidate": {
+          "grasp": 7,
+          "transport": 5
+        }
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T2",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.008 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.008 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100010,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.266 m from the goal"
+          },
+          {
+            "task": "T2",
+            "seed": 100011,
+            "stage": "timeout",
+            "reason": "bowl placed at the end; success did not latch in time"
+          },
+          {
+            "task": "T2",
+            "seed": 100012,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.305 m from the goal"
+          },
+          {
+            "task": "T2",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m, pushed 0.05 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100014,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.005 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100015,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.009 m, pushed 0.03 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100018,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.008 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100021,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.296 m from the goal"
+          },
+          {
+            "task": "T2",
+            "seed": 100024,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m, pushed 0.05 m)"
+          }
+        ],
+        "candidate": [
+          {
+            "task": "T2",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100004,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.154 m from the goal"
+          },
+          {
+            "task": "T2",
+            "seed": 100006,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.186 m from the goal"
+          },
+          {
+            "task": "T2",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100009,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.149 m from the goal"
+          },
+          {
+            "task": "T2",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100015,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.175 m from the goal"
+          },
+          {
+            "task": "T2",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.009 m, pushed 0.05 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100018,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m, pushed 0.05 m)"
+          },
+          {
+            "task": "T2",
+            "seed": 100020,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.312 m from the goal"
+          },
+          {
+            "task": "T2",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.016 m)"
+          }
+        ]
+      }
+    },
+    "T3": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 5,
+        "candidate_successes": 0,
+        "baseline_rate": 0.2,
+        "candidate_rate": 0.0,
+        "difference_pp": -20.0,
+        "failure_to_success": 0,
+        "success_to_failure": 5,
+        "mcnemar_exact_two_sided_p": 0.0625
+      },
+      "failure_stages": {
+        "baseline": {
+          "grasp": 15,
+          "approach": 3,
+          "transport": 2
+        },
+        "candidate": {
+          "grasp": 15,
+          "approach": 7,
+          "transport": 3
+        }
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T3",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.13 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.13 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.002 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100003,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.002 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.11 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100005,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100006,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.11 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.003 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.07 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.004 m, pushed 0.06 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.13 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.10 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100013,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100015,
+            "stage": "transport",
+            "reason": "ketchup: lifted but ends 0.360 m from the goal"
+          },
+          {
+            "task": "T3",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.005 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100018,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.010 m, pushed 0.12 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100020,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100023,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100024,
+            "stage": "transport",
+            "reason": "ketchup: lifted but ends 0.350 m from the goal"
+          }
+        ],
+        "candidate": [
+          {
+            "task": "T3",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.11 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.000 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100002,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100003,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100004,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100005,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.008 m, pushed 0.12 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100006,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.001 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.10 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100009,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.08 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100010,
+            "stage": "transport",
+            "reason": "ketchup: lifted but ends 0.293 m from the goal"
+          },
+          {
+            "task": "T3",
+            "seed": 100011,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100012,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100013,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100014,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.10 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100015,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.001 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100016,
+            "stage": "approach",
+            "reason": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T3",
+            "seed": 100017,
+            "stage": "transport",
+            "reason": "ketchup: lifted but ends 791.693 m from the goal (fell off the table)"
+          },
+          {
+            "task": "T3",
+            "seed": 100018,
+            "stage": "transport",
+            "reason": "ketchup: lifted but ends 0.236 m from the goal"
+          },
+          {
+            "task": "T3",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.11 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100020,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.08 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100022,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.34 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100023,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.11 m)"
+          },
+          {
+            "task": "T3",
+            "seed": 100024,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.05 m)"
+          }
+        ]
+      }
+    },
+    "T4": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 10,
+        "candidate_successes": 7,
+        "baseline_rate": 0.4,
+        "candidate_rate": 0.28,
+        "difference_pp": -12.0,
+        "failure_to_success": 2,
+        "success_to_failure": 5,
+        "mcnemar_exact_two_sided_p": 0.453125
+      },
+      "failure_stages": {
+        "baseline": {
+          "place": 15
+        },
+        "candidate": {
+          "grasp": 10,
+          "place": 8
+        }
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T4",
+            "seed": 100000,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.114 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100002,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.111 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100004,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.113 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100005,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.112 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100007,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.109 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100008,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.106 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100009,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.110 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100011,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.113 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100012,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.109 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100014,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.106 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100015,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.103 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100016,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.115 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100020,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.111 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100022,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.075 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100023,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.111 (needs >= 0.115)"
+          }
+        ],
+        "candidate": [
+          {
+            "task": "T4",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.004 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100002,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.103 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100003,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.108 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.000 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100005,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.000 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100007,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.103 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.009 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100009,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.104 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.000 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.000 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100013,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.106 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100015,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.000 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.011 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100019,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.112 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100020,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.108 (needs >= 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100022,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.000 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100023,
+            "stage": "grasp",
+            "reason": "StorageFurniture136_Drawer001_joint barely moved (0.004 of 0.115)"
+          },
+          {
+            "task": "T4",
+            "seed": 100024,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.114 (needs >= 0.115)"
+          }
+        ]
+      }
+    },
+    "T5": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 17,
+        "candidate_successes": 14,
+        "baseline_rate": 0.68,
+        "candidate_rate": 0.56,
+        "difference_pp": -12.0,
+        "failure_to_success": 6,
+        "success_to_failure": 9,
+        "mcnemar_exact_two_sided_p": 0.60723876953125
+      },
+      "failure_stages": {
+        "baseline": {
+          "place": 7,
+          "timeout": 1
+        },
+        "candidate": {
+          "place": 11
+        }
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T5",
+            "seed": 100001,
+            "stage": "place",
+            "reason": "microjoint ends at 0.937 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100002,
+            "stage": "place",
+            "reason": "microjoint ends at 0.912 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100003,
+            "stage": "place",
+            "reason": "microjoint ends at 0.815 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100004,
+            "stage": "place",
+            "reason": "microjoint ends at 0.374 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100013,
+            "stage": "place",
+            "reason": "microjoint ends at 0.910 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100014,
+            "stage": "timeout",
+            "reason": "microjoint reached the goal; gripper not withdrawn / not latched"
+          },
+          {
+            "task": "T5",
+            "seed": 100019,
+            "stage": "place",
+            "reason": "microjoint ends at 0.904 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100020,
+            "stage": "place",
+            "reason": "microjoint ends at 0.752 (needs >= 0.942)"
+          }
+        ],
+        "candidate": [
+          {
+            "task": "T5",
+            "seed": 100000,
+            "stage": "place",
+            "reason": "microjoint ends at 0.279 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100004,
+            "stage": "place",
+            "reason": "microjoint ends at 0.774 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100005,
+            "stage": "place",
+            "reason": "microjoint ends at 0.299 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100007,
+            "stage": "place",
+            "reason": "microjoint ends at 0.272 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100008,
+            "stage": "place",
+            "reason": "microjoint ends at 0.492 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100010,
+            "stage": "place",
+            "reason": "microjoint ends at 0.172 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100011,
+            "stage": "place",
+            "reason": "microjoint ends at 0.097 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100015,
+            "stage": "place",
+            "reason": "microjoint ends at 0.287 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100017,
+            "stage": "place",
+            "reason": "microjoint ends at 0.284 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100020,
+            "stage": "place",
+            "reason": "microjoint ends at 0.572 (needs >= 0.942)"
+          },
+          {
+            "task": "T5",
+            "seed": 100023,
+            "stage": "place",
+            "reason": "microjoint ends at 0.441 (needs >= 0.942)"
+          }
+        ]
+      }
+    },
+    "T6": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 24,
+        "candidate_successes": 25,
+        "baseline_rate": 0.96,
+        "candidate_rate": 1.0,
+        "difference_pp": 4.0,
+        "failure_to_success": 1,
+        "success_to_failure": 0,
+        "mcnemar_exact_two_sided_p": 1.0
+      },
+      "failure_stages": {
+        "baseline": {
+          "place": 1
+        },
+        "candidate": {}
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T6",
+            "seed": 100001,
+            "stage": "place",
+            "reason": "knob_center_joint ends at 0.119 (needs >= 0.350)"
+          }
+        ],
+        "candidate": []
+      }
+    },
+    "T7": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 5,
+        "candidate_successes": 8,
+        "baseline_rate": 0.2,
+        "candidate_rate": 0.32,
+        "difference_pp": 12.0,
+        "failure_to_success": 5,
+        "success_to_failure": 2,
+        "mcnemar_exact_two_sided_p": 0.453125
+      },
+      "failure_stages": {
+        "baseline": {
+          "grasp": 4,
+          "place": 15,
+          "transport": 1
+        },
+        "candidate": {
+          "place": 5,
+          "approach": 3,
+          "grasp": 9
+        }
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T7",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.022 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100001,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.040 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100002,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.006 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100003,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.048 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100004,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.020 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100006,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.031 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100007,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.049 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.016 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100010,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.194 m from the goal"
+          },
+          {
+            "task": "T7",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.03 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100014,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.004 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100015,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.050 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100016,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.052 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100017,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.007 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100018,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100019,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.014 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100020,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.045 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100021,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.008 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100023,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.029 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100024,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.060 (needs >= 0.069)"
+          }
+        ],
+        "candidate": [
+          {
+            "task": "T7",
+            "seed": 100000,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100001,
+            "stage": "approach",
+            "reason": "bowl: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T7",
+            "seed": 100003,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.008 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.05 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100008,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100009,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.038 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100014,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.038 (needs >= 0.069)"
+          },
+          {
+            "task": "T7",
+            "seed": 100015,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.06 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100016,
+            "stage": "approach",
+            "reason": "bowl: never reached (TCP > 0.08 m, object untouched)"
+          },
+          {
+            "task": "T7",
+            "seed": 100017,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m, pushed 0.03 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.019 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100020,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100022,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100023,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.000 m)"
+          },
+          {
+            "task": "T7",
+            "seed": 100024,
+            "stage": "approach",
+            "reason": "bowl: never reached (TCP > 0.08 m, object untouched)"
+          }
+        ]
+      }
+    },
+    "T8": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 21,
+        "candidate_successes": 16,
+        "baseline_rate": 0.84,
+        "candidate_rate": 0.64,
+        "difference_pp": -20.0,
+        "failure_to_success": 2,
+        "success_to_failure": 7,
+        "mcnemar_exact_two_sided_p": 0.1796875
+      },
+      "failure_stages": {
+        "baseline": {
+          "grasp": 2,
+          "place": 1,
+          "transport": 1
+        },
+        "candidate": {
+          "grasp": 8,
+          "place": 1
+        }
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T8",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.012 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100014,
+            "stage": "place",
+            "reason": "middle_bowl: 0.145 m from the goal (needs < 0.14)"
+          },
+          {
+            "task": "T8",
+            "seed": 100016,
+            "stage": "transport",
+            "reason": "middle_bowl: lifted but ends 0.265 m from the goal"
+          },
+          {
+            "task": "T8",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.020 m, pushed 0.03 m)"
+          }
+        ],
+        "candidate": [
+          {
+            "task": "T8",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.007 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100003,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.013 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.013 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100009,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.011 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.014 m, pushed 0.08 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.020 m, pushed 0.03 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100017,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.005 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T8",
+            "seed": 100024,
+            "stage": "place",
+            "reason": "middle_bowl: 0.170 m from the goal (needs < 0.14)"
+          }
+        ]
+      }
+    },
+    "T9": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 12,
+        "candidate_successes": 9,
+        "baseline_rate": 0.48,
+        "candidate_rate": 0.36,
+        "difference_pp": -12.0,
+        "failure_to_success": 3,
+        "success_to_failure": 6,
+        "mcnemar_exact_two_sided_p": 0.5078125
+      },
+      "failure_stages": {
+        "baseline": {
+          "place": 5,
+          "grasp": 7,
+          "transport": 1
+        },
+        "candidate": {
+          "transport": 4,
+          "place": 10,
+          "grasp": 2
+        }
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T9",
+            "seed": 100000,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.009 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m, pushed 0.03 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m, pushed 0.05 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100006,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m, pushed 0.03 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100009,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.003 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100010,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.020 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m, pushed 0.03 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100014,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.016 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100016,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.294 m from the goal"
+          },
+          {
+            "task": "T9",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.028 m, pushed 0.05 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100024,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.027 (needs <= 0.001)"
+          }
+        ],
+        "candidate": [
+          {
+            "task": "T9",
+            "seed": 100000,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.283 m from the goal"
+          },
+          {
+            "task": "T9",
+            "seed": 100002,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.025 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100003,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.014 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100004,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.017 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100006,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.005 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100008,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.003 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.028 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          },
+          {
+            "task": "T9",
+            "seed": 100012,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.056 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100013,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.288 m from the goal"
+          },
+          {
+            "task": "T9",
+            "seed": 100014,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.003 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100015,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.032 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100016,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.340 m from the goal"
+          },
+          {
+            "task": "T9",
+            "seed": 100019,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.256 m from the goal"
+          },
+          {
+            "task": "T9",
+            "seed": 100023,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.117 (needs <= 0.001)"
+          },
+          {
+            "task": "T9",
+            "seed": 100024,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.030 (needs <= 0.001)"
+          }
+        ]
+      }
+    },
+    "T10": {
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 4,
+        "candidate_successes": 5,
+        "baseline_rate": 0.16,
+        "candidate_rate": 0.2,
+        "difference_pp": 4.0,
+        "failure_to_success": 4,
+        "success_to_failure": 3,
+        "mcnemar_exact_two_sided_p": 1.0
+      },
+      "failure_stages": {
+        "baseline": {
+          "grasp": 17,
+          "transport": 4
+        },
+        "candidate": {
+          "grasp": 16,
+          "transport": 4
+        }
+      },
+      "failure_details": {
+        "baseline": [
+          {
+            "task": "T10",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.008 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.012 m, pushed 0.06 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.007 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100003,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.007 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.010 m, pushed 0.40 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100006,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.010 m, pushed 0.06 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.012 m, pushed 0.13 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.009 m, pushed 0.07 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.009 m, pushed 0.11 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.012 m, pushed 0.13 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.010 m, pushed 0.03 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100014,
+            "stage": "transport",
+            "reason": "alphabet_soup: lifted but ends 0.309 m from the goal"
+          },
+          {
+            "task": "T10",
+            "seed": 100015,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.007 m, pushed 0.08 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100016,
+            "stage": "transport",
+            "reason": "alphabet_soup: lifted but ends 0.378 m from the goal"
+          },
+          {
+            "task": "T10",
+            "seed": 100018,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.004 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100020,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.008 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100021,
+            "stage": "transport",
+            "reason": "alphabet_soup: lifted but ends 0.419 m from the goal"
+          },
+          {
+            "task": "T10",
+            "seed": 100022,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.002 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100023,
+            "stage": "transport",
+            "reason": "alphabet_soup: lifted but ends 0.528 m from the goal"
+          }
+        ],
+        "candidate": [
+          {
+            "task": "T10",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.011 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100001,
+            "stage": "transport",
+            "reason": "alphabet_soup: lifted but ends 0.398 m from the goal"
+          },
+          {
+            "task": "T10",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.011 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100003,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.007 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.010 m, pushed 0.06 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100005,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100006,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.010 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.002 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100009,
+            "stage": "transport",
+            "reason": "tomato_sauce: lifted but ends 0.394 m from the goal"
+          },
+          {
+            "task": "T10",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.001 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.002 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100013,
+            "stage": "transport",
+            "reason": "alphabet_soup: lifted but ends 0.288 m from the goal"
+          },
+          {
+            "task": "T10",
+            "seed": 100014,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.003 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100015,
+            "stage": "transport",
+            "reason": "alphabet_soup: lifted but ends 0.159 m from the goal"
+          },
+          {
+            "task": "T10",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100017,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.005 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100018,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.004 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.003 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100022,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.012 m, pushed 0.04 m)"
+          },
+          {
+            "task": "T10",
+            "seed": 100023,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.001 m)"
+          }
+        ]
+      }
+    }
+  },
+  "failure_stages": {
+    "baseline": {
+      "grasp": 60,
+      "transport": 14,
+      "place": 45,
+      "timeout": 2,
+      "approach": 3
+    },
+    "candidate": {
+      "grasp": 67,
+      "transport": 16,
+      "approach": 10,
+      "place": 35
+    }
+  },
+  "validation": [
+    {
+      "status": "PASS",
+      "task": "T1",
+      "episodes": 25,
+      "successes": 25,
+      "validated_actions": 6528,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 589,
+      "episode_checks": [
+        {
+          "actions": 266,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 31,
+          "max_command_jump_rad": 0.1078265905380249,
+          "max_absolute_delta_rad": 1.9945118427276611,
+          "artifact_sha256": "391d5c9dd578010cc8323bd03047ae165831d565f225a54eeb41512dabc5de7c"
+        },
+        {
+          "actions": 264,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 12,
+          "max_command_jump_rad": 0.08753681182861328,
+          "max_absolute_delta_rad": 2.1938271522521973,
+          "artifact_sha256": "4b39793d1bcd6aaab393670718d7d1c444b906f913dc9ec26ed0f3ce38d93f04"
+        },
+        {
+          "actions": 262,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 14,
+          "max_command_jump_rad": 0.09594309329986572,
+          "max_absolute_delta_rad": 2.138814926147461,
+          "artifact_sha256": "40bb963537e7a6c54105a34178bc10758d80d4dbc947b97d1c849857ac9ac31d"
+        },
+        {
+          "actions": 253,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 3,
+          "max_command_jump_rad": 0.08442568778991699,
+          "max_absolute_delta_rad": 1.9365767240524292,
+          "artifact_sha256": "3d6fa7f8fe210da40e4849c2fe97597bac40b1e1f9f0154ef8dad5baec89ae46"
+        },
+        {
+          "actions": 257,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 19,
+          "max_command_jump_rad": 0.10413634777069092,
+          "max_absolute_delta_rad": 2.0777952671051025,
+          "artifact_sha256": "37a48378a4f56bca1f2818e9f8a492da5faf5de3f2f0f4d43b942344f804f7a2"
+        },
+        {
+          "actions": 258,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 22,
+          "max_command_jump_rad": 0.10726362466812134,
+          "max_absolute_delta_rad": 2.111548662185669,
+          "artifact_sha256": "157c920ee1f28e4fa0c05f607a97b611604c25e3b46dafd2f8028a5e53fb5c1d"
+        },
+        {
+          "actions": 262,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 39,
+          "max_command_jump_rad": 0.0859677791595459,
+          "max_absolute_delta_rad": 2.1319892406463623,
+          "artifact_sha256": "766b2eeab9f8e7299138352d21c9bd4b737e9ccf5dc34d808109b18fd709022f"
+        },
+        {
+          "actions": 260,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 4,
+          "max_command_jump_rad": 0.08398383855819702,
+          "max_absolute_delta_rad": 2.201782703399658,
+          "artifact_sha256": "f2a55f0a94fa7413c5c8f906aad15d0ad68c1e3c5d50b0fb01019e1b72396c32"
+        },
+        {
+          "actions": 262,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 31,
+          "max_command_jump_rad": 0.09235501289367676,
+          "max_absolute_delta_rad": 2.1780011653900146,
+          "artifact_sha256": "95b5f3f092a265d3b65e83708d27d97ee4091a12184dd7d51d59a78d6a8aaff1"
+        },
+        {
+          "actions": 259,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 16,
+          "max_command_jump_rad": 0.12324321269989014,
+          "max_absolute_delta_rad": 2.234515428543091,
+          "artifact_sha256": "e8a0465462c777d959a753262501a488cb1e63e9101b47710261267d6b28b220"
+        },
+        {
+          "actions": 265,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 35,
+          "max_command_jump_rad": 0.09299039840698242,
+          "max_absolute_delta_rad": 2.1299495697021484,
+          "artifact_sha256": "fa7a931f91c1778915fc14a81ce2311db072c3f2cf7e36592d6092de1b629fd8"
+        },
+        {
+          "actions": 257,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 42,
+          "max_command_jump_rad": 0.08522868156433105,
+          "max_absolute_delta_rad": 2.0849015712738037,
+          "artifact_sha256": "7cb88ca2eee39a0ce180e62db67bdd4c07692cea847f3866a6a9ea1768f0b040"
+        },
+        {
+          "actions": 264,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 42,
+          "max_command_jump_rad": 0.0983964204788208,
+          "max_absolute_delta_rad": 2.210589647293091,
+          "artifact_sha256": "e443ca72ccec5e81b793363c0844df4888ba05fc36de9873df7f18af0dc9fcb2"
+        },
+        {
+          "actions": 255,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 36,
+          "max_command_jump_rad": 0.10693618655204773,
+          "max_absolute_delta_rad": 1.9238117933273315,
+          "artifact_sha256": "307967785777c39a4b969b667a556c39211aba17c054d4a29fb003849774bcd9"
+        },
+        {
+          "actions": 264,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 42,
+          "max_command_jump_rad": 0.10408961772918701,
+          "max_absolute_delta_rad": 2.1834168434143066,
+          "artifact_sha256": "4bf31a03f7eb08e5dbb43beb92d2bdee8361271b99ae60ec60e491821a050097"
+        },
+        {
+          "actions": 260,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 2,
+          "max_command_jump_rad": 0.09460020065307617,
+          "max_absolute_delta_rad": 2.174084186553955,
+          "artifact_sha256": "444122454286afef51f72e59744b7678818aacbcb1dd1678c465b386f1a87125"
+        },
+        {
+          "actions": 267,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 49,
+          "max_command_jump_rad": 0.08572810888290405,
+          "max_absolute_delta_rad": 2.0903480052948,
+          "artifact_sha256": "4284c7e678a2dece06542edbc275e19c0bfb1245dad88fe2a64f7a6ff53d004c"
+        },
+        {
+          "actions": 264,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 11,
+          "max_command_jump_rad": 0.09656113386154175,
+          "max_absolute_delta_rad": 2.231724977493286,
+          "artifact_sha256": "f9666f47f5269038a888615bed41f716fd869bc1ae1ff50ef8c614daa0a9853a"
+        },
+        {
+          "actions": 255,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 37,
+          "max_command_jump_rad": 0.09721821546554565,
+          "max_absolute_delta_rad": 1.983757495880127,
+          "artifact_sha256": "f2d53c6367a3f83f3f28033cd28ed2ffba51851fc4128a95067acb969c3795a5"
+        },
+        {
+          "actions": 266,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 37,
+          "max_command_jump_rad": 0.08288156986236572,
+          "max_absolute_delta_rad": 2.049656391143799,
+          "artifact_sha256": "2115f5fec9f6353d93ddceea3cdfcb4fdbcbe20876bbafa7f6277032ccbc7361"
+        },
+        {
+          "actions": 264,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 9,
+          "max_command_jump_rad": 0.10109472274780273,
+          "max_absolute_delta_rad": 2.2070271968841553,
+          "artifact_sha256": "06cd6d0cee44fcb1370df2391a0481ad99643cbc142f5c083e09be8ac1dcaf02"
+        },
+        {
+          "actions": 260,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 8,
+          "max_command_jump_rad": 0.10991513729095459,
+          "max_absolute_delta_rad": 2.085602283477783,
+          "artifact_sha256": "1582ff7417577b6a6431bc984ff1e924f8f38edd9b05becbfed7bed277d3ac1c"
+        },
+        {
+          "actions": 259,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 8,
+          "max_command_jump_rad": 0.08547842502593994,
+          "max_absolute_delta_rad": 1.9645144939422607,
+          "artifact_sha256": "83368108b5107d4f1aaf329da2110b07be326f3aec51450a454e76c2c4acdb03"
+        },
+        {
+          "actions": 263,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0955769419670105,
+          "max_absolute_delta_rad": 2.140676736831665,
+          "artifact_sha256": "2db1f28a6ab002236f764b15c573345b33fca1f1f70689a611287590a6d7d5b0"
+        },
+        {
+          "actions": 262,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 40,
+          "max_command_jump_rad": 0.10480636358261108,
+          "max_absolute_delta_rad": 2.0496554374694824,
+          "artifact_sha256": "ef202cfc21f860380cc6e63f5bbeb95e091df0cc660eea88648773b97c7ca9bc"
+        }
+      ],
+      "summary_sha256": "5317d72425f2d28ea5cd488c63da66b0f67bd2c52310ff10589829eb03e0bb9a",
+      "episodes_sha256": "699aa419c64ac5ec42aa546b0e6fcd26225ac2be06de287379bb824b8fa1c26f"
+    },
+    {
+      "status": "PASS",
+      "task": "T2",
+      "episodes": 25,
+      "successes": 13,
+      "validated_actions": 9668,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 0,
+      "episode_checks": [
+        {
+          "actions": 279,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0888155996799469,
+          "max_absolute_delta_rad": 1.280452013015747,
+          "artifact_sha256": "4037c0bb80aa521798c414284c80e978835d259feff58857c9bdeda0fde36508"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08778280019760132,
+          "max_absolute_delta_rad": 1.0256778001785278,
+          "artifact_sha256": "938577ce11011dd6f943301f3a5e08fd1bfbbfc4dbc4f2c54e0ad014ccc66f12"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07470594346523285,
+          "max_absolute_delta_rad": 1.056200385093689,
+          "artifact_sha256": "f281b0064f313c6792fbb7d5295774c4148177c7ff9c36e41e16f725e46161d5"
+        },
+        {
+          "actions": 250,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08463966846466064,
+          "max_absolute_delta_rad": 0.8365113139152527,
+          "artifact_sha256": "407dbe7cf98d1f992019c1e6fe5ec56f5170b6da95eb3493af4aba5a44120f6f"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0860116183757782,
+          "max_absolute_delta_rad": 1.139374852180481,
+          "artifact_sha256": "eae41ffa0deabed8af2800596833b259c34e7194f42f91ffe41515bf34c2ac92"
+        },
+        {
+          "actions": 256,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.091268390417099,
+          "max_absolute_delta_rad": 1.091668725013733,
+          "artifact_sha256": "d8a9514d0b1c8d598260d3670e7f2b2be8729e8300de84170cfc99adc906231b"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0810219794511795,
+          "max_absolute_delta_rad": 1.0286656618118286,
+          "artifact_sha256": "496ebc02dbe2a826d4a1f619b730ddd68708323a4a9bdda4b6e76fe270a759ff"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08953943848609924,
+          "max_absolute_delta_rad": 1.0060654878616333,
+          "artifact_sha256": "634be8bf3f1fdeef26c94cfb12d914c602e4cfa4c7e4c3e283f865c162b9781a"
+        },
+        {
+          "actions": 255,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08461618423461914,
+          "max_absolute_delta_rad": 1.0813348293304443,
+          "artifact_sha256": "aa8b3bb778c49c6b03d1d4e246fa0ab323ce65d57dc274f95c42b8dc5362620d"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0816175639629364,
+          "max_absolute_delta_rad": 0.9699462652206421,
+          "artifact_sha256": "cb43e138b8fcf07910626497b3e6368210a3fa94bdf390a377cc59203bf3b437"
+        },
+        {
+          "actions": 256,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08062264323234558,
+          "max_absolute_delta_rad": 1.0641555786132812,
+          "artifact_sha256": "a9fe467209975de48525f5d00cd96371374b4f54c2f827f3819afc42f4f40391"
+        },
+        {
+          "actions": 253,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08262504637241364,
+          "max_absolute_delta_rad": 0.909675121307373,
+          "artifact_sha256": "d2f5083d4bb032d6b357f1f4de6e11cb3099bed67e3aeb423f3b6aeda7992628"
+        },
+        {
+          "actions": 258,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08606031537055969,
+          "max_absolute_delta_rad": 0.9689872860908508,
+          "artifact_sha256": "09f1de78dd60366422d6ce72516b12857498699fad98b53582f2a8b5a1144174"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0828738808631897,
+          "max_absolute_delta_rad": 0.9828622937202454,
+          "artifact_sha256": "904536b74843b6a9e6e2f16e9c53fc233b069bda9b1487ace60f9eec505a2bd2"
+        },
+        {
+          "actions": 259,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07894361019134521,
+          "max_absolute_delta_rad": 1.003751277923584,
+          "artifact_sha256": "36a664c778d0946dc3aa1f3cbce8137ab14a49436c0aed5d3a1505f8286a2a5a"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07544812560081482,
+          "max_absolute_delta_rad": 0.993829071521759,
+          "artifact_sha256": "f691123170d883541d92c94935e697c9f08694abe3ccf6c89fda548367522bd6"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1874362826347351e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08442327380180359,
+          "max_absolute_delta_rad": 0.9840840101242065,
+          "artifact_sha256": "47d629b74ed6964dec30ebb9670dd197650bc846f113407966edffbdcf20f5e6"
+        },
+        {
+          "actions": 254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.10449612140655518,
+          "max_absolute_delta_rad": 1.032691478729248,
+          "artifact_sha256": "aec0762baf1b086dded31ddbab49cf0b8dce4d542aee723a26eb9dd8e76d5cc7"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07946494221687317,
+          "max_absolute_delta_rad": 0.8543076515197754,
+          "artifact_sha256": "bd18986fec871d380b1bc22a31604f0d1d9a8e622cd9541389cff0a090f9c10c"
+        },
+        {
+          "actions": 253,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07661795616149902,
+          "max_absolute_delta_rad": 0.8941569328308105,
+          "artifact_sha256": "58e7f627e4b6a74917a779ad61fa29b162ea67d70ac898b76c9401988857d4f1"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.06551077961921692,
+          "max_absolute_delta_rad": 0.9326880574226379,
+          "artifact_sha256": "7a61b854de76f672e4377f8c7f859ab0db20887670bba67746d0c4cb9d2d8751"
+        },
+        {
+          "actions": 528,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0929923802614212,
+          "max_absolute_delta_rad": 1.1582274436950684,
+          "artifact_sha256": "e7a5fcaef93348faaa8793145ace972f3247932d1abe2b3b3883d78464b5d18f"
+        },
+        {
+          "actions": 253,
+          "reconstruction_max_error_rad": 1.1897645890712738e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0633222758769989,
+          "max_absolute_delta_rad": 0.9047631025314331,
+          "artifact_sha256": "d08a0b40d676c077111733da5b8162d50e312911b85820c6a939d921cef52bc8"
+        },
+        {
+          "actions": 254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.06729316711425781,
+          "max_absolute_delta_rad": 0.848717451095581,
+          "artifact_sha256": "36ca705b640a34b0b8c31ace99bdc0019d83294041924dd3641782d7b29c0488"
+        },
+        {
+          "actions": 252,
+          "reconstruction_max_error_rad": 1.1827796697616577e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.06918543577194214,
+          "max_absolute_delta_rad": 0.8840267062187195,
+          "artifact_sha256": "68f39681d8ea6c699ca8ab31eca6775af1ba4cae56fea41bf2fa838ecdf3038b"
+        }
+      ],
+      "summary_sha256": "25bb7f94cf2c4991b42f0024c6185f8b548d4ef3de500a5235d68e14e5cc3f38",
+      "episodes_sha256": "f2a9675e65191371db8b0ad928100eabca8ecbff393341d7f9ed552b1a72a001"
+    },
+    {
+      "status": "PASS",
+      "task": "T3",
+      "episodes": 25,
+      "successes": 0,
+      "validated_actions": 19000,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 634,
+      "episode_checks": [
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 31,
+          "max_command_jump_rad": 0.10394275188446045,
+          "max_absolute_delta_rad": 1.4675171375274658,
+          "artifact_sha256": "0966cd24e235f71919331a64869114d2d98a07b9f237910b9118e6095b865430"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 36,
+          "max_command_jump_rad": 0.15434277057647705,
+          "max_absolute_delta_rad": 1.8967615365982056,
+          "artifact_sha256": "0e0cfa338064a9b5662523c6d3e11152ff7b7221e1fe013b6f6df91cb41dbb02"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.21975433826446533,
+          "max_absolute_delta_rad": 1.3804394006729126,
+          "artifact_sha256": "58524c263076ec059d03552d2b7f8290730cbf1fd371186965ca0586768437bf"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 32,
+          "max_command_jump_rad": 0.11863625049591064,
+          "max_absolute_delta_rad": 1.6086220741271973,
+          "artifact_sha256": "67634f1bfa0fa847a796f1cf46fcdf50f9d671664f1e749657c4b9b944edf289"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 21,
+          "max_command_jump_rad": 0.16608041524887085,
+          "max_absolute_delta_rad": 1.3066902160644531,
+          "artifact_sha256": "6ebbc9054897f014dffe8b4550056c691e6471b281f63ec69342447261c3cf03"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.292629599571228,
+          "max_absolute_delta_rad": 1.1490578651428223,
+          "artifact_sha256": "785f461a9b1637abaf993ee761ede13adce4e5a739dd7c234cbd1f780ff9bcac"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 70,
+          "max_command_jump_rad": 0.11179977655410767,
+          "max_absolute_delta_rad": 2.1619060039520264,
+          "artifact_sha256": "3686718bb208b70eb3f4db3ec9b7bab15a96308ec1de53d4a75e34eb63319483"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 48,
+          "max_command_jump_rad": 0.11206507682800293,
+          "max_absolute_delta_rad": 1.813159704208374,
+          "artifact_sha256": "cd676ffc93ae15715dea88d4459960962417b78943c7dab45840140de90059eb"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 14,
+          "max_command_jump_rad": 0.1380590796470642,
+          "max_absolute_delta_rad": 1.218680739402771,
+          "artifact_sha256": "6eb044e3dd50229a95c9339853ad9fe800b6d3eb1556883c09b7eda528d7f0be"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.26080751419067383,
+          "max_absolute_delta_rad": 1.2228091955184937,
+          "artifact_sha256": "b43937a3239643367b2edd15203144c58a5eda2458fd4c4d4d82376759cff9c3"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 11,
+          "max_command_jump_rad": 0.1020432710647583,
+          "max_absolute_delta_rad": 1.9472304582595825,
+          "artifact_sha256": "e2d2ec5a84031192a1dd6489b87e693df37e0a272cc150e8c11ff7fc46878bcd"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 29,
+          "max_command_jump_rad": 0.13877594470977783,
+          "max_absolute_delta_rad": 2.1367745399475098,
+          "artifact_sha256": "09b8b17370ea27fd0606d407e73e2b5b3fa182f7ed6949f429c9d8fc18faf638"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 24,
+          "max_command_jump_rad": 0.10570448637008667,
+          "max_absolute_delta_rad": 1.5432066917419434,
+          "artifact_sha256": "fafb10bdbc014c6122dcbe4e4cda819bc7d8d8f13e04fcd6a6116add9db5c8cf"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 32,
+          "max_command_jump_rad": 0.12307918071746826,
+          "max_absolute_delta_rad": 1.9026150703430176,
+          "artifact_sha256": "873fdf78d79e3f81b82a722b5576d89a38481fee5b43ca060fa9aefff567c4e4"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.18555283546447754,
+          "max_absolute_delta_rad": 1.2279666662216187,
+          "artifact_sha256": "43179fccf3852e49a11072d790e1c33ab801d58d8e5758d7ccf34535d25828ef"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 7,
+          "max_command_jump_rad": 0.09068083763122559,
+          "max_absolute_delta_rad": 1.5812722444534302,
+          "artifact_sha256": "d00a9367bf45046195e74cdd1c91bfe702327a8232a84bd6463f81d1fa8ba696"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 64,
+          "max_command_jump_rad": 0.10582688450813293,
+          "max_absolute_delta_rad": 1.6345933675765991,
+          "artifact_sha256": "3d61b0a551ac958b3ba664a63cd563d07d357cf0f1e2a635651d596fab8dec92"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 56,
+          "max_command_jump_rad": 0.11245220899581909,
+          "max_absolute_delta_rad": 1.908797264099121,
+          "artifact_sha256": "4a2057aead24f022abc4373894fa1522bc8e3a85c8cccd1c3042e2164b92271e"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 23,
+          "max_command_jump_rad": 0.14242112636566162,
+          "max_absolute_delta_rad": 2.304713249206543,
+          "artifact_sha256": "58920e99d2b608359f8877cb1003232a597f329ad966ec3c4146fab11c3b4594"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 58,
+          "max_command_jump_rad": 0.09708714485168457,
+          "max_absolute_delta_rad": 2.017040729522705,
+          "artifact_sha256": "f79530e7c1a4ff99d46a1175c0d439a8ae3779249fef3dd732c009df25fa01b5"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.12931406497955322,
+          "max_absolute_delta_rad": 1.4954097270965576,
+          "artifact_sha256": "931b0318d3a188cc5d0dd557d1751ef415e1db0e6ce624f542ead17d2f6b821c"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 13,
+          "max_command_jump_rad": 0.11481130123138428,
+          "max_absolute_delta_rad": 2.142909288406372,
+          "artifact_sha256": "79b798fe0fb81292a7b2ea375e38a1eed83fe9f94d4d60396c585536caade3a4"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.2699856758117676,
+          "max_absolute_delta_rad": 1.58280611038208,
+          "artifact_sha256": "138f583008dcbc779845cf3de17a850373fe5312c485338edded012395d2bd4e"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.20085108280181885,
+          "max_absolute_delta_rad": 1.5624479055404663,
+          "artifact_sha256": "68d1d2296ee78910453bdd770024b2b3f528db1d9f8eaa1409d78ce8d558893c"
+        },
+        {
+          "actions": 760,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 65,
+          "max_command_jump_rad": 0.13248461484909058,
+          "max_absolute_delta_rad": 2.1341614723205566,
+          "artifact_sha256": "c1e8d5c5f53e651649210691feb33c9a2a222264d54d8c6dfb43690fa44f6571"
+        }
+      ],
+      "summary_sha256": "d9a77b6fa2e2ecfefb6d7660c7a9c03c670f1fc33e25ae98bafdb9c774264669",
+      "episodes_sha256": "86e3e936ec9487363780e6016afa9b90015b841dc76112d39c038ab111f9e5b2"
+    },
+    {
+      "status": "PASS",
+      "task": "T4",
+      "episodes": 25,
+      "successes": 7,
+      "validated_actions": 11047,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 0,
+      "episode_checks": [
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08503365516662598,
+          "max_absolute_delta_rad": 1.4528148174285889,
+          "artifact_sha256": "140d5276ffc98a01c2f8452183ad2c88136013010b597f959aafa7b02cbba8ec"
+        },
+        {
+          "actions": 249,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07050037384033203,
+          "max_absolute_delta_rad": 1.4767181873321533,
+          "artifact_sha256": "4d9fcb700adb5383ae9eacf4005abc6e9f3e5d8af7f7974c1811ca919b57604e"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07377737760543823,
+          "max_absolute_delta_rad": 1.4679099321365356,
+          "artifact_sha256": "994d3dc329eca8170295762ab0d7c84d3ef30863054e0659df445f45eb3746dc"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07172012329101562,
+          "max_absolute_delta_rad": 1.4419745206832886,
+          "artifact_sha256": "6730f7060eb3caea755a901598fc82e958303467f14b0bbe41b5e51a87e15ebb"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.11868619918823242,
+          "max_absolute_delta_rad": 1.4608112573623657,
+          "artifact_sha256": "e5ab8bdde1cf680d03495e06f73aa7881457089bde8486a3f5c63d2b5d1939db"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0918271541595459,
+          "max_absolute_delta_rad": 1.4512571096420288,
+          "artifact_sha256": "5af9444cff84987ae78e18c4cc5c6a4fd31c1cb14efa9300263efdde66f276e7"
+        },
+        {
+          "actions": 248,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07017719745635986,
+          "max_absolute_delta_rad": 1.4641295671463013,
+          "artifact_sha256": "9360c48045e2e315814e50f906a8fa2e200954774631777c69bec27f3e117b1b"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0772562101483345,
+          "max_absolute_delta_rad": 1.443269968032837,
+          "artifact_sha256": "eadeba362c27139e7de95175307dc520da05b8ffbac90223acba21217dd50253"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08554708957672119,
+          "max_absolute_delta_rad": 1.5108363628387451,
+          "artifact_sha256": "721cf0bff6ed6621c301df25ac58d23f62822266d3982056a0fed65ebf92fb2a"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07548564672470093,
+          "max_absolute_delta_rad": 1.4942584037780762,
+          "artifact_sha256": "6e411d56058e951bf31d1980192378911ab20a6796cfcb4a4e1af16fe9205bea"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07029283046722412,
+          "max_absolute_delta_rad": 1.4414516687393188,
+          "artifact_sha256": "c25b5a3696f54734ded9ae1dd0f6c2c820626d33f364d617fec2f382d6802ed6"
+        },
+        {
+          "actions": 250,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0720410943031311,
+          "max_absolute_delta_rad": 1.486946702003479,
+          "artifact_sha256": "d2f37f44b67af1d35defaa58c137dd8b75a8ed3c8f9fd93d2af992f22c29be0e"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.14009666442871094,
+          "max_absolute_delta_rad": 1.4344151020050049,
+          "artifact_sha256": "5db1752d59c6a88252b06e5e0429839128a4f5eae867e24240774b59e2c4e667"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07335415482521057,
+          "max_absolute_delta_rad": 1.4793269634246826,
+          "artifact_sha256": "1f4dd4bf8d82022c077cba220e8f9179143092939845b5cfcd3aa6e064809124"
+        },
+        {
+          "actions": 264,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07195740938186646,
+          "max_absolute_delta_rad": 1.406764268875122,
+          "artifact_sha256": "e1ebd816699426a03b82a0b829d169f4c8b2b20fc59a90efd4fbea3f2640d81a"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.09861695766448975,
+          "max_absolute_delta_rad": 1.4408135414123535,
+          "artifact_sha256": "c540e8fdc39ed052c4db6f82454efa844651222c71b6c060a3d701640482afa8"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08025884628295898,
+          "max_absolute_delta_rad": 1.4495959281921387,
+          "artifact_sha256": "40ab00575badbd3186c5007427de4f812b3875149b418a676323f34e6920a601"
+        },
+        {
+          "actions": 250,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07959741353988647,
+          "max_absolute_delta_rad": 1.4835751056671143,
+          "artifact_sha256": "c43b859d0b4fb070fbc9fce15236f2733b9c764e52112ee44794e55fe3b77312"
+        },
+        {
+          "actions": 249,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07419520616531372,
+          "max_absolute_delta_rad": 1.4710184335708618,
+          "artifact_sha256": "8f98a176871023b7d98333009a8360253b6ea93c6a6d5181610255348165d164"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0720103532075882,
+          "max_absolute_delta_rad": 1.4173928499221802,
+          "artifact_sha256": "9f28f0976409532d8df7f17c074d900c2104b71c8043c93713cb06b5e0937f5d"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07718604803085327,
+          "max_absolute_delta_rad": 1.4785276651382446,
+          "artifact_sha256": "3b27b5f924d742654e20cc520b9b37db0f14d2659b4e93608ef8df38ad5d7c3c"
+        },
+        {
+          "actions": 249,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0724947452545166,
+          "max_absolute_delta_rad": 1.429988980293274,
+          "artifact_sha256": "68c48505d0fb1c55e85dba5c18ae9077fcac4de75d5a7efd61df11d9cd628419"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07839006185531616,
+          "max_absolute_delta_rad": 1.4492261409759521,
+          "artifact_sha256": "ded6ffa22bc48ba6567bdbf6b96db12f5c033fc3f7da6f1da76302f00c9d8154"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.07173418998718262,
+          "max_absolute_delta_rad": 1.5096302032470703,
+          "artifact_sha256": "659f6afd52da64297cc308504a04c34e2186759a27e75a817a1293b5d7960d12"
+        },
+        {
+          "actions": 516,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.0702446699142456,
+          "max_absolute_delta_rad": 1.4430383443832397,
+          "artifact_sha256": "f0a5dffcb55f16c9313cc5f49fd83a5b946ec882f267c49e52d9a39d1d605480"
+        }
+      ],
+      "summary_sha256": "f95a32fec8a54a19549f3bd2f2e9e95b175b9f075d552240533f36cf1b44d081",
+      "episodes_sha256": "8dc366e29be0dfd3544746a4a965dd79ecb86023c96fd436b6bc8b9c79514d37"
+    },
+    {
+      "status": "PASS",
+      "task": "T5",
+      "episodes": 25,
+      "successes": 14,
+      "validated_actions": 14637,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 1352,
+      "episode_checks": [
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 77,
+          "max_command_jump_rad": 0.10100287199020386,
+          "max_absolute_delta_rad": 1.442555546760559,
+          "artifact_sha256": "e0a47872816512639839caef02dc88310f646427c83e0d64b140e22bd31ee477"
+        },
+        {
+          "actions": 406,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 44,
+          "max_command_jump_rad": 0.08994150161743164,
+          "max_absolute_delta_rad": 2.4544057846069336,
+          "artifact_sha256": "4d9651e1f62a02c15a17ed8d5684cc8b1d4975666a09a91ab52de732e589f8c4"
+        },
+        {
+          "actions": 408,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 45,
+          "max_command_jump_rad": 0.10245990753173828,
+          "max_absolute_delta_rad": 2.599600076675415,
+          "artifact_sha256": "097e09382c9fa42b4a33aca9b43ac43fe644f2ded50ca5bb14ea7605323e1c18"
+        },
+        {
+          "actions": 401,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 42,
+          "max_command_jump_rad": 0.0968327522277832,
+          "max_absolute_delta_rad": 2.073638439178467,
+          "artifact_sha256": "16422dc25abff3a3f1d4371bea7fd95c7bfec21226cc52736513381199912fdc"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 40,
+          "max_command_jump_rad": 0.11917686462402344,
+          "max_absolute_delta_rad": 1.852858543395996,
+          "artifact_sha256": "3a29e039eddeee0a692a7249942edaf0276fa59526a981ab4e56ce680da90f5d"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 92,
+          "max_command_jump_rad": 0.11521053314208984,
+          "max_absolute_delta_rad": 1.694648027420044,
+          "artifact_sha256": "67ed414811a15a3657f5bc027aa23b93899b2d614aa8f2a34d326a4bef4d868d"
+        },
+        {
+          "actions": 408,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 45,
+          "max_command_jump_rad": 0.09932851791381836,
+          "max_absolute_delta_rad": 2.5427095890045166,
+          "artifact_sha256": "777c1fe38c482b487926b1fa8f81e03bf0509d708f167a9f61f99279295689cf"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 35,
+          "max_command_jump_rad": 0.08524894714355469,
+          "max_absolute_delta_rad": 1.8996974229812622,
+          "artifact_sha256": "123471b7329a01ff087ad818e62e5313028fe3878eb8a6d6dee6045432f9411b"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 116,
+          "max_command_jump_rad": 0.11057329177856445,
+          "max_absolute_delta_rad": 1.4609103202819824,
+          "artifact_sha256": "ddbe065ed02afe7ad582b61a85e016fe8d3b92bff6a6197a96f6851ae0add8a1"
+        },
+        {
+          "actions": 406,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 24,
+          "max_command_jump_rad": 0.09888005256652832,
+          "max_absolute_delta_rad": 2.5033509731292725,
+          "artifact_sha256": "409b21762efae13bd9efd288b102b6a9d416d61f6aa7d14021d1201036c6b740"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 25,
+          "max_command_jump_rad": 0.08749103546142578,
+          "max_absolute_delta_rad": 2.321281909942627,
+          "artifact_sha256": "50121944391ed979ebce5a1c2db579c221e3859a6cc5f4516d1a0f35a3206e6c"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 30,
+          "max_command_jump_rad": 0.14902877807617188,
+          "max_absolute_delta_rad": 2.2239794731140137,
+          "artifact_sha256": "3d8f7d3fbcfe5670369819aeb3bf509565487ab2e606b241083ba26f339cf3e5"
+        },
+        {
+          "actions": 416,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 86,
+          "max_command_jump_rad": 0.08896183967590332,
+          "max_absolute_delta_rad": 2.255819797515869,
+          "artifact_sha256": "2af5077a194a27d3fa33b6deb95c6cee1bd7f1c6f3433ab136e53fba05b82a2f"
+        },
+        {
+          "actions": 404,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 88,
+          "max_command_jump_rad": 0.17172789573669434,
+          "max_absolute_delta_rad": 2.4366626739501953,
+          "artifact_sha256": "35d52f0234ecc9cc4a2756dce3710603c61f5ac2f6cb004ad85045a591def141"
+        },
+        {
+          "actions": 416,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 53,
+          "max_command_jump_rad": 0.09441563487052917,
+          "max_absolute_delta_rad": 1.8984768390655518,
+          "artifact_sha256": "7838fcd4f27888569ee5fc99af01ec776637a4e85b6de530763910dab29d4018"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 64,
+          "max_command_jump_rad": 0.1408323049545288,
+          "max_absolute_delta_rad": 1.6354957818984985,
+          "artifact_sha256": "c726c91e8114cf7e37d4950f4678fb8e6df0b47f916413a23cd7cce8be2d3467"
+        },
+        {
+          "actions": 411,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 14,
+          "max_command_jump_rad": 0.09243738651275635,
+          "max_absolute_delta_rad": 2.5160024166107178,
+          "artifact_sha256": "096ef27b116e70efc52cf017a161f083b5b37239513eb503cf5a26dad280068d"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 79,
+          "max_command_jump_rad": 0.0802760124206543,
+          "max_absolute_delta_rad": 1.489723801612854,
+          "artifact_sha256": "6bd5cef257fe262d7af471a28985b3e8a4881adc556e0a87f0ddc7fb8b7b0fb3"
+        },
+        {
+          "actions": 413,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 82,
+          "max_command_jump_rad": 0.10849332809448242,
+          "max_absolute_delta_rad": 2.2601308822631836,
+          "artifact_sha256": "cc64d09e6d90b4f080b7a031961df3e15492b7f1750c9a0812c2b11bf7ae8210"
+        },
+        {
+          "actions": 411,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 50,
+          "max_command_jump_rad": 0.10589742660522461,
+          "max_absolute_delta_rad": 2.4395198822021484,
+          "artifact_sha256": "bb710c3aeba7970ec309ea725b5fea4835fa7d3a4f0af5f238cba80d86fd3a10"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 65,
+          "max_command_jump_rad": 0.07837188243865967,
+          "max_absolute_delta_rad": 2.1517913341522217,
+          "artifact_sha256": "f8c8285785d1a65b6159b45d11ba0f9ea39392957e371ba7842793cfc3a53aa7"
+        },
+        {
+          "actions": 400,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 42,
+          "max_command_jump_rad": 0.1051778793334961,
+          "max_absolute_delta_rad": 2.171491861343384,
+          "artifact_sha256": "37f9dc15716de976c0fb8351545e24da87d113df33bb5168918ad226194c94aa"
+        },
+        {
+          "actions": 406,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 33,
+          "max_command_jump_rad": 0.10820746421813965,
+          "max_absolute_delta_rad": 2.3146862983703613,
+          "artifact_sha256": "e1236aee32392655703b463da12fa1667970b0ef1389f300ce50e33bc606fabe"
+        },
+        {
+          "actions": 812,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 32,
+          "max_command_jump_rad": 0.09879690408706665,
+          "max_absolute_delta_rad": 1.7976129055023193,
+          "artifact_sha256": "115225205e2d966f3fe7aaa4f47bc91a97943b48a4853b2ea3162d181af8ddfc"
+        },
+        {
+          "actions": 399,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 49,
+          "max_command_jump_rad": 0.08693122863769531,
+          "max_absolute_delta_rad": 1.9469681978225708,
+          "artifact_sha256": "e7b491de2383e31f4d4540e156a70ce3c2471e723e8f720a16300fbe94ccc511"
+        }
+      ],
+      "summary_sha256": "599541c9e976a54e3f800fcf9126bc0b8aab06e5e7e8b597f4319925e3d6e4dc",
+      "episodes_sha256": "6b639c48109a5bad54fc2c0de16a4966ff6ef9f046530c63ce64579fa898474c"
+    },
+    {
+      "status": "PASS",
+      "task": "T6",
+      "episodes": 25,
+      "successes": 25,
+      "validated_actions": 5268,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 307,
+      "episode_checks": [
+        {
+          "actions": 212,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08244964480400085,
+          "max_absolute_delta_rad": 1.5861042737960815,
+          "artifact_sha256": "b6999ca0042fc200207991c1633c8e268edd5a46e8b506c8be1385085ec8b501"
+        },
+        {
+          "actions": 208,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 6,
+          "max_command_jump_rad": 0.08204907178878784,
+          "max_absolute_delta_rad": 1.6110687255859375,
+          "artifact_sha256": "934ceee0318629ded5a98bb6d09f99d591e43884c090b57c43ed820f94ebff9e"
+        },
+        {
+          "actions": 216,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 9,
+          "max_command_jump_rad": 0.08823800086975098,
+          "max_absolute_delta_rad": 1.618210792541504,
+          "artifact_sha256": "4f469517e690343a59b9f0029ee4d4a98ae1d87dde61a985111640ca4a06a3af"
+        },
+        {
+          "actions": 212,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 3,
+          "max_command_jump_rad": 0.08802485466003418,
+          "max_absolute_delta_rad": 1.5663542747497559,
+          "artifact_sha256": "0070f0839a89cce7fce37da549989d38ceba5719bfcf9fe4324f82281a1e52d6"
+        },
+        {
+          "actions": 215,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 5,
+          "max_command_jump_rad": 0.09105855226516724,
+          "max_absolute_delta_rad": 1.5783566236495972,
+          "artifact_sha256": "7a9cc7942f3e3af6d3ae97f7de454b5f8e3ee3a5ab87fb525f7954ed20b425b7"
+        },
+        {
+          "actions": 206,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 19,
+          "max_command_jump_rad": 0.08346617221832275,
+          "max_absolute_delta_rad": 1.6114360094070435,
+          "artifact_sha256": "bdb0b89b32632ed690fb86ed14129bca4a8f943030ac63d403314aec70df7733"
+        },
+        {
+          "actions": 210,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 8,
+          "max_command_jump_rad": 0.08161115646362305,
+          "max_absolute_delta_rad": 1.5818437337875366,
+          "artifact_sha256": "6b1292f584fc18525e4f7e8b38c69a8a62b5538abdd6dad4c824f1d95772d139"
+        },
+        {
+          "actions": 214,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 11,
+          "max_command_jump_rad": 0.11195534467697144,
+          "max_absolute_delta_rad": 1.5924352407455444,
+          "artifact_sha256": "d958e5ab13e2e2e3664d0e69026054b2a02c6344def8da7d4cbd81fef0ce1ff4"
+        },
+        {
+          "actions": 214,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 16,
+          "max_command_jump_rad": 0.08022189140319824,
+          "max_absolute_delta_rad": 1.6228119134902954,
+          "artifact_sha256": "3d498af2143ebdb6af17877171b746e0b03fac8624e942c651fe38c950ad13e2"
+        },
+        {
+          "actions": 211,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 10,
+          "max_command_jump_rad": 0.09381383657455444,
+          "max_absolute_delta_rad": 1.63104248046875,
+          "artifact_sha256": "eca943aadc574d584b28cb10cdf25869045d3a7c2318de992288d504e13d048d"
+        },
+        {
+          "actions": 207,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 1,
+          "max_command_jump_rad": 0.10822534561157227,
+          "max_absolute_delta_rad": 1.5583183765411377,
+          "artifact_sha256": "b941dd4300b11c36454004bd056cbe26cbbc3697d35c30c8ecfd76e4f718933e"
+        },
+        {
+          "actions": 210,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 29,
+          "max_command_jump_rad": 0.09063279628753662,
+          "max_absolute_delta_rad": 1.598460078239441,
+          "artifact_sha256": "75f929b492981cabd5e5b7e95de08365299d66c770d08729b51cc7f6783450a7"
+        },
+        {
+          "actions": 211,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 28,
+          "max_command_jump_rad": 0.08339112997055054,
+          "max_absolute_delta_rad": 1.5828673839569092,
+          "artifact_sha256": "f1250e50ecda48b5af70534ec934a9d6fcea91ebd08931a93ec29eb4e7ebc61a"
+        },
+        {
+          "actions": 211,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 30,
+          "max_command_jump_rad": 0.09227967262268066,
+          "max_absolute_delta_rad": 1.6299983263015747,
+          "artifact_sha256": "aeadf33718fb36d55a98231c72c1f798611f6634b214a3e838f5858993aae0b8"
+        },
+        {
+          "actions": 209,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 2,
+          "max_command_jump_rad": 0.09809929132461548,
+          "max_absolute_delta_rad": 1.588592529296875,
+          "artifact_sha256": "0ca5418d27bc34f6701e0f20daf536a40ee3067f0cb81cef26ce54e763ee8406"
+        },
+        {
+          "actions": 214,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 18,
+          "max_command_jump_rad": 0.09866940975189209,
+          "max_absolute_delta_rad": 1.594147801399231,
+          "artifact_sha256": "8932bda58cfb69441be085f7f7c724f71893e97d5acd374e520e28bb2d484c22"
+        },
+        {
+          "actions": 215,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 19,
+          "max_command_jump_rad": 0.08575260639190674,
+          "max_absolute_delta_rad": 1.593468427658081,
+          "artifact_sha256": "0a4d2e2a0bb5b40d9b7aa39b8c5cf5b08a6951b3bab7a0c82cdb4e3ab0c93764"
+        },
+        {
+          "actions": 207,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 14,
+          "max_command_jump_rad": 0.0922967791557312,
+          "max_absolute_delta_rad": 1.594865083694458,
+          "artifact_sha256": "d7b2a516c96d8f54abcf84db24326f890ec7027eee0e204eafb019067702bdac"
+        },
+        {
+          "actions": 205,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 3,
+          "max_command_jump_rad": 0.0789899230003357,
+          "max_absolute_delta_rad": 1.596376895904541,
+          "artifact_sha256": "1140d820ee9e37276643c95bff7e6248f8e85112ff3b05928d4a7c2124d01893"
+        },
+        {
+          "actions": 212,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 11,
+          "max_command_jump_rad": 0.09000194072723389,
+          "max_absolute_delta_rad": 1.5806852579116821,
+          "artifact_sha256": "347448e47cbe387eae5e5cb0245a682b6eb352aadd2ff12050de22f8031b645b"
+        },
+        {
+          "actions": 212,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 33,
+          "max_command_jump_rad": 0.10403323173522949,
+          "max_absolute_delta_rad": 1.594046950340271,
+          "artifact_sha256": "c10cb62c8c55293d9ba04ed4de48fbd5d1fb97f63986bf024c75f11df0c6fa67"
+        },
+        {
+          "actions": 209,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 1,
+          "max_command_jump_rad": 0.0805814266204834,
+          "max_absolute_delta_rad": 1.5508803129196167,
+          "artifact_sha256": "7faa728bd1e97cbd53a09da069a75c95d335cdaafb7362843789cac46a1a0fc1"
+        },
+        {
+          "actions": 208,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 12,
+          "max_command_jump_rad": 0.09253925085067749,
+          "max_absolute_delta_rad": 1.570608139038086,
+          "artifact_sha256": "239eb3b2a6a01e6537c3aabcbf05de85a87ad95b04aaf93760a4611af9c40d18"
+        },
+        {
+          "actions": 210,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 5,
+          "max_command_jump_rad": 0.09493166208267212,
+          "max_absolute_delta_rad": 1.6446720361709595,
+          "artifact_sha256": "880b8c9bc4ae7faeeb4a006a4b76903fb3ab06e1d0ce52c9e8fecd9065b50bea"
+        },
+        {
+          "actions": 210,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 14,
+          "max_command_jump_rad": 0.08670961856842041,
+          "max_absolute_delta_rad": 1.6031898260116577,
+          "artifact_sha256": "9d7a55836394cc78c30f6313189b3f19d567a3c073a8e4e44cdbd5e8fcf42b24"
+        }
+      ],
+      "summary_sha256": "a7fcb1a0039864686fd219874430074e069f2535be255a82c0d2028edae70494",
+      "episodes_sha256": "390cd74e4081b88ae82069a047720e4bcd2e8eed8cbc984f1c9d44b3f46b3a7e"
+    },
+    {
+      "status": "PASS",
+      "task": "T7",
+      "episodes": 25,
+      "successes": 8,
+      "validated_actions": 26259,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 991,
+      "episode_checks": [
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 43,
+          "max_command_jump_rad": 0.08844947814941406,
+          "max_absolute_delta_rad": 2.0208375453948975,
+          "artifact_sha256": "6f51a89865366d4f868aeb1593e975b9016b5d6737d21d72fa05ed066f83134d"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 19,
+          "max_command_jump_rad": 0.10360479354858398,
+          "max_absolute_delta_rad": 2.1679911613464355,
+          "artifact_sha256": "218c312e01157ee35b94fac8aecdecdfede5b29d1fdf186b91e2e7f2d9fa9dfb"
+        },
+        {
+          "actions": 628,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 4,
+          "max_command_jump_rad": 0.09542346000671387,
+          "max_absolute_delta_rad": 1.7126245498657227,
+          "artifact_sha256": "258f4d2576334accacb24cdd6312d85e18abd736534eedaab737b3dab07601ec"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 21,
+          "max_command_jump_rad": 0.09390296041965485,
+          "max_absolute_delta_rad": 2.138429880142212,
+          "artifact_sha256": "05faa7f2e8f10d19ee6b25c307ae2a4f5c85896a3287868022dfc379c0ef5da7"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08654773235321045,
+          "max_absolute_delta_rad": 1.777742862701416,
+          "artifact_sha256": "9049ed95e7acd07f25b558a12220102d3c4fc771a11910cb3d0494f099806c1d"
+        },
+        {
+          "actions": 606,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 79,
+          "max_command_jump_rad": 0.09993988275527954,
+          "max_absolute_delta_rad": 2.3100779056549072,
+          "artifact_sha256": "9be8b53598b517a41913ea97e01299206f58eb86f06186222b95614900e6d32c"
+        },
+        {
+          "actions": 617,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 43,
+          "max_command_jump_rad": 0.09828239679336548,
+          "max_absolute_delta_rad": 2.323835849761963,
+          "artifact_sha256": "1d761fed7b0cba9c18cd68fc934346610fee361b07fd0f34d30e54c506eed42f"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 39,
+          "max_command_jump_rad": 0.09721380472183228,
+          "max_absolute_delta_rad": 2.0902702808380127,
+          "artifact_sha256": "44ca862a73823597d99174566a35f0c2be886cd5242934486d811b7e70879e87"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 35,
+          "max_command_jump_rad": 0.09337460994720459,
+          "max_absolute_delta_rad": 1.9335025548934937,
+          "artifact_sha256": "34be9d60f7d57b4139681bf5b75925f6d78f3780924bd5b827781eda05e15b66"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 48,
+          "max_command_jump_rad": 0.09612154960632324,
+          "max_absolute_delta_rad": 1.0823901891708374,
+          "artifact_sha256": "f37155e8b0a278b35db4a692cd3dbea849ed145bb444ad1770bdd20574a41f20"
+        },
+        {
+          "actions": 611,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 35,
+          "max_command_jump_rad": 0.09652495384216309,
+          "max_absolute_delta_rad": 2.318795919418335,
+          "artifact_sha256": "e29691b6b2b1fd4993b32990221f8525f1298a608e42baa9bf75cab69e378e42"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 159,
+          "max_command_jump_rad": 0.12183088064193726,
+          "max_absolute_delta_rad": 2.2305378913879395,
+          "artifact_sha256": "2c07e7e90f7529067725c4d4bd1f7db7dc79b2911cd87954c3f60ae22278335b"
+        },
+        {
+          "actions": 649,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 34,
+          "max_command_jump_rad": 0.11891144514083862,
+          "max_absolute_delta_rad": 1.2826802730560303,
+          "artifact_sha256": "13d7c3fc26a56550fb52f7a814dd74635a91b94c9353c11d91a197f79e560d97"
+        },
+        {
+          "actions": 614,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 23,
+          "max_command_jump_rad": 0.1025381088256836,
+          "max_absolute_delta_rad": 2.2300987243652344,
+          "artifact_sha256": "ef81fa3cc6403891e0495af8aeab64c03c49a6372d3aecc1efacb4aad5dd2f41"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 25,
+          "max_command_jump_rad": 0.08522188663482666,
+          "max_absolute_delta_rad": 2.101545572280884,
+          "artifact_sha256": "be35dc1e3da9178ee7d4cfc5fa43e31ebe19def8b9c33fafe8aae3d17a62edde"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 31,
+          "max_command_jump_rad": 0.09113186597824097,
+          "max_absolute_delta_rad": 1.7678223848342896,
+          "artifact_sha256": "20c74e16fa233c3a6e303091646b908d480c1970d8beb3cef4345dfd24c3639c"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 63,
+          "max_command_jump_rad": 0.08854439854621887,
+          "max_absolute_delta_rad": 2.0725231170654297,
+          "artifact_sha256": "b6d913572a86de5491a42b3e5655db983b1eb17ab8a6460b7160f8fc63b9f7e2"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 7,
+          "max_command_jump_rad": 0.08881974220275879,
+          "max_absolute_delta_rad": 2.1750082969665527,
+          "artifact_sha256": "19c71dc3438c87e9669511bbc834c32a93ed2211f0921ecb4afa08ca2884f57d"
+        },
+        {
+          "actions": 618,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 73,
+          "max_command_jump_rad": 0.1042248010635376,
+          "max_absolute_delta_rad": 2.3419220447540283,
+          "artifact_sha256": "4a512af9916eed99784a215d733fda6e5cc79b0a1ced749d2121b7fc1844f4b8"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 8,
+          "max_command_jump_rad": 0.09232735633850098,
+          "max_absolute_delta_rad": 2.237510919570923,
+          "artifact_sha256": "ff576914aa6acbccc86c5f01b9fe9ac2b1a46114d85967fefa5b9f6f154904ee"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 41,
+          "max_command_jump_rad": 0.08380550146102905,
+          "max_absolute_delta_rad": 1.923022747039795,
+          "artifact_sha256": "af2303529aff9fe46c90fbc769065d5f045ea5a94f403f4a5fa404e31176c057"
+        },
+        {
+          "actions": 598,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 18,
+          "max_command_jump_rad": 0.08526945114135742,
+          "max_absolute_delta_rad": 1.6200692653656006,
+          "artifact_sha256": "a3dc1eb4db2ce805e599d13c87477a7fa2c61dcbda0a62e6c3c8bb10798aefa4"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 40,
+          "max_command_jump_rad": 0.09883105754852295,
+          "max_absolute_delta_rad": 1.3806638717651367,
+          "artifact_sha256": "799958a5c520491a16587863b932b3c086b4df7784c76cb8f735a3dce603f91d"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 37,
+          "max_command_jump_rad": 0.16218703985214233,
+          "max_absolute_delta_rad": 1.5704184770584106,
+          "artifact_sha256": "fa8fc66b15296aaaabb4219e2d56df237c69024badf6aeb0a00b35f5cb8c23d9"
+        },
+        {
+          "actions": 1254,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 66,
+          "max_command_jump_rad": 0.10460072755813599,
+          "max_absolute_delta_rad": 2.27032470703125,
+          "artifact_sha256": "0432746256a9b7a08b0c209cfa1f1870de1f1ecc44f4c8397e7e450776d823f0"
+        }
+      ],
+      "summary_sha256": "170dcda816f353d6f09266faf9a072c3dd83085f9b96c7f2c13c5a9d7a49f7b6",
+      "episodes_sha256": "443d68176fec85fabd86992ffcdb79ab212a5c72be8b5807421e205493e9c574"
+    },
+    {
+      "status": "PASS",
+      "task": "T8",
+      "episodes": 25,
+      "successes": 16,
+      "validated_actions": 9857,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 900,
+      "episode_checks": [
+        {
+          "actions": 291,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 49,
+          "max_command_jump_rad": 0.09441894292831421,
+          "max_absolute_delta_rad": 1.480480432510376,
+          "artifact_sha256": "1901294fd92c2959b891adf78454be7605ecf74bf86f3f453b8788c0e55218e6"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 36,
+          "max_command_jump_rad": 0.08246204257011414,
+          "max_absolute_delta_rad": 1.5975632667541504,
+          "artifact_sha256": "56530d4ee63256f5718ac608d88f66c07e44eb30cfc7fa096342205e19b6acf6"
+        },
+        {
+          "actions": 280,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 38,
+          "max_command_jump_rad": 0.0859537124633789,
+          "max_absolute_delta_rad": 1.5810974836349487,
+          "artifact_sha256": "f346b5de14ec5e170d90beae72db5c0fc7502e6c6e2a3ec07f41de0720b80af1"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 27,
+          "max_command_jump_rad": 0.08871638774871826,
+          "max_absolute_delta_rad": 1.6860864162445068,
+          "artifact_sha256": "4d5bc3a1f66fe8f723e738160e1d3eff7e61ae970648fd5c13b447df663d0568"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 54,
+          "max_command_jump_rad": 0.08966875076293945,
+          "max_absolute_delta_rad": 1.560188889503479,
+          "artifact_sha256": "927decae3db0d122546a47fbc719fce70f71b61651d72cf534defb66e6ebb70d"
+        },
+        {
+          "actions": 279,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 42,
+          "max_command_jump_rad": 0.08492302894592285,
+          "max_absolute_delta_rad": 1.6500256061553955,
+          "artifact_sha256": "a9ba5d3aebd549af452c61634254eeaf0bceb155ae1626fe6f8c1283a5a49f9d"
+        },
+        {
+          "actions": 281,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 43,
+          "max_command_jump_rad": 0.08139801025390625,
+          "max_absolute_delta_rad": 1.6461637020111084,
+          "artifact_sha256": "7ddf4231da09a0d5bece48f9db28fbe1b27b7e4fa2a99328da61bbef30ee6356"
+        },
+        {
+          "actions": 281,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 28,
+          "max_command_jump_rad": 0.08749765157699585,
+          "max_absolute_delta_rad": 1.6234583854675293,
+          "artifact_sha256": "0562aff1d10eb9456a740f20857b3760fba9b81b153fc0bdc1f383680441d7ee"
+        },
+        {
+          "actions": 294,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 41,
+          "max_command_jump_rad": 0.0888984203338623,
+          "max_absolute_delta_rad": 1.5486066341400146,
+          "artifact_sha256": "c9ab3d2e2717b8edd5908fe524dcb4d3a61972c2478e1b6fdbfa2a620ae64a00"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 31,
+          "max_command_jump_rad": 0.09366345405578613,
+          "max_absolute_delta_rad": 1.6957694292068481,
+          "artifact_sha256": "a98f7871574bff37e151ffca4d48f797a56e4c53a2a5ca17a6b692f8b266737b"
+        },
+        {
+          "actions": 279,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 24,
+          "max_command_jump_rad": 0.09533274173736572,
+          "max_absolute_delta_rad": 1.5568746328353882,
+          "artifact_sha256": "6c5337cbd323eb889d718b253c915d7288250afb665ae6983f6b306508dab6ae"
+        },
+        {
+          "actions": 281,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 51,
+          "max_command_jump_rad": 0.08782720565795898,
+          "max_absolute_delta_rad": 1.570420503616333,
+          "artifact_sha256": "7c1cd18b6850f803ed72ac2c0d80aaaa8ef2984f67ddbef61bdc9373f013cf8f"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 45,
+          "max_command_jump_rad": 0.09499263763427734,
+          "max_absolute_delta_rad": 1.4268643856048584,
+          "artifact_sha256": "45e20c3e7ca303ecefbe60a0685dcaaf82a5c31c4ecb26fd36fe15f815bee4c4"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 25,
+          "max_command_jump_rad": 0.08762550354003906,
+          "max_absolute_delta_rad": 1.7160247564315796,
+          "artifact_sha256": "92c0ab7390b578cca9549d31b27caeeebb0ccafd1c13ea31cdb7adda4b28c320"
+        },
+        {
+          "actions": 284,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 42,
+          "max_command_jump_rad": 0.09171777963638306,
+          "max_absolute_delta_rad": 1.5822277069091797,
+          "artifact_sha256": "ff9f3d160db8976abc1d1b447867e40914eb4c787820fe4a036f22e72e52f772"
+        },
+        {
+          "actions": 277,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 35,
+          "max_command_jump_rad": 0.08523935079574585,
+          "max_absolute_delta_rad": 1.7351139783859253,
+          "artifact_sha256": "23e1545b1867ed5aa3c6c8b42b9ec81536d03359b9ad71c036f2bf0d1eb0882e"
+        },
+        {
+          "actions": 276,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 33,
+          "max_command_jump_rad": 0.08869820833206177,
+          "max_absolute_delta_rad": 1.6075729131698608,
+          "artifact_sha256": "067fd04d03d9805a74d63589554493e63d830a31dfc67708a767760bbed4787d"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 34,
+          "max_command_jump_rad": 0.08284199237823486,
+          "max_absolute_delta_rad": 1.783864140510559,
+          "artifact_sha256": "07feaac2c1ccf06399f74db901c55091882c7a1f8aee0300a9fb534621bb231f"
+        },
+        {
+          "actions": 284,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 48,
+          "max_command_jump_rad": 0.09064459800720215,
+          "max_absolute_delta_rad": 1.5307729244232178,
+          "artifact_sha256": "99d716f12563cfc651cad3acfb7bcc29a2d4481f9c5c8acbdabc172a55806788"
+        },
+        {
+          "actions": 279,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 26,
+          "max_command_jump_rad": 0.0852554440498352,
+          "max_absolute_delta_rad": 1.6266889572143555,
+          "artifact_sha256": "e46c8c2b2ee643300b4c104a1e9e3b928d5ad106faf9e64c75be21fbdf227139"
+        },
+        {
+          "actions": 281,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 25,
+          "max_command_jump_rad": 0.10906082391738892,
+          "max_absolute_delta_rad": 1.6226544380187988,
+          "artifact_sha256": "095a6f20674efc90e295278df69fd37bcabd45463c3a5094a4d73846cf9add8f"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 22,
+          "max_command_jump_rad": 0.08879649639129639,
+          "max_absolute_delta_rad": 1.6010187864303589,
+          "artifact_sha256": "1e9128f02595cf4c13fbc37d853acd1dee7967c5915c95b6c1327d6bc8470832"
+        },
+        {
+          "actions": 278,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 9,
+          "max_command_jump_rad": 0.09639477729797363,
+          "max_absolute_delta_rad": 1.6177445650100708,
+          "artifact_sha256": "6d47f7430a4e12a23048d7d537e6d975943c8af37db651c7cdd805f41e74283f"
+        },
+        {
+          "actions": 286,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 48,
+          "max_command_jump_rad": 0.09307682514190674,
+          "max_absolute_delta_rad": 1.5831360816955566,
+          "artifact_sha256": "3be3d0afda9bc53d34f51c880ba16db69e62b791bdc896239044d831a8ece675"
+        },
+        {
+          "actions": 594,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 44,
+          "max_command_jump_rad": 0.07968848943710327,
+          "max_absolute_delta_rad": 1.6086798906326294,
+          "artifact_sha256": "1f527eb4c18203639be07ad875440e371e7a80132b40bbe0acda6fa0d6d9863a"
+        }
+      ],
+      "summary_sha256": "284172f3f5bd5c30832716d8ca9cfc8a7ec513041b165d8d3f8f96af29bac849",
+      "episodes_sha256": "3fb8e3d637149fda91f2d311344b5228ddf41819d79cb82ca01dbaa3a3655fae"
+    },
+    {
+      "status": "PASS",
+      "task": "T9",
+      "episodes": 25,
+      "successes": 9,
+      "validated_actions": 21235,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 1335,
+      "episode_checks": [
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 33,
+          "max_command_jump_rad": 0.08753955364227295,
+          "max_absolute_delta_rad": 1.1112089157104492,
+          "artifact_sha256": "12909f28e8ef3e361bc994a1016221c2042275357934aa2f80e0171571828719"
+        },
+        {
+          "actions": 554,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 69,
+          "max_command_jump_rad": 0.09138870239257812,
+          "max_absolute_delta_rad": 1.3812700510025024,
+          "artifact_sha256": "18b210e6e5989f4f374feaf8e9ebe3478b7427768a7aa3b0eea7944b80124717"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08291828632354736,
+          "max_absolute_delta_rad": 1.244276762008667,
+          "artifact_sha256": "11084e46093c249548631f012b4545fb3b887d78eaaae9e2537f963bd6f52316"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 226,
+          "max_command_jump_rad": 0.08850741386413574,
+          "max_absolute_delta_rad": 1.3661646842956543,
+          "artifact_sha256": "bd45a5fef19cce271f1a8aee0980a55a991283be881de200c55235fdf070b9c4"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 167,
+          "max_command_jump_rad": 0.10041707754135132,
+          "max_absolute_delta_rad": 1.3247809410095215,
+          "artifact_sha256": "08b540c945470139578771c3c8b414c8a8d4b1b7dfdcf681df3349c49382f509"
+        },
+        {
+          "actions": 488,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 6,
+          "max_command_jump_rad": 0.09555172920227051,
+          "max_absolute_delta_rad": 1.1740537881851196,
+          "artifact_sha256": "d9805ff4a9f3e8a3785f9b998d9e74bf86bfb377e6b13d9e3ae11a0c2bd60c44"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 110,
+          "max_command_jump_rad": 0.10240566730499268,
+          "max_absolute_delta_rad": 1.1051149368286133,
+          "artifact_sha256": "aa12a0139d1bb709618962ce56fd8ec9fb80698e23caad2e7e0312dceef15f16"
+        },
+        {
+          "actions": 520,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 62,
+          "max_command_jump_rad": 0.09102416038513184,
+          "max_absolute_delta_rad": 1.3936378955841064,
+          "artifact_sha256": "26d27d705cac7f931bc983342c5cc0459b90ca6033133be9eee5e7fa9ab80f8c"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 1,
+          "max_command_jump_rad": 0.0917273759841919,
+          "max_absolute_delta_rad": 1.0772461891174316,
+          "artifact_sha256": "8cc73cd7e542704a53e76a051985dac0172fa9f376246d349f4beb043745a050"
+        },
+        {
+          "actions": 491,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.09166884422302246,
+          "max_absolute_delta_rad": 1.0640751123428345,
+          "artifact_sha256": "37f2e2d5cd96505605da28909d5624f3efb5e9379331248df086168ab7b35752"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 18,
+          "max_command_jump_rad": 0.0892106294631958,
+          "max_absolute_delta_rad": 1.1285626888275146,
+          "artifact_sha256": "e1311f9ab7de0b5e1e8c916227eb21c423a5b5e357180de3d5dff256d9d61ce4"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 121,
+          "max_command_jump_rad": 0.08805286884307861,
+          "max_absolute_delta_rad": 1.1338601112365723,
+          "artifact_sha256": "f20bec8a50193f6c3bccbcf82a304603d808c795dac1438fd098c0b451d1992d"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 27,
+          "max_command_jump_rad": 0.27768731117248535,
+          "max_absolute_delta_rad": 1.100217342376709,
+          "artifact_sha256": "cb28f33b51fdd4eb5a2e44f418803517a00dd569382468c5b86399744e4d56e0"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 14,
+          "max_command_jump_rad": 0.10586538910865784,
+          "max_absolute_delta_rad": 1.1174976825714111,
+          "artifact_sha256": "7ae0319e86c6ab40c92392e48b76180c1b4cc413d73caa16b5b7d8342b4e81c5"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 31,
+          "max_command_jump_rad": 0.14420390129089355,
+          "max_absolute_delta_rad": 1.1839618682861328,
+          "artifact_sha256": "2cbf4d1a3b35f26c8468fc5608621a9a70d55e161a9dca8a55c179ff2f2d4ef3"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 22,
+          "max_command_jump_rad": 0.11231160163879395,
+          "max_absolute_delta_rad": 1.0727221965789795,
+          "artifact_sha256": "5cdbbd957067ebf40eab6e6060cfad99debce5e5dc5569d83cb7152de2cd90b9"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 47,
+          "max_command_jump_rad": 0.10278975963592529,
+          "max_absolute_delta_rad": 1.0964373350143433,
+          "artifact_sha256": "fc2a6912e9b894d44ec27236a6f82a585aa605b8a94a0b3b93085795b3379b0d"
+        },
+        {
+          "actions": 493,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 3,
+          "max_command_jump_rad": 0.09724158048629761,
+          "max_absolute_delta_rad": 1.3148515224456787,
+          "artifact_sha256": "fb27084e127432ad4a7b1e1667ce2cc2f044853ea158cdcecf84686b8a157cd9"
+        },
+        {
+          "actions": 480,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 36,
+          "max_command_jump_rad": 0.13209176063537598,
+          "max_absolute_delta_rad": 1.1439030170440674,
+          "artifact_sha256": "ed217c4ef226ea75e506b0424dd3f68fc2d18eb0a18581b20678f45ae2ac9244"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 25,
+          "max_command_jump_rad": 0.09266364574432373,
+          "max_absolute_delta_rad": 1.0276226997375488,
+          "artifact_sha256": "40d4ca17b2d3a48350291d7d96221cb368c7626a12834d4fd19cf80ea73125fb"
+        },
+        {
+          "actions": 496,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 2,
+          "max_command_jump_rad": 0.1120152473449707,
+          "max_absolute_delta_rad": 1.3334676027297974,
+          "artifact_sha256": "1c82dbcf937d29f546fd39e04b6fa8e7db1658120f527ad0467344cfa0a1e134"
+        },
+        {
+          "actions": 508,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 62,
+          "max_command_jump_rad": 0.09380245208740234,
+          "max_absolute_delta_rad": 1.152530550956726,
+          "artifact_sha256": "e9b6e754ab87b98b8fa93e3c4e730076f48ede801d225b49326f7cfe3db744f5"
+        },
+        {
+          "actions": 501,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.08493232727050781,
+          "max_absolute_delta_rad": 1.3304013013839722,
+          "artifact_sha256": "7002f3fd95d014309526c2578d68868ce8f65a2bae28d11f51a52cfa49f8983e"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 2,
+          "max_command_jump_rad": 0.2319260835647583,
+          "max_absolute_delta_rad": 1.1507340669631958,
+          "artifact_sha256": "4e0edc4f48fa069d23b5f177ecdc484d6b983a68b0803859a05f33b3b8def505"
+        },
+        {
+          "actions": 1044,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 251,
+          "max_command_jump_rad": 0.09030699729919434,
+          "max_absolute_delta_rad": 1.2015217542648315,
+          "artifact_sha256": "971ac0efbeeb0eb8ae8679a10c008710020514dbd9ff4fce743a36f46deeb3e8"
+        }
+      ],
+      "summary_sha256": "57aa3f40b3436d2b9e849ede0db442002097833f247647ce1a4f747c5ec8435d",
+      "episodes_sha256": "5e94e9ca36bdacba754740d6c93e6003221a733e05b4919868770007e62aecb9"
+    },
+    {
+      "status": "PASS",
+      "task": "T10",
+      "episodes": 25,
+      "successes": 5,
+      "validated_actions": 29059,
+      "reconstruction_max_error_rad": 1.1920928955078125e-07,
+      "joint_limit_clipped_steps": 1095,
+      "episode_checks": [
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 2,
+          "max_command_jump_rad": 0.2711493968963623,
+          "max_absolute_delta_rad": 1.4087440967559814,
+          "artifact_sha256": "a364de3b62e0bfdeb1feea4ded6ecfbb086418137e2b99635aed982a6b765c1f"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 52,
+          "max_command_jump_rad": 0.24458074569702148,
+          "max_absolute_delta_rad": 1.2960453033447266,
+          "artifact_sha256": "8056723233097b8c975bed9da0462c031bb2c3df8377d10d103f8f12d9544363"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 95,
+          "max_command_jump_rad": 0.10612601041793823,
+          "max_absolute_delta_rad": 1.2273229360580444,
+          "artifact_sha256": "61bcfb6a1143f81c78900803393fd6b3e4625862c5a5ade42e81c4cc339a7b30"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 56,
+          "max_command_jump_rad": 0.09700268507003784,
+          "max_absolute_delta_rad": 1.6573023796081543,
+          "artifact_sha256": "d66cef9883b43419cc4e8468fd42a80e18c822f192ec2b8d74b71156740db556"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 15,
+          "max_command_jump_rad": 0.13159501552581787,
+          "max_absolute_delta_rad": 1.5190033912658691,
+          "artifact_sha256": "e2f75a067015299b1a292f08aea4e0490b3f770a03d0922e9aace7257690b79d"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.2858755588531494,
+          "max_absolute_delta_rad": 1.1625150442123413,
+          "artifact_sha256": "8f421736ee3c20c806d3ccd283544903b95a0328ef8033d46ef63a9e957d272a"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 59,
+          "max_command_jump_rad": 0.11005330085754395,
+          "max_absolute_delta_rad": 1.2025411128997803,
+          "artifact_sha256": "7346cab43133509ec297491df9c842151365634434d308d0c59426237f61106e"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 16,
+          "max_command_jump_rad": 0.11525088548660278,
+          "max_absolute_delta_rad": 1.2855855226516724,
+          "artifact_sha256": "53b20509f1520c701e634c1f46d7893308a3b2cd4a24afea6a883dc3014bd025"
+        },
+        {
+          "actions": 617,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 119,
+          "max_command_jump_rad": 0.14942845702171326,
+          "max_absolute_delta_rad": 1.7481929063796997,
+          "artifact_sha256": "28647dab17a3f25c3ca71055828077d600656d29740819dc993052d52f2ae5f1"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 64,
+          "max_command_jump_rad": 0.0990062952041626,
+          "max_absolute_delta_rad": 1.6197373867034912,
+          "artifact_sha256": "71da4ed5047da0ec3c54b8e733607dba354ed9b7c84c467245baa68c3a557035"
+        },
+        {
+          "actions": 642,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 13,
+          "max_command_jump_rad": 0.19549646973609924,
+          "max_absolute_delta_rad": 1.2635972499847412,
+          "artifact_sha256": "b0d58ccf179f1689b70bc4a5ba0825007ef0bc90c1084616b757472365b811f7"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 37,
+          "max_command_jump_rad": 0.27291011810302734,
+          "max_absolute_delta_rad": 1.3887161016464233,
+          "artifact_sha256": "72cf5df38920688c5d411cfeafa99783d7e253bbc7c7fb2eb36f35cf66a23960"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 42,
+          "max_command_jump_rad": 0.20529627799987793,
+          "max_absolute_delta_rad": 1.6619482040405273,
+          "artifact_sha256": "521b68207f485b480e1c26a3763ef0e3adf39b75da3b4962ee11a88e639078e8"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 19,
+          "max_command_jump_rad": 0.1138567328453064,
+          "max_absolute_delta_rad": 1.4531649351119995,
+          "artifact_sha256": "16e0e0d8ae8f3c3821ca75907ad1dfc577ba281a062e6d44ecff6eaab62d0b6b"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 52,
+          "max_command_jump_rad": 0.25189781188964844,
+          "max_absolute_delta_rad": 1.6272385120391846,
+          "artifact_sha256": "9a7334923c14caa790686271351043d1004d1e0abb03cbc4df33f44d246a8429"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 53,
+          "max_command_jump_rad": 0.10671073198318481,
+          "max_absolute_delta_rad": 1.389768123626709,
+          "artifact_sha256": "9d8b602d03de826ad78a256217521dd53b7ea139aa40500047cc1803d9b3d8ba"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 20,
+          "max_command_jump_rad": 0.11676143854856491,
+          "max_absolute_delta_rad": 1.3877254724502563,
+          "artifact_sha256": "a30fd4c519341f4d056ebe251465da2e0ec401dffa9da8ec5e264b0412c41215"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 45,
+          "max_command_jump_rad": 0.16847896575927734,
+          "max_absolute_delta_rad": 1.5573257207870483,
+          "artifact_sha256": "4e7154e4082f27a0824c66af26bc88090d519a85f5ebf6af39c2e48631de3c20"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 59,
+          "max_command_jump_rad": 0.10052274167537689,
+          "max_absolute_delta_rad": 1.6733241081237793,
+          "artifact_sha256": "10524ed89e89fbdfd4c8d80cc68769dfc725983c0dafa6ef6e80b4ee2a925ef5"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 68,
+          "max_command_jump_rad": 0.1413412094116211,
+          "max_absolute_delta_rad": 1.7217823266983032,
+          "artifact_sha256": "5e5040cf6ae4de7f47616bf874cfc424aae2053462cfbb7477a81f29b2c34e29"
+        },
+        {
+          "actions": 631,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 40,
+          "max_command_jump_rad": 0.09775799512863159,
+          "max_absolute_delta_rad": 1.4407514333724976,
+          "artifact_sha256": "2593e8a3111a792891075ab2dd9d5e5cc083d278c526b0a23c2ee2a1dac9fe25"
+        },
+        {
+          "actions": 640,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 50,
+          "max_command_jump_rad": 0.09579336643218994,
+          "max_absolute_delta_rad": 1.7528482675552368,
+          "artifact_sha256": "513959a50a6caf89fc455c3710263054761223eb1a272bf1b8cee7a9448655d7"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 0,
+          "max_command_jump_rad": 0.25012993812561035,
+          "max_absolute_delta_rad": 1.1849948167800903,
+          "artifact_sha256": "cb4b47457490021f5918159a7a0ff331110f25ab5f9baaa7bbd182677a5c1b1f"
+        },
+        {
+          "actions": 1296,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 65,
+          "max_command_jump_rad": 0.22451257705688477,
+          "max_absolute_delta_rad": 1.6769561767578125,
+          "artifact_sha256": "bb60d426c8612d09b516f83323e711eacf8d90bee226b9c3b152b00d6e14194b"
+        },
+        {
+          "actions": 609,
+          "reconstruction_max_error_rad": 1.1920928955078125e-07,
+          "joint_limit_clipped_steps": 54,
+          "max_command_jump_rad": 0.1002587080001831,
+          "max_absolute_delta_rad": 1.463023066520691,
+          "artifact_sha256": "5f3fc3b82e428882216ab1e38cea6e911621cd8727c021bd7397e0e645dedd91"
+        }
+      ],
+      "summary_sha256": "43aab9eb70db813cb3b9b27ee6a0c49c83cde13236440051a28c2a079817c7bf",
+      "episodes_sha256": "8db1ca8b11723de75b11759b432246368d7182a360f2f03c89dd36fd3b34dde8"
+    }
+  ],
+  "protocol": {
+    "experiment": "joint_delta_20261203",
+    "status": "protocol_fixed_before_training",
+    "hypothesis": "Representing each future arm target relative to the current chunk-start robot joints may simplify action prediction across starting configurations.",
+    "representation": {
+      "name": "chunk_start_joint_delta_v1",
+      "arm_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "gripper_indices": [
+        14,
+        15
+      ],
+      "encoding": "delta[t,k,:14] = absolute_target[t+k,:14] - measured_q[t,:14]",
+      "decoding": "absolute_target = denormalized_delta + same_raw_chunk_start_q; no accumulation or per-tick rebasing",
+      "gripper": "original absolute command; threshold 0.5",
+      "action_shape": [
+        50,
+        16
+      ],
+      "chunk_size": 50,
+      "n_action_steps": 50,
+      "normalization": "arm14 mean/std recomputed over all valid (anchor,future offset) pairs; gripper/state/images unchanged",
+      "temporal_padding": "original endpoint-clamped action slots and loss behavior unchanged; padded pairs excluded only when estimating moments"
+    },
+    "training": {
+      "initialization": "pinned public lerobot/smolvla_base, not the original25k finetuned checkpoint",
+      "public_revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+      "episodes": 500,
+      "frames": 188315,
+      "dataset": "original T1-T10 oracle success demonstrations, 50/task",
+      "steps": 25000,
+      "batch_size": 16,
+      "seed": 1000,
+      "save_freq": 5000,
+      "workers": 4,
+      "optimizer": "original AdamW lr1e-4, betas[0.9,0.95], weight_decay1e-10, grad_clip10",
+      "scheduler": "original1000 warmup, cosine25000 to2.5e-6",
+      "frozen": "whole VLM",
+      "trainable": "original action expert, state/action projections",
+      "loss": "unchanged installed LeRobot v0.4.3",
+      "gt_input": false,
+      "observer": false
+    },
+    "evaluation": {
+      "tasks": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        "T7",
+        "T8",
+        "T9",
+        "T10"
+      ],
+      "episodes_per_task": 25,
+      "total_episodes": 250,
+      "seeds": [
+        100000,
+        100001,
+        100002,
+        100003,
+        100004,
+        100005,
+        100006,
+        100007,
+        100008,
+        100009,
+        100010,
+        100011,
+        100012,
+        100013,
+        100014,
+        100015,
+        100016,
+        100017,
+        100018,
+        100019,
+        100020,
+        100021,
+        100022,
+        100023,
+        100024
+      ],
+      "n_action_steps": 50,
+      "fps": 15,
+      "horizons": "original vla_lab/eval_horizons.json",
+      "success": "original success_original",
+      "baseline": "original baseline action50 on the same first25 seeds per task:126/250",
+      "paired_analysis": "two-sided exact McNemar; task and combined counts",
+      "independent_holdout": false,
+      "additional_slew": false,
+      "video": "retain first success and failure for each task"
+    },
+    "output_root": "/home/jm/robot_sim/vla/runs/joint_delta_20261203",
+    "completion": "validate all250 episodes, write comparison JSON/HTML and append cumulative local HTML",
+    "resume": "training from completed5000-step checkpoints with optimizer/scheduler/RNG; dataloader cursor not bit-exact. Evaluation resumes after immutable per-seed commits."
+  },
+  "comparison_limits": [
+    "One training run per representation; no repeated-run variance estimate.",
+    "Same public layout seeds, not an independent holdout.",
+    "Action arm normalization is recomputed for the new representation.",
+    "RTX rendering and inference can remain nondeterministic.",
+    "Failure stages are diagnostics, not official success predicates."
+  ]
+}

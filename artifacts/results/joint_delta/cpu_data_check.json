@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "checked_indices": [
+    0,
+    257,
+    13145,
+    87403
+  ],
+  "dataset_episodes": 500,
+  "dataset_frames": 188315,
+  "dataset_construction": "original lerobot.datasets.factory.make_dataset",
+  "delta_timestamps": {
+    "action": [
+      0.0,
+      0.06666666666666667,
+      0.13333333333333333,
+      0.2,
+      0.26666666666666666,
+      0.3333333333333333,
+      0.4,
+      0.4666666666666667,
+      0.5333333333333333,
+      0.6,
+      0.6666666666666666,
+      0.7333333333333333,
+      0.8,
+      0.8666666666666667,
+      0.9333333333333333,
+      1.0,
+      1.0666666666666667,
+      1.1333333333333333,
+      1.2,
+      1.2666666666666666,
+      1.3333333333333333,
+      1.4,
+      1.4666666666666666,
+      1.5333333333333334,
+      1.6,
+      1.6666666666666667,
+      1.7333333333333334,
+      1.8,
+      1.8666666666666667,
+      1.9333333333333333,
+      2.0,
+      2.066666666666667,
+      2.1333333333333333,
+      2.2,
+      2.2666666666666666,
+      2.3333333333333335,
+      2.4,
+      2.466666666666667,
+      2.533333333333333,
+      2.6,
+      2.6666666666666665,
+      2.7333333333333334,
+      2.8,
+      2.8666666666666667,
+      2.933333333333333,
+      3.0,
+      3.066666666666667,
+      3.1333333333333333,
+      3.2,
+      3.2666666666666666
+    ],
+    "observation.state": [
+      0.0
+    ],
+    "observation.images.front": [
+      0.0
+    ],
+    "observation.images.right": [
+      0.0
+    ],
+    "observation.images.left": [
+      0.0
+    ]
+  },
+  "raw_state_shape": [
+    4,
+    1,
+    16
+  ],
+  "action_shape": [
+    4,
+    50,
+    16
+  ],
+  "camera_shapes": {
+    "observation.images.front": [
+      4,
+      3,
+      480,
+      640
+    ],
+    "observation.images.right": [
+      4,
+      3,
+      640,
+      480
+    ],
+    "observation.images.left": [
+      4,
+      3,
+      640,
+      480
+    ]
+  },
+  "factory_camera_statistics_preserved": true,
+  "episode_end_padding_checked": true,
+  "absolute_action_roundtrip_max_error": 1.1920928955078125e-07,
+  "processor_check": {
+    "status": "PASS",
+    "action_mean_std": "chunk-anchor delta14 + original absolute grip2",
+    "state_mean_std": "original16",
+    "comparison": "exact float32 tensor equality"
+  },
+  "source_dataset_written": false,
+  "cuda_initialized": false
+}

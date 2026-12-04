@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "baseline_train_config_sha256": "44338ba38d0eb12bf33d344dd4a6cb83ff014ab3b53ffac394a601d648777b09",
+  "steps": 25000,
+  "save_freq": 5000,
+  "source_config": "/home/jm/robot_sim/vla/runs/smolvla_t1_t10/checkpoints/025000/pretrained_model/train_config.json",
+  "differences": [
+    "initial public base path pinned locally",
+    "output path",
+    "chunk-relative arm targets and action mean/std",
+    "none: original25k budget"
+  ],
+  "loss": "unchanged upstream SmolVLA.forward"
+}

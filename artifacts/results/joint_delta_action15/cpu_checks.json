@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-03T20:43:32+09:00",
+  "tests_run": 37,
+  "tests_passed": 37,
+  "command": "PYTHONPATH=vla /home/jm/miniforge3/envs/lerobot-vla/bin/python -m unittest vla/test_joint_delta_action15.py vla/test_analyze_joint_delta_action15.py vla/test_joint_delta_action15_pipeline.py vla/test_publish_joint_delta_action15.py -v",
+  "elapsed_seconds": 7.908,
+  "gpu_used": false,
+  "simulator_started": false,
+  "coverage": [
+    "prediction50/execution15, raw anchor refresh and unchanged grippers",
+    "episode commits, corruption rejection and resume",
+    "paired250 analysis and HTML append crash recovery",
+    "parent completion gates and same-checkpoint preflight",
+    "isolated fake-result archive, Git commit crash recovery and local bare-remote push"
+  ],
+  "publication_test_scope": "Temporary copies and local bare remote only; no actual results or GitHub publication yet",
+  "source_sha256": {
+    "/home/jm/robot_sim/vla/joint_delta_action15.py": "23729119071554fba87c181c1e4bc4b3c74abddb85e36a89a34a5124b5acbbac",
+    "/home/jm/robot_sim/vla/analyze_joint_delta_action15.py": "40bb614de23a56aeb1b77048b2503ecf7dc4ff9113e70e2565b0b897ae32f617",
+    "/home/jm/robot_sim/vla/run_joint_delta_action15_pipeline.py": "ffb70beb50e2ade5fa6b1f893663b1de745909966f000ac42f7082ac339bc3f1",
+    "/home/jm/robot_sim/vla/publish_joint_delta_action15.py": "c1206edeecece964468b770c5a883c208240e4dd34386a7e7224f7ba4a9dd0c5",
+    "/home/jm/robot_sim/vla/test_joint_delta_action15.py": "e214d3ca78788a901c67db15ce545be5d6ccdbe11217dbb0f75a444b95e796c0",
+    "/home/jm/robot_sim/vla/test_analyze_joint_delta_action15.py": "d03f158233c6f95022d963db573ef5d78c7782b2e037d4296197dfc563b9a64e",
+    "/home/jm/robot_sim/vla/test_joint_delta_action15_pipeline.py": "8317f7c88ed84836139319caeb8f4e6d473f2869e76038ec18417b616434ed0d",
+    "/home/jm/robot_sim/vla/test_publish_joint_delta_action15.py": "84394ffb6638642e4aeeea2ed7909504f54439f58527845c28968167332709c0",
+    "/home/jm/robot_sim/vla/resume_joint_delta_action15.sh": "b7458f8ffc4f81f37423b0adab4500ea15e18fa1fc52ea0547137de1fb596c11",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_joint_delta_action15.py": "4bb9367bcbd27963af72b1730d33f3815e6f6f0406d3b2159ba798856a7dd277"
+  },
+  "actual_checkpoint_preflight_sha256": "a9db51f032a3277009181fc985925fbb7eac30cedb781cd416eb42ac60375c44",
+  "reviews": {
+    "evaluator": "PASS",
+    "pipeline": "PASS",
+    "analyzer": "PASS",
+    "publisher": "PASS"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "core_unit_tests": 14,
+  "core_test_log_sha256": "dc64354c88b1c11d0ba87eb5238339e3f6048b99ec89c51d7432571c9e1f55b2",
+  "actual_factory_data_check_sha256": "36cf273cb22c98c1ac72d60980889aadc3ddf87236bb871b3f2be356be0621cb",
+  "data_shape": [
+    4,
+    1,
+    16
+  ],
+  "roundtrip_error_rad": 1.1920928955078125e-07,
+  "independent_cpu_review": "DataLoader batch access, all valid-pair moments, evaluation commit/resume, 103-action analyzer fixture and corrupt-anchor rejection passed",
+  "python_ast": "PASS"
+}

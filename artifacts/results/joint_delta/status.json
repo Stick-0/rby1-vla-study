@@ -1,0 +1,100 @@
+{
+  "status": "complete",
+  "finished_at": "2026-12-03T21:47:58+09:00",
+  "supervisor_pid": 2876120,
+  "completed_stages": [
+    "training",
+    "eval_T1",
+    "eval_T2",
+    "eval_T3",
+    "eval_T4",
+    "eval_T5",
+    "eval_T6",
+    "eval_T7",
+    "eval_T8",
+    "eval_T9",
+    "eval_T10",
+    "analysis"
+  ],
+  "result": {
+    "episodes": 250,
+    "baseline_successes": 126,
+    "candidate_successes": 122,
+    "baseline_rate": 0.504,
+    "candidate_rate": 0.488,
+    "difference_pp": -1.6,
+    "failure_to_success": 36,
+    "success_to_failure": 40,
+    "mcnemar_exact_two_sided_p": 0.7310088822226052
+  },
+  "report": "/home/jm/robot_sim/vla/runs/joint_delta_20261203/analysis/report.html",
+  "training": {
+    "status": "complete",
+    "step": 25000,
+    "steps": 25000,
+    "attempt": 0,
+    "updated_at": "2026-12-03T14:56:21.074089+09:00",
+    "last_checkpoint": "/home/jm/robot_sim/vla/runs/joint_delta_20261203/train/checkpoints/025000",
+    "training_mode": "official",
+    "finished_at": "2026-12-03T14:56:21.072408+09:00",
+    "elapsed_seconds": 5471.967014205991,
+    "max_torch_reserved_gib": 6.267578125
+  },
+  "evaluation": {
+    "tasks": {
+      "T1": {
+        "evaluated": 25,
+        "successes": 25,
+        "target": 25
+      },
+      "T2": {
+        "evaluated": 25,
+        "successes": 13,
+        "target": 25
+      },
+      "T3": {
+        "evaluated": 25,
+        "successes": 0,
+        "target": 25
+      },
+      "T4": {
+        "evaluated": 25,
+        "successes": 7,
+        "target": 25
+      },
+      "T5": {
+        "evaluated": 25,
+        "successes": 14,
+        "target": 25
+      },
+      "T6": {
+        "evaluated": 25,
+        "successes": 25,
+        "target": 25
+      },
+      "T7": {
+        "evaluated": 25,
+        "successes": 8,
+        "target": 25
+      },
+      "T8": {
+        "evaluated": 25,
+        "successes": 16,
+        "target": 25
+      },
+      "T9": {
+        "evaluated": 25,
+        "successes": 9,
+        "target": 25
+      },
+      "T10": {
+        "evaluated": 25,
+        "successes": 5,
+        "target": 25
+      }
+    },
+    "evaluated": 250,
+    "successes": 122,
+    "target": 250
+  }
+}

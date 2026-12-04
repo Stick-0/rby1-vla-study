@@ -95,6 +95,54 @@ def main():
             other = saved.get(key, saved.get("baseline_successes") if key == "control_successes" else None)
             assert other is not None and math.isclose(value, other, abs_tol=1e-12), (name, key, value, other)
         report[name] = measured
+    # Joint-delta publication: derive both comparisons from archived outcomes.
+    delta_rows = []
+    summary_entries = {r["id"]: r for r in read(RESULTS / "experiment_summary.json")["experiments"]}
+    identity = read(ROOT / "artifacts/configs/joint_delta/joint_delta_manifest.json")
+    assert identity["completed_steps"] == 25000 and identity["training_mode"] == "official"
+    assert identity["dataset_episodes"] == 500 and identity["dataset_frames"] == 188315
+    for name, steps in (("joint_delta", 50), ("joint_delta_action15", 15)):
+        folder = RESULTS / name
+        right = outcomes(folder / "eval")
+        assert len(right) == 250 and set(k[0] for k in right) == {f"T{i}" for i in range(1, 11)}
+        assert all(100000 <= k[1] <= 100024 for k in right)
+        left = {k: base[k] for k in right} if steps == 50 else delta_rows[0]
+        measured = paired(left, right)
+        comparison = read(folder / "analysis/comparison.json")
+        assert comparison["status"] == "complete"
+        saved = comparison["combined"]
+        for key, value in measured.items():
+            other = saved.get("baseline_successes") if key == "control_successes" else saved[key]
+            assert math.isclose(value, other, abs_tol=1e-12), (name, key)
+        entry = summary_entries[name]
+        assert entry["episodes"] == 250 and entry["successes"] == sum(right.values())
+        assert entry["model_sha256"] == identity["model_sha256"] and entry["n_action_steps"] == steps
+        for task in {k[0] for k in right}:
+            sub = folder / "eval" / task
+            task_rows = read(sub / "episodes.json")
+            task_summary = read(sub / "summary.json")
+            metadata = read(sub / "run_metadata.json")
+            assert [r["seed"] for r in task_rows] == list(range(100000, 100025))
+            assert task_summary["complete"] and task_summary["episodes"] == 25
+            assert task_summary["successes"] == sum(r["success"] for r in task_rows)
+            assert task_summary["n_action_steps"] == metadata["n_action_steps"] == steps
+            assert task_summary["chunk_size"] == metadata["chunk_size"] == 50
+            assert task_summary["joint_delta_metadata"] == metadata
+            assert metadata["model_sha256"] == identity["model_sha256"]
+            assert metadata["stats_sha256"] == identity["stats_sha256"]
+            assert metadata["processor_sha256"] == identity["processor_sha256"]
+            assert metadata["policy_config_sha256"] == identity["config_sha256"]
+            assert metadata["training_config_sha256"] == identity["training_config_sha256"]
+            assert all(r["n_action_steps"] == steps and r["chunk_size"] == 50 for r in task_rows)
+        if steps == 15:
+            context = paired({k: base[k] for k in right}, right)
+            for key, value in context.items():
+                field = "baseline_successes" if key == "control_successes" else key
+                assert math.isclose(value, comparison["absolute_baseline_context"][field], abs_tol=1e-12)
+        delta_rows.append(right); report[name] = measured
+    for name, field in (("config.json", "config_sha256"), ("train_config.json", "training_config_sha256"),
+                        ("joint_delta_stats.json", "stats_sha256")):
+        assert hashlib.sha256((ROOT / "artifacts/configs/joint_delta" / name).read_bytes()).hexdigest() == identity[field]
     # Every evidence file copied to the publication is checked against its manifest.
     copies = read(ROOT / "artifacts/provenance/copied_files.json")["files"]
     for row in copies:

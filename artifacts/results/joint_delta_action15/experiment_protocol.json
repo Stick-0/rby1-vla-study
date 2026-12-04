@@ -1,0 +1,110 @@
+{
+  "schema": "joint-delta-action15-protocol-v1",
+  "created_at": "2026-12-03T20:34:01+09:00",
+  "experiment": "joint_delta_action15_20261203",
+  "parent_run": "/home/jm/robot_sim/vla/runs/joint_delta_20261203",
+  "policy_path": "/home/jm/robot_sim/vla/runs/joint_delta_20261203/train/checkpoints/025000/pretrained_model",
+  "model_sha256": "0a75280b7e382108babba7ada448691a451dd1f014b96afd4ac6bf9ed7387c91",
+  "policy_config_sha256": "5ac1e2fd22f50866af77e178693bf06b149f2359710dbecce2b2873eee5def5a",
+  "training": {
+    "performed": false,
+    "source_completed_steps": 25000,
+    "source_mode": "official",
+    "source_prediction_horizon": 50,
+    "source_n_action_steps": 50
+  },
+  "evaluation": {
+    "tasks": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10"
+    ],
+    "episodes_per_task": 25,
+    "total_episodes": 250,
+    "seeds": [
+      100000,
+      100001,
+      100002,
+      100003,
+      100004,
+      100005,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100011,
+      100012,
+      100013,
+      100014,
+      100015,
+      100016,
+      100017,
+      100018,
+      100019,
+      100020,
+      100021,
+      100022,
+      100023,
+      100024
+    ],
+    "chunk_size": 50,
+    "n_action_steps": 15,
+    "fps": 15,
+    "horizons": "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/eval_horizons.json",
+    "control": "Generate50, execute first15, discard remaining35, observe/replan with a new raw joint-state anchor",
+    "anchor": "delta[t,k,:14] + raw_measured_q_at_current_chunk_start[:14]; anchor stays fixed within15 executed actions",
+    "grippers": "absolute channels14:16 unchanged",
+    "reset_between_episodes": true,
+    "success": "Unmodified original simulator success predicate",
+    "videos": "retain first success and first failure per task, same as action50"
+  },
+  "preflight": {
+    "same_official_checkpoint": true,
+    "task": "T1",
+    "episodes": 1,
+    "actions": 31,
+    "expected_replans": 3,
+    "excluded_from_official_results": true
+  },
+  "queue": {
+    "wait_for": "Parent action50 status complete, all250 validated, analysis PASS, HTML appended, then GPU locks released",
+    "resume_script": "/home/jm/robot_sim/vla/resume_joint_delta_action15.sh",
+    "no_parallel_gpu_evaluation": true
+  },
+  "analysis": {
+    "primary_comparison": "Same joint-delta weights: action50 versus action15, paired task and public seed",
+    "context_comparison": "Original absolute-action baseline first25/task, 126/250",
+    "limits": [
+      "Public evaluation seeds, not independent held-out performance",
+      "Replanning frequency changes random-number consumption; identical seed does not make full stochastic trajectories identical"
+    ]
+  },
+  "publication": {
+    "repository": "https://github.com/Stick-0/rby1-vla-study",
+    "after": "Both complete250-episode analyses",
+    "include": [
+      "conditions",
+      "per-task counts",
+      "paired changes",
+      "failure-stage analysis",
+      "source",
+      "lightweight result JSON",
+      "HTML"
+    ],
+    "exclude": [
+      "weights",
+      "training state",
+      "demonstration data",
+      "videos",
+      "NPZ archives"
+    ]
+  }
+}

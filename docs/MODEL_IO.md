@@ -8,6 +8,8 @@
 flowchart TD
     P["공개 SmolVLA base"] -->|"원본 성공 시범 500개 · 25k"| B["원본 Baseline"]
     P -->|"원본 250개 + 복구 250개 · 25k"| M["복구 혼합 모델"]
+    P -->|"원본 500개 · 증분 행동 · 25k"| D["증분 action50"]
+    D -->|"동일 가중치 · 실행15"| D15["증분 action15"]
     B -->|"가중치 그대로"| A["Action10: 실행 길이 변경"]
     B -->|"가중치 그대로"| S["Slew: 실행 목표각 제한"]
     B -->|"복구 시범 250개 · 추가 5k"| R["복구 추가학습 · 평가 중단"]
@@ -85,3 +87,11 @@ GT 실험은 관측기 모델에서 이어 학습하지 않았다. 원본 25,000
 원본 정책은 500개 시범 전체를 봤다. 후속 추가학습 split은 450/50개이며, GT가 지원되는 학습 시범은 135개다. 따라서 그 50개를 원본 모델에도 미노출된 독립 검증셋이라고 부를 수 없다. GT가 매 tick 측정되더라도 행동 계획은 50개 큐가 비었을 때만 갱신된다.
 
 구현: [gt_pose_features.py](../overlay/vla/gt_pose_features.py), [gt_pose_policy.py](../overlay/vla/gt_pose_policy.py), [학습](../overlay/vla/train_gt_pose.py). 정확한 GT를 주는 진단 실험이므로 RGB만 사용하는 정책의 성능과 동일하게 취급하지 않는다.
+
+## 관절 증분 행동: 표현과 실행 길이를 분리
+
+새 모델은 현재 RGB3개·q16·언어 입력과50×16 출력을 유지한다. 팔14개는 `absolute_target[t+k] - measured_q[t]`, 그리퍼2개는 기존 절대 명령이다. delta의 정규화는 팔14 mean/std만 재계산하며 입력 q의 기존 정규화와 분리한다.
+
+평가기는 역정규화한 delta14에 **청크 시작 시 저장한 raw q14**를 더한다. action50은50개, action15는15개 동안 같은 anchor를 사용하고 다음 추론에서만 갱신한다. per-tick 누적 증분이 아니다. VLM은 고정하고 기존 expert·projection을 공개 base부터25k 학습했다. action15는 가중치나 저장 config를 변경하지 않고 실행 queue 길이만 바꾼다.
+
+표준 SmolVLA 평가기는 이 의미를 자동 감지하지 않으므로 전용 DeltaChunkPolicy와 checkpoint manifest가 필요하다. [정의·통계·학습·평가 조건](JOINT_DELTA.md)

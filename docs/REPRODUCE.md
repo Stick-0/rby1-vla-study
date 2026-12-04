@@ -135,3 +135,22 @@ sha256sum -c artifacts/provenance/files.sha256
 ```
 
 원본 복사 목록은 [copied_files.json](../artifacts/provenance/copied_files.json), 공개 범위는 [PUBLICATION.md](PUBLICATION.md)다. 보존한 실험들은 자료 지정 v0.4.3 손실을 사용한다. 그 구현의 출처 감사는 [LOSS_PROVENANCE.md](LOSS_PROVENANCE.md), 후속 검증 아이디어는 [NEXT_STEPS.md](NEXT_STEPS.md)에 별도로 정리했다.
+
+## 관절 증분 action50 / action15 재현
+
+원본500개 데이터와 공개 base revision을 준비한 뒤 새 overlay를 작업공간에 배치한다. 아래는 실제 사용한 entrypoint이며 기존 증거 디렉터리에 덮어쓰는 명령이 아니다. 새 머신에서는 소스의 workspace·모델 cache 경로와 고정 SHA 검증 조건을 확인하고, 별도 출력 디렉터리에서 CPU/GPU/simulator preflight부터 실행한다.
+
+```bash
+cd "$VLA_WORK"
+python vla/prepare_joint_delta_data.py --run "$VLA_RUNS/joint_delta_20261203"
+python vla/train_joint_delta.py --run "$VLA_RUNS/joint_delta_20261203" --cpu-check
+# 실제 저장·재로드 smoke는 별도 preflight 출력이며 공식 학습 예산과 구분한다.
+python vla/train_joint_delta.py --run "$VLA_RUNS/joint_delta_20261203" \
+  --output "$VLA_RUNS/joint_delta_20261203/preflight_train" --smoke --steps 2 --save-freq 2 --max-vram-gb 7.0
+```
+
+공식 학습은25k·batch16·seed1000·save5000이고 `train/checkpoints/025000/pretrained_model`을 평가했다. `run_joint_delta_pipeline.py`는 action50 평가와 분석을, `run_joint_delta_action15_pipeline.py`는 그 완료를 기다린 후 같은 모델의 action15 평가·분석·게시를 감독한다. 실행 전 각 스크립트의 `--help`와 protocol을 확인한다. 자동 감독 스크립트에는 당시 머신의 경로·GPU/취소·source hash 검사가 포함돼 있어 clone만으로 바로 재개되지 않는다.
+
+학습 resume은 완료 checkpoint의 `train_config.json`과 optimizer/scheduler/RNG를 복원하지만 DataLoader sampler 위치는 저장하지 않아 bit-exact 연속 실행은 보장하지 않는다. 평가의 per-seed commit은 완료된 episode를 보존한다. 취소된 다른 실험을 재개하지 않는다.
+
+공개 `scripts/verify_archive.py`는 두250회 평가의 seed, 집계, primary action50→15 및 참고 절대 baseline 비교, 모델 식별자와 해시를 검증한다. 데이터·weights·NPZ·전체 영상은 별도 확보해야 한다. [실험별 조건과 파일](JOINT_DELTA.md)

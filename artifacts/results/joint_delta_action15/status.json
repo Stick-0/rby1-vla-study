@@ -1,0 +1,119 @@
+{
+  "status": "evaluation_complete",
+  "stage": "publication",
+  "updated_at": "2026-12-04T10:59:40+09:00",
+  "supervisor_pid": 2953878,
+  "supervisor_identity": {
+    "pid": 2953878,
+    "pgrp": 2953878,
+    "session": 2953878,
+    "start_ticks": 15816742
+  },
+  "parent_run": "/home/jm/robot_sim/vla/runs/joint_delta_20261203",
+  "policy_path": "/home/jm/robot_sim/vla/runs/joint_delta_20261203/train/checkpoints/025000/pretrained_model",
+  "chunk_size": 50,
+  "n_action_steps": 15,
+  "retraining": false,
+  "evaluation": {
+    "tasks": {
+      "T1": {
+        "evaluated": 25,
+        "successes": 22,
+        "target": 25
+      },
+      "T2": {
+        "evaluated": 25,
+        "successes": 15,
+        "target": 25
+      },
+      "T3": {
+        "evaluated": 25,
+        "successes": 5,
+        "target": 25
+      },
+      "T4": {
+        "evaluated": 25,
+        "successes": 22,
+        "target": 25
+      },
+      "T5": {
+        "evaluated": 25,
+        "successes": 10,
+        "target": 25
+      },
+      "T6": {
+        "evaluated": 25,
+        "successes": 25,
+        "target": 25
+      },
+      "T7": {
+        "evaluated": 25,
+        "successes": 2,
+        "target": 25
+      },
+      "T8": {
+        "evaluated": 25,
+        "successes": 25,
+        "target": 25
+      },
+      "T9": {
+        "evaluated": 25,
+        "successes": 12,
+        "target": 25
+      },
+      "T10": {
+        "evaluated": 25,
+        "successes": 2,
+        "target": 25
+      }
+    },
+    "evaluated": 250,
+    "successes": 140,
+    "target": 250
+  },
+  "owned_processes": [
+    {
+      "pid": 2954313,
+      "pgrp": 2954313,
+      "session": 2954313,
+      "start_ticks": 15825544
+    },
+    {
+      "pid": 2954314,
+      "pgrp": 2954313,
+      "session": 2954313,
+      "start_ticks": 15825544
+    },
+    {
+      "pid": 2954315,
+      "pgrp": 2954313,
+      "session": 2954313,
+      "start_ticks": 15825544
+    },
+    {
+      "pid": 2954316,
+      "pgrp": 2954313,
+      "session": 2954313,
+      "start_ticks": 15825544
+    }
+  ],
+  "current_log": "/home/jm/robot_sim/vla/runs/joint_delta_action15_20261203/logs/publication_attempt01.log",
+  "current_gpu_mib": 0,
+  "stage_peak_gpu_mib": 0,
+  "stage_elapsed_seconds": 0.0,
+  "completed_stages": [
+    "parent_action50",
+    "sim_preflight",
+    "eval_T1",
+    "eval_T2",
+    "eval_T3",
+    "eval_T4",
+    "eval_T5",
+    "eval_T6",
+    "eval_T7",
+    "eval_T8",
+    "eval_T9",
+    "eval_T10",
+    "analysis"
+  ]
+}

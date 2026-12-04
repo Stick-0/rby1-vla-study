@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "stage": "analysis",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "joint-delta",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/vla/analyze_joint_delta.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/joint_delta_20261203",
+    "--append-html"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/joint_delta_20261203/logs/analysis_attempt01.log",
+  "log_sha256": "2f7688cd0b1e11bd9049fbed222077be807603b2560f4c7a9488313198bed84d",
+  "finished_at": "2026-12-03T21:47:58+09:00",
+  "elapsed_seconds": 30.24310154200066,
+  "peak_gpu_mib": 0
+}
