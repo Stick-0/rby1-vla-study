@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-04T15:36:23.759965+09:00",
+  "cpu_check_count": 70,
+  "checks": [
+    {
+      "name": "test_strategy_replacement_pipeline.py",
+      "returncode": 0,
+      "elapsed_seconds": 0.42,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_20261203/cpu_logs/test_strategy_replacement_pipeline.py.log",
+      "log_sha256": "1dcb856bb8497b8e0f40fd7a935ca535ace38c166102ac1d1913569c6234fb9c",
+      "check_count": 9
+    },
+    {
+      "name": "test_strategy_replacement_data.py",
+      "returncode": 0,
+      "elapsed_seconds": 11.98,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_20261203/cpu_logs/test_strategy_replacement_data.py.log",
+      "log_sha256": "b1de91d46234b5050ec742c3c35af411c5475ef1ace5d14002015694f50b696e",
+      "check_count": 4
+    },
+    {
+      "name": "test_oracle_strategy_pickplace.py",
+      "returncode": 0,
+      "elapsed_seconds": 2.05,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_20261203/cpu_logs/test_oracle_strategy_pickplace.py.log",
+      "log_sha256": "3944ee9068af54a39ca7477358eae16df46c4fc0977117cae7124b64be6b2aca",
+      "check_count": 8
+    },
+    {
+      "name": "test_analyze_strategy_replacement.py",
+      "returncode": 0,
+      "elapsed_seconds": 10.06,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_20261203/cpu_logs/test_analyze_strategy_replacement.py.log",
+      "log_sha256": "e3928f45fe4ab7080eaf9e000b48bbb77eca572cdabdcac33f84783afacd436d",
+      "check_count": 8
+    },
+    {
+      "name": "test_oracle_strategy_drawer.py",
+      "returncode": 0,
+      "check_count": 15,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_20261203/cpu_logs/test_oracle_strategy_drawer.py.log",
+      "log_sha256": "45adf9eebf9b37782443693e286be0cab3226ea1bab9a8051d638a7af5f716e9"
+    },
+    {
+      "name": "test_oracle_strategy_drawer_v2.py",
+      "returncode": 0,
+      "elapsed_seconds": 0.39,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v2_20261204/cpu_logs/test_oracle_strategy_drawer_v2.py.log",
+      "log_sha256": "92388db1a1219fb93683d1399f8ad5afdc5dccd73a37c0709f99190a27eef887",
+      "check_count": 12
+    },
+    {
+      "name": "test_strategy_replacement_v2.py",
+      "returncode": 0,
+      "elapsed_seconds": 0.09,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v2_20261204/cpu_logs/test_strategy_replacement_v2.py.log",
+      "log_sha256": "b7ab950f0abb2f660e6965da191d0222fa88a8b3e6072124feae9a2e6084660f",
+      "check_count": 2
+    },
+    {
+      "name": "test_oracle_strategy_drawer_v3.py",
+      "returncode": 0,
+      "elapsed_seconds": 0.12,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/cpu_logs/test_oracle_strategy_drawer_v3.py.log",
+      "log_sha256": "e375a112869c0ff5cc46f3d71c8e7de1306a4d4cacd8e77ffff0dc74ae90ff0c",
+      "check_count": 10
+    },
+    {
+      "name": "test_strategy_replacement_v3.py",
+      "returncode": 0,
+      "elapsed_seconds": 0.09,
+      "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/cpu_logs/test_strategy_replacement_v3.py.log",
+      "log_sha256": "b7ab950f0abb2f660e6965da191d0222fa88a8b3e6072124feae9a2e6084660f",
+      "check_count": 2
+    }
+  ],
+  "storage_integration": {
+    "receipt": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_20261203/cpu_logs/original_export_integration.json",
+    "sha256": "3744ccb75db72ef196bd8e887c308aad80cc8885109350d430ead59f21d2d9c3",
+    "scope": "Original-data storage fixture only; NOT new method physical validation"
+  },
+  "source_sha256": {
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/collect_strategy_replacement.py": "bac4a8f52e88e66060a047b442f148f7546c84de54d057f924a7dfb2008b802c",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer.py": "dfc20c687184d2e5f987e2c46773753b1a276449f0a4f349aa02ec76aebaae84",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_pickplace.py": "33f5afd639b0f658140341dc733394372fcd1b64575b0db7d088783a0ab8e114",
+    "/home/jm/robot_sim/vla/analyze_strategy_replacement.py": "21fa990857c27092110b4f070d7f388b078c8e7fa91dde62259fd99e01466ef3",
+    "/home/jm/robot_sim/vla/export_strategy_episode.py": "4a79e348b51ea8a4e028d1cbf21923587b9d02863cb0b56881034e7ae6cada6d",
+    "/home/jm/robot_sim/vla/prepare_strategy_replacement.py": "fb5d23c183b83891dfbe26cebcbbae96d5386ac9ebde23a1ce1d5517fb622c83",
+    "/home/jm/robot_sim/vla/resume_strategy_replacement.sh": "d548bff000f1080997dd7f38265dfbdbc7fe40eb032ad3a03222dec7df2508d0",
+    "/home/jm/robot_sim/vla/run_strategy_replacement_pipeline.py": "2fa5d33d18b0c3c8ee37e23c922d824c05ac9469c7cce02243db7340178d364d",
+    "/home/jm/robot_sim/vla/strategy_replacement_io.py": "b61745060c1d44e60a678e98634828c2f206e8c96a73e914a282088f53c7a22b",
+    "/home/jm/robot_sim/vla/test_analyze_strategy_replacement.py": "49844f619d187632d6ebf5ca72be5d550fad1d67bc4362e420789f7bbb662833",
+    "/home/jm/robot_sim/vla/test_oracle_strategy_drawer.py": "eb920a016fd0a934e25ad2cb3da99a99c20589daf5721d1a7f5e7655c7ae57a8",
+    "/home/jm/robot_sim/vla/test_oracle_strategy_pickplace.py": "7ae625af9d4a4f6faf3286a53430dbb2f17f5f52b1dfe34170884a66e84e2032",
+    "/home/jm/robot_sim/vla/test_strategy_replacement_data.py": "f232978f0721fc61fcb032f960ee2a809717a9012be6c1542cf1681596786108",
+    "/home/jm/robot_sim/vla/test_strategy_replacement_pipeline.py": "1af15cd3fe3f6d5a2328190583226bd4cb58c08878bbd4a13fc7a9c69a92c8ee",
+    "/home/jm/robot_sim/vla/train_strategy_replacement.py": "98adde72858123e7be86cf832a03cf3cd553fa18218f98cdf7477f422eb63c21",
+    "/home/jm/robot_sim/vla/run_strategy_replacement_v2.py": "cafb66240ddd38dfd5e0b0aeef1789e0a8ff47b97f34e51f14bda42e326efcee",
+    "/home/jm/robot_sim/vla/resume_strategy_replacement_v2.sh": "8a0247e6eaa3ee85c38e1388c09caebe2daaad0a1a858a8509075d245df68c97",
+    "/home/jm/robot_sim/vla/test_strategy_replacement_v2.py": "66138280cfa34cf2d8f959a474a2786c624917c28111c5507f626ac6b167cac1",
+    "/home/jm/robot_sim/vla/test_oracle_strategy_drawer_v2.py": "de1b43939bb0965e2e0fb4fc0af884eda870666082a0df6e496403ad45ce5f23",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/collect_strategy_replacement_v2.py": "d0450309d4dda2d122b04f567dd827e89177f9440256de405a441feb41276c2f",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v2.py": "e19590509574923a34794934ea3b3435c589a2bb97128340fd76c5657b1ca81c",
+    "/home/jm/robot_sim/vla/run_strategy_replacement_v3.py": "6fe1605cb6c472777b18de6102fe7bf6c57ee15860eb4fd7b4515baccca1d15a",
+    "/home/jm/robot_sim/vla/resume_strategy_replacement_v3.sh": "3eb374bba76f91450110866fe7b6029876457cf8ae5e8b559adde2dd14e76461",
+    "/home/jm/robot_sim/vla/test_strategy_replacement_v3.py": "901051fc8886f0fcdd12b61e8e223b542f9f2fd3537222a2b632bd6ab890ce5c",
+    "/home/jm/robot_sim/vla/test_oracle_strategy_drawer_v3.py": "2f0b91ccda03dc551ba82a8a42ed3d8e3dfea465b845fb5013832530d50dc6d7",
+    "/home/jm/robot_sim/vla/probe_strategy_drawer_candidate.py": "413a014ab92d6e7b80ae5d99a923683347d3e0fcbdbb82eaa9141c930f578541",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/collect_strategy_replacement_v3.py": "6dded483d1b4aa113f573d61101572467b7bb5123da35f8c5d5fbe3b78d13aca",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v3.py": "da101108a2ddb26944914d4a8566b8c5926385343ca3c70a113abe8d07ea4302"
+  },
+  "physical_method_validation": "One non-training T7 live probe passed including original final success and zero self-contact; all four recorded/export-validated pilots still required",
+  "inherited_checks_from": {
+    "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v2_20261204/cpu_checks.json",
+    "sha256": "3db08094aaa24872fd9241b5dddc367ce7dd0ef31547ef75588079cc6c54753e",
+    "reason": "All previously checked source and log hashes unchanged"
+  }
+}

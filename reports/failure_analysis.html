@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SmolVLA 평가 실패 분석 · T1–T10</title>
 <style>
 :root{--ink:#18293c;--muted:#5c6b7c;--teal:#237e80;--orange:#dc7949;--line:#dce3e9;--paper:#fff;--bg:#f3f6f8}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 'Noto Sans CJK KR','Malgun Gothic',sans-serif}a{color:#166c85;text-underline-offset:3px}header{background:#122b3b;color:#fff;padding:55px max(24px,calc((100vw - 1160px)/2)) 44px}.eyebrow{letter-spacing:.16em;font-size:12px;font-weight:700;color:#94d2cc}h1{font-size:clamp(29px,4vw,46px);line-height:1.25;margin:13px 0 16px;letter-spacing:-.045em}header p{max-width:850px;color:#cddce6;margin:9px 0}.runline{font-size:12px;color:#a9c0d0;margin-top:24px}main{max-width:1210px;margin:auto;padding:26px 24px 70px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}nav a{font-size:13px;text-decoration:none;padding:7px 12px;background:#fff;border:1px solid var(--line);border-radius:6px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:12px}.card{padding:22px}.metric{font-size:35px;font-weight:750;line-height:1.35;letter-spacing:-.04em}.card small{color:var(--muted);font-size:12px}.card .label{font-size:13px;color:var(--muted)}section{margin-top:32px}.panel{padding:28px;margin-top:18px}h2{font-size:25px;letter-spacing:-.035em;margin:0 0 14px}h3{font-size:18px;letter-spacing:-.02em;margin:6px 0 10px}p{margin:10px 0}.lede{font-size:18px;font-weight:650}.muted,.caption{color:var(--muted);font-size:13px}.badge{display:inline-block;padding:2px 9px;background:#edf5f3;color:#206d68;border-radius:5px;font-size:11px;font-weight:700;margin-right:7px}.badge.hypo{background:#fff1e6;color:#96501d}.grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.finding{background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);padding:24px;border-radius:8px}.finding .big{font-size:32px;font-weight:700;letter-spacing:-.04em}.callout{border-left:4px solid var(--teal);background:#edf6f5;padding:15px 19px;margin:18px 0}.warning{border-left-color:var(--orange);background:#fff5ed}.chart svg{max-width:100%;height:auto;display:block}.stage{margin:17px 0}.stage>div:first-child{display:flex;align-items:center;font-size:13px}.stage i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}.stage b{margin-left:auto}.stage b span{font-weight:400;color:var(--muted);margin-left:8px}.rail{height:8px;background:#eef1f5;border-radius:4px;margin-top:7px;overflow:hidden}.rail span{height:100%;display:block}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}thead th{background:#edf2f5;white-space:nowrap;font-size:12px}tbody th{font-weight:750}.num{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}.note{min-width:255px}.total{background:#f4f8f8;font-weight:700;text-align:center}.total td{text-align:center}.priority td:first-child{font-weight:750;white-space:nowrap}.priority td{min-width:135px}.case{background:#fff;border:1px solid var(--line);border-radius:8px;margin:10px 0;padding:15px 18px}.case summary{cursor:pointer;font-weight:700}.case summary span{float:right;font-size:12px;color:var(--muted);font-weight:400}.case img{width:100%;border-radius:6px}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:15px 0}select,input,button{font:inherit;font-size:13px;border:1px solid #bbc8d1;border-radius:5px;padding:8px 11px;background:#fff;color:var(--ink)}button{cursor:pointer}button:hover{background:#edf5f5}button:disabled{opacity:.45;cursor:default}#episodeTable{font-size:12px}#episodeTable td:nth-child(5){min-width:310px}#episodeTable details{color:var(--muted);font-size:11px}code,pre{font-family:'DejaVu Sans Mono',monospace;font-size:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:18px;background:#132c3b;color:#e2edf0;border-radius:8px}ul{padding-left:22px}.sources{columns:2;column-gap:35px}.sources li{break-inside:avoid;margin:5px 0}footer{font-size:12px;color:var(--muted);padding-top:20px;border-top:1px solid var(--line);margin-top:30px}noscript{display:block;padding:15px;background:#fff0dd}@media(max-width:760px){header{padding:32px 22px}.cards{grid-template-columns:repeat(2,1fr)}.grid2,.grid3{grid-template-columns:1fr}.panel{padding:20px}.metric{font-size:30px}.sources{columns:1}.case summary span{float:none;display:block}main{padding:22px 14px}.priority{min-width:850px}}@media print{body{background:#fff;font-size:11px}header{padding:20px;background:#122b3b!important;print-color-adjust:exact}h1{font-size:28px}main{padding:0}.panel,.card,.finding{break-inside:avoid}nav,.controls,#episodeTable,.pager,.case:not([open]){display:none}section{margin-top:18px}.sources{columns:2}a{color:inherit}.grid3{grid-template-columns:1fr 1fr 1fr}.caption{font-size:10px}}
-</style></head><body><aside style="padding:18px;margin:18px;background:#fff4d9;border:1px solid #d5b86b;color:#20304a">공개용 보존본 · 2026-12-04. 수치와 해석은 원본을 보존했습니다. 미포함 영상·NPZ 링크는 로컬 자료 안내로 연결됩니다. 전체 실험 목록은 <a href="../docs/EXPERIMENTS.md">실험 기록</a>을 참고하세요.</aside>
+</style></head><body><aside style="padding:18px;margin:18px;background:#fff4d9;border:1px solid #d5b86b;color:#20304a">공개용 보존본 · 2026-12-05. 수치와 해석은 원본을 보존했습니다. 미포함 영상·NPZ 링크는 로컬 자료 안내로 연결됩니다. 전체 실험 목록은 <a href="../docs/EXPERIMENTS.md">실험 기록</a>을 참고하세요.</aside>
 <header><div class="eyebrow">RB-Y1 · SMOLVLA · EVALUATION REVIEW</div><h1>실패는 어디에서 반복되는가</h1><p>25,000 step 체크포인트의 T1–T10 평가 로그와 500개 동작 기록을 분석했습니다.<br>주요 병목은 물체를 들어 올리는 단계, 서랍 조작의 완료 여유, 복합 과제의 부분 완료입니다.</p><div class="runline">평가 2026.11.26 13:35 → 11.27 02:18 KST · 분석 2026.11.27 · 고정 seed 100000–100049 / 과제당 50회</div></header>
 <main><nav><a href="#overview">평가 결과</a><a href="#patterns">실패 분포</a><a href="#diagnosis">핵심 진단</a><a href="#experiments">원인 가설·실험</a><a href="#videos">영상 근거</a><a href="#episodes">226회 상세</a><a href="#method">방법·출처</a></nav>
 <div class="cards"><div class="card"><div class="label">전체 성공률</div><div class="metric">54.8%</div><small>274 성공 / 500 평가</small></div><div class="card"><div class="label">실패 에피소드</div><div class="metric">226회</div><small>모두 해당 과제 horizon에 도달</small></div><div class="card"><div class="label">T3·T7·T10 실패 집중도</div><div class="metric">54.0%</div><small>122 / 226회 · 세 과제 우선 분석</small></div><div class="card"><div class="label">자동 분류상 파지·들기</div><div class="metric">49.1%</div><small>111 / 226회 · 근사 진단값</small></div></div>
@@ -1397,4 +1397,83 @@ L 662.363125 56.281875
   }
 }</pre>
 <p>실패 단계는 같은 사후 진단 분류기 결과이며 공식 성공 판정이 아니다. clip 비율은 각 실행의 전체 행동 수를 분모로 한다. 추론 시간은 select_action 구간의 실측 합계로, 에피소드 길이·GPU 상태에 영향을 받아 하드웨어 성능 비교로 해석하지 않는다. 250개 신규 NPZ에서 예측50/실행15, 청크 경계 기준각, 복원식, 그리퍼·물리 clipping·commit SHA를 검증했다.</p></section>
+<section id="grasp-strategy-replacement-20261203"><h2>T3·T4·T7·T10 수집 동작 교체 후 절대 행동 재학습</h2>
+<p>T3·T4·T7·T10은 새 수집 전략으로 원래 성공 조건과 전략 검증을 통과한 시연을 각 50개씩 모았다. 나머지 6개 태스크의 기존 시연 각 50개를 그대로 유지했다. 총 500개(원본 300개+신규 200개)로 공개 smolvla_base에서 25,000스텝을 새로 학습했다. 배치 16, 학습 seed 1000, 기존 손실·optimizer·scheduler를 유지했다.</p>
+<p><strong>수집 동작:</strong> T3 케첩은 위에서 내려찍는 파지 없이 수평 측면으로 접근해 잡았다. T10의 두 캔은 수평 기준 아래로 35° 기울인 사선 측면으로 접근해 잡았다. T4·T7 서랍은 그리퍼를 완전히 벌린 채 한 손가락만 손잡이 틈에 수직으로 삽입한 뒤 바깥으로 당겼다. 양 손가락으로 집는 동작으로 전환하는 fallback은 없다. T4: 손목 축 명령 8°, 측정 허용 한계 10°; T7: 손목 축 명령 8°, 측정 허용 한계 10°. T4의 작은 손목 기울기는 IK 접근성을 위한 것으로, 삽입 경로는 수직이고 측정 축 각도를 별도로 검증했다.</p>
+<p>명령만으로 요청한 파지 방법을 달성했다고 간주하지 않았다. 측면 파지는 실제 TCP 접근·자세·물체와 손의 연속 동반 상승을 확인했고, 서랍은 한 손가락의 배타적 삽입·접촉과 당기는 동안의 열림을 확인했다. 원래 성공 판정, 방법 측정 gate와 자기 충돌 검사를 모두 통과한 시연만 사용했다. 파일럿은 태스크당 3개, 본 수집은 50개 성공을 목표로 하고 한 layout seed는 한 번만 시도했다.</p>
+<p>입력은 현재 RGB 3개·관절 상태 16D·언어, 출력은 팔 절대 관절 목표 14개와 기존 그리퍼 명령 2개다. 50개 행동을 예측하고 50개를 실행한다. 증분 행동·GT 입력·관측기·추가 관절 속도 제한은 적용하지 않았다. 정규화 통계는 교체 후 500개 데이터로 다시 계산했다.</p>
+<p><strong>원래 절대 행동 모델 126/250 (50.4%) → 수집 동작 교체 모델 147/250 (58.8%), +8.4%p.</strong> 이번 실행의 성공 횟수는 늘었다.</p>
+<p>T1~T10 각 25회, 동일한 공개 layout seed 100000~100024와 기존 horizon·success_original을 사용했다. 실패→성공 60쌍, 성공→실패 39쌍; 양측 exact McNemar p=0.0438753.</p>
+<ul><li>수집 동작 교체 4개: 24/100 → 53/100, +29.0%p; exact McNemar p=8.1713e-05</li><li>원본 시연 유지 6개: 102/150 → 94/150, -5.3%p; exact McNemar p=0.302</li></ul>
+<table><thead><tr><th>태스크</th><th>시연</th><th>원래 모델</th><th>교체 모델</th><th>차이</th><th>실패→성공 / 성공→실패</th><th>exact p</th></tr></thead><tbody><tr><td>T1</td><td>유지</td><td>18/25</td><td>16/25</td><td>-8.0%p</td><td>2 / 4</td><td>0.6875</td></tr><tr><td>T2</td><td>유지</td><td>10/25</td><td>14/25</td><td>+16.0%p</td><td>5 / 1</td><td>0.21875</td></tr><tr><td>T3</td><td>교체</td><td>5/25</td><td>19/25</td><td>+56.0%p</td><td>14 / 0</td><td>0.00012207</td></tr><tr><td>T4</td><td>교체</td><td>10/25</td><td>6/25</td><td>-16.0%p</td><td>4 / 8</td><td>0.3877</td></tr><tr><td>T5</td><td>유지</td><td>17/25</td><td>17/25</td><td>+0.0%p</td><td>4 / 4</td><td>1</td></tr><tr><td>T6</td><td>유지</td><td>24/25</td><td>25/25</td><td>+4.0%p</td><td>1 / 0</td><td>1</td></tr><tr><td>T7</td><td>교체</td><td>5/25</td><td>8/25</td><td>+12.0%p</td><td>6 / 3</td><td>0.50781</td></tr><tr><td>T8</td><td>유지</td><td>21/25</td><td>13/25</td><td>-32.0%p</td><td>3 / 11</td><td>0.057373</td></tr><tr><td>T9</td><td>유지</td><td>12/25</td><td>9/25</td><td>-12.0%p</td><td>4 / 7</td><td>0.54883</td></tr><tr><td>T10</td><td>교체</td><td>4/25</td><td>20/25</td><td>+64.0%p</td><td>17 / 1</td><td>0.00014496</td></tr></tbody></table>
+<p>평가 seed를 맞춘 대응 비교이며, 동일 모델의 설정만 바꾼 비교는 아니다. 데이터의 길이·분포·정규화와 학습 중 표본 순서가 함께 달라진다. 공유 모델을 다시 학습하므로 유지한 6개 태스크의 성공률도 달라질 수 있다. 유지 그룹은 학습 영향을 받지 않는 독립 대조군이 아니다. 단일 학습 seed와 단일 rollout에 기반하므로 전략 자체의 인과 효과나 일반적 우월성을 확정하지 않는다. 태스크별·그룹별 p값은 탐색적이며 다중비교 보정하지 않았다.</p>
+<h3>수집 시도와 채택률</h3><table><thead><tr><th>단계</th><th>태스크</th><th>채택 / 시도</th><th>방법 gate 실패</th><th>원래 성공 미달</th><th>자기 충돌</th><th>중단</th></tr></thead><tbody><tr><td>파일럿</td><td>T3</td><td>3/3 (100.0%)</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>파일럿</td><td>T4</td><td>3/3 (100.0%)</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>파일럿</td><td>T7</td><td>3/6 (50.0%)</td><td>0</td><td>3</td><td>2</td><td>0</td></tr><tr><td>파일럿</td><td>T10</td><td>3/3 (100.0%)</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>본 수집</td><td>T3</td><td>50/50 (100.0%)</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>본 수집</td><td>T4</td><td>50/50 (100.0%)</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>본 수집</td><td>T7</td><td>50/61 (82.0%)</td><td>0</td><td>11</td><td>9</td><td>0</td></tr><tr><td>본 수집</td><td>T10</td><td>50/55 (90.9%)</td><td>4</td><td>4</td><td>0</td><td>0</td></tr></tbody></table>
+<p>실패 사유 집계는 서로 겹칠 수 있다. 새 데이터는 성공과 방법 gate를 모두 통과한 시도만 채택했으므로 선택된 layout과 시연 길이의 분포도 달라질 수 있다. 수집 채택률을 학습 모델의 평가 성공률과 혼동하지 않는다. 중단 시도도 분모에 포함한다.</p>
+<pre>{
+  &quot;pilot&quot;: {
+    &quot;T3&quot;: {
+      &quot;전체 거부 단계&quot;: {},
+      &quot;방법 실패 단계&quot;: {}
+    },
+    &quot;T4&quot;: {
+      &quot;전체 거부 단계&quot;: {},
+      &quot;방법 실패 단계&quot;: {}
+    },
+    &quot;T7&quot;: {
+      &quot;전체 거부 단계&quot;: {
+        &quot;hold&quot;: 3
+      },
+      &quot;방법 실패 단계&quot;: {}
+    },
+    &quot;T10&quot;: {
+      &quot;전체 거부 단계&quot;: {},
+      &quot;방법 실패 단계&quot;: {}
+    }
+  },
+  &quot;official&quot;: {
+    &quot;T3&quot;: {
+      &quot;전체 거부 단계&quot;: {},
+      &quot;방법 실패 단계&quot;: {}
+    },
+    &quot;T4&quot;: {
+      &quot;전체 거부 단계&quot;: {},
+      &quot;방법 실패 단계&quot;: {}
+    },
+    &quot;T7&quot;: {
+      &quot;전체 거부 단계&quot;: {
+        &quot;hold&quot;: 11
+      },
+      &quot;방법 실패 단계&quot;: {}
+    },
+    &quot;T10&quot;: {
+      &quot;전체 거부 단계&quot;: {
+        &quot;hold&quot;: 1,
+        &quot;alphabet_soup:retreat&quot;: 3,
+        &quot;start&quot;: 1
+      },
+      &quot;방법 실패 단계&quot;: {
+        &quot;alphabet_soup:retreat&quot;: 3,
+        &quot;start&quot;: 1
+      }
+    }
+  }
+}</pre>
+<h3>실패 단계 집계</h3><pre>{
+  &quot;baseline&quot;: {
+    &quot;grasp&quot;: 60,
+    &quot;transport&quot;: 14,
+    &quot;place&quot;: 45,
+    &quot;timeout&quot;: 2,
+    &quot;approach&quot;: 3
+  },
+  &quot;candidate&quot;: {
+    &quot;grasp&quot;: 50,
+    &quot;transport&quot;: 14,
+    &quot;place&quot;: 25,
+    &quot;timeout&quot;: 8,
+    &quot;approach&quot;: 6
+  }
+}</pre>
+<p>접근·파지·운반·배치·시간 초과 분류는 기존 trace 분류기의 사후 진단이며 공식 성공 판정이 아니다. baseline에는 추가 성공 스냅샷 계측이 없으므로 단계 집계는 양쪽에 공통으로 저장된 trace만 사용했다. 250개 신규 NPZ의 행동 차원·유한값·action50 재계획·원래 성공 latch·horizon·해시를 검증했다. 실제 물리 관절값과 모델 명령값의 오차는 이 평가기의 저장 항목만으로 판단하지 않는다.</p>
+<p>학습 데이터 215,641프레임. 최종 학습 attempt=0, 마지막 resume 시작 step=0. 재개가 있었다면 optimizer·scheduler·RNG는 복원하지만 DataLoader sampler 위치의 완전한 재현은 보장하지 않는다.</p></section>
 </body></html>

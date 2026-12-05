@@ -1,0 +1,828 @@
+{
+  "status": "COMPLETE",
+  "results": [
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": -8.0,
+      "y_offset": -0.015,
+      "target": [
+        0.5521834970283938,
+        0.16565891072283978,
+        1.0147738565239286
+      ],
+      "rotation": [
+        [
+          0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.009113341411045361,
+        "bar_rear_clearance_m": 0.002530105080722711,
+        "panel_front_clearance_m": 0.01109138052750358,
+        "aperture_lateral_clearance_m": 0.014244917640400784,
+        "support_clearance_m": 0.01470563699487809,
+        "other_finger_front_clearance_m": 0.06246083137839464,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.048964889047725994, 0.20926880432891876)\")",
+      "elapsed_seconds": 26.490507174981758
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": -8.0,
+      "y_offset": 0.0,
+      "target": [
+        0.5521834970283938,
+        0.18065891072283977,
+        1.0147738565239286
+      ],
+      "rotation": [
+        [
+          0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.009113341411045361,
+        "bar_rear_clearance_m": 0.002530105080722711,
+        "panel_front_clearance_m": 0.01109138052750358,
+        "aperture_lateral_clearance_m": 0.029244917640399687,
+        "support_clearance_m": 0.029705636994876994,
+        "other_finger_front_clearance_m": 0.06246083137839464,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.043668338649141325, 0.1855918762124068)\")",
+      "elapsed_seconds": 25.71351019301801
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": -8.0,
+      "y_offset": 0.015,
+      "target": [
+        0.5521834970283938,
+        0.19565891072283975,
+        1.0147738565239286
+      ],
+      "rotation": [
+        [
+          0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.009113341411045361,
+        "bar_rear_clearance_m": 0.002530105080722711,
+        "panel_front_clearance_m": 0.01109138052750358,
+        "aperture_lateral_clearance_m": 0.014244917640399701,
+        "support_clearance_m": 0.014705636994877008,
+        "other_finger_front_clearance_m": 0.06246083137839464,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.03831244682803251, 0.1623618885192638)\")",
+      "elapsed_seconds": 24.416344269993715
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": 0.0,
+      "y_offset": -0.015,
+      "target": [
+        0.555982070801459,
+        0.16565891072283978,
+        1.0224517207438235
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.007999961674212908,
+        "bar_rear_clearance_m": 0.003803322371431106,
+        "panel_front_clearance_m": 0.0049077568331606924,
+        "aperture_lateral_clearance_m": 0.014389864294214155,
+        "support_clearance_m": 0.014846099959604314,
+        "other_finger_front_clearance_m": 0.06341455506365146,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.05843198311447459, 0.25825447971946075)\")",
+      "elapsed_seconds": 30.44762842199998
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": 0.0,
+      "y_offset": 0.0,
+      "target": [
+        0.555982070801459,
+        0.18065891072283977,
+        1.0224517207438235
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.007999961674212908,
+        "bar_rear_clearance_m": 0.003803322371431106,
+        "panel_front_clearance_m": 0.0049077568331606924,
+        "aperture_lateral_clearance_m": 0.029389864294213114,
+        "support_clearance_m": 0.029846099959603245,
+        "other_finger_front_clearance_m": 0.06341455506365146,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.05371053139841057, 0.23604857223835435)\")",
+      "elapsed_seconds": 33.04850213899044
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": 0.0,
+      "y_offset": 0.015,
+      "target": [
+        0.555982070801459,
+        0.19565891072283975,
+        1.0224517207438235
+      ],
+      "rotation": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.007999961674212908,
+        "bar_rear_clearance_m": 0.003803322371431106,
+        "panel_front_clearance_m": 0.0049077568331606924,
+        "aperture_lateral_clearance_m": 0.014389864294213128,
+        "support_clearance_m": 0.01484609995960326,
+        "other_finger_front_clearance_m": 0.06341455506365146,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.04896275037855727, 0.2144458708475983)\")",
+      "elapsed_seconds": 29.14589380400139
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": 8.0,
+      "y_offset": -0.015,
+      "target": [
+        0.5608122292879179,
+        0.16565891072283978,
+        1.0295262052256957
+      ],
+      "rotation": [
+        [
+          0.9902680687415704,
+          0.0,
+          0.13917310096006544
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": false,
+        "collision_free": false,
+        "tip_depth_below_bar_top_m": 0.00786078171786464,
+        "bar_rear_clearance_m": 0.0038811827747475824,
+        "panel_front_clearance_m": -0.0015617140884566227,
+        "aperture_lateral_clearance_m": 0.014396706134592013,
+        "support_clearance_m": 0.014857425489069376,
+        "other_finger_front_clearance_m": 0.05817822709346454,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": false,
+      "elapsed_seconds": 0.0016292149957735091
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": 8.0,
+      "y_offset": 0.0,
+      "target": [
+        0.5608122292879179,
+        0.18065891072283977,
+        1.0295262052256957
+      ],
+      "rotation": [
+        [
+          0.9902680687415704,
+          0.0,
+          0.13917310096006544
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": false,
+        "collision_free": false,
+        "tip_depth_below_bar_top_m": 0.00786078171786464,
+        "bar_rear_clearance_m": 0.0038811827747475824,
+        "panel_front_clearance_m": -0.0015617140884566227,
+        "aperture_lateral_clearance_m": 0.029396706134591166,
+        "support_clearance_m": 0.0298574254890685,
+        "other_finger_front_clearance_m": 0.05817822709346454,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": false,
+      "elapsed_seconds": 0.0013742299925070256
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l1",
+      "mirrored": false,
+      "pitch": 8.0,
+      "y_offset": 0.015,
+      "target": [
+        0.5608122292879179,
+        0.19565891072283975,
+        1.0295262052256957
+      ],
+      "rotation": [
+        [
+          0.9902680687415704,
+          0.0,
+          0.13917310096006544
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": false,
+        "collision_free": false,
+        "tip_depth_below_bar_top_m": 0.00786078171786464,
+        "bar_rear_clearance_m": 0.0038811827747475824,
+        "panel_front_clearance_m": -0.0015617140884566227,
+        "aperture_lateral_clearance_m": 0.01439670613459118,
+        "support_clearance_m": 0.014857425489068515,
+        "other_finger_front_clearance_m": 0.05817822709346454,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": false,
+      "elapsed_seconds": 0.0013482149806804955
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": -8.0,
+      "y_offset": -0.015,
+      "target": [
+        0.5521834970283938,
+        0.16565891072283978,
+        1.0147738565239286
+      ],
+      "rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.00911334151113008,
+        "bar_rear_clearance_m": 0.002530104095097796,
+        "panel_front_clearance_m": 0.011091379815364899,
+        "aperture_lateral_clearance_m": 0.014244917394596351,
+        "support_clearance_m": 0.014705636748394424,
+        "other_finger_front_clearance_m": 0.0624608320905341,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.06253665801297016, 0.2975288893072511)\")",
+      "elapsed_seconds": 22.532398657000158
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": -8.0,
+      "y_offset": 0.0,
+      "target": [
+        0.5521834970283938,
+        0.18065891072283977,
+        1.0147738565239286
+      ],
+      "rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.00911334151113008,
+        "bar_rear_clearance_m": 0.002530104095097796,
+        "panel_front_clearance_m": 0.011091379815364899,
+        "aperture_lateral_clearance_m": 0.029244917394596337,
+        "support_clearance_m": 0.02970563674839441,
+        "other_finger_front_clearance_m": 0.0624608320905341,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.0579126178485005, 0.2749859359144288)\")",
+      "elapsed_seconds": 25.31868505998864
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": -8.0,
+      "y_offset": 0.015,
+      "target": [
+        0.5521834970283938,
+        0.19565891072283975,
+        1.0147738565239286
+      ],
+      "rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.00911334151113008,
+        "bar_rear_clearance_m": 0.002530104095097796,
+        "panel_front_clearance_m": 0.011091379815364899,
+        "aperture_lateral_clearance_m": 0.01424491788620419,
+        "support_clearance_m": 0.014705637241360897,
+        "other_finger_front_clearance_m": 0.0624608320905341,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.05324253077553273, 0.25250690435766515)\")",
+      "elapsed_seconds": 23.36272182301036
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": 0.0,
+      "y_offset": -0.015,
+      "target": [
+        0.555982070801459,
+        0.16565891072283978,
+        1.0224517207438235
+      ],
+      "rotation": [
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.007999961674212908,
+        "bar_rear_clearance_m": 0.0038033214080698263,
+        "panel_front_clearance_m": 0.004907756241110284,
+        "aperture_lateral_clearance_m": 0.014389864031948835,
+        "support_clearance_m": 0.014846099697339021,
+        "other_finger_front_clearance_m": 0.06341455640061122,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.06908741999237628, 0.32732647103437007)\")",
+      "elapsed_seconds": 26.864385667984607
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": 0.0,
+      "y_offset": 0.0,
+      "target": [
+        0.555982070801459,
+        0.18065891072283977,
+        1.0224517207438235
+      ],
+      "rotation": [
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.007999961674212908,
+        "bar_rear_clearance_m": 0.0038033214080698263,
+        "panel_front_clearance_m": 0.004907756241110284,
+        "aperture_lateral_clearance_m": 0.029389863944527306,
+        "support_clearance_m": 0.02984609960991741,
+        "other_finger_front_clearance_m": 0.06341455640061122,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.06436693530543344, 0.30437607058581906)\")",
+      "elapsed_seconds": 30.702361703995848
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": 0.0,
+      "y_offset": 0.015,
+      "target": [
+        0.555982070801459,
+        0.19565891072283975,
+        1.0224517207438235
+      ],
+      "rotation": [
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.007999961674212908,
+        "bar_rear_clearance_m": 0.0038033214080698263,
+        "panel_front_clearance_m": 0.004907756241110284,
+        "aperture_lateral_clearance_m": 0.01438986394452732,
+        "support_clearance_m": 0.014846099609917424,
+        "other_finger_front_clearance_m": 0.06341455640061122,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": true,
+      "corridor_error": "StrategyRejected(\"No continuous upright insertion/pull IK corridor; best residual=('above', 0.05961121774431162, 0.2814877024283479)\")",
+      "elapsed_seconds": 28.406543452001642
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": 8.0,
+      "y_offset": -0.015,
+      "target": [
+        0.5608122292879179,
+        0.16565891072283978,
+        1.0295262052256957
+      ],
+      "rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": false,
+        "collision_free": false,
+        "tip_depth_below_bar_top_m": 0.007860781817949247,
+        "bar_rear_clearance_m": 0.003881182062608124,
+        "panel_front_clearance_m": -0.0015617146938772253,
+        "aperture_lateral_clearance_m": 0.014396706468040338,
+        "support_clearance_m": 0.014857425823196935,
+        "other_finger_front_clearance_m": 0.05817822830224306,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": false,
+      "elapsed_seconds": 0.001499067002441734
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": 8.0,
+      "y_offset": 0.0,
+      "target": [
+        0.5608122292879179,
+        0.18065891072283977,
+        1.0295262052256957
+      ],
+      "rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": false,
+        "collision_free": false,
+        "tip_depth_below_bar_top_m": 0.007860781817949247,
+        "bar_rear_clearance_m": 0.003881182062608124,
+        "panel_front_clearance_m": -0.0015617146938772253,
+        "aperture_lateral_clearance_m": 0.02939670580114248,
+        "support_clearance_m": 0.029857425154940498,
+        "other_finger_front_clearance_m": 0.05817822830224306,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": false,
+      "elapsed_seconds": 0.001371902006212622
+    },
+    {
+      "side": "left",
+      "selected_finger": "ee_finger_l2",
+      "mirrored": true,
+      "pitch": 8.0,
+      "y_offset": 0.015,
+      "target": [
+        0.5608122292879179,
+        0.19565891072283975,
+        1.0295262052256957
+      ],
+      "rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry": {
+        "single_finger_inside_hole": false,
+        "collision_free": false,
+        "tip_depth_below_bar_top_m": 0.007860781817949247,
+        "bar_rear_clearance_m": 0.003881182062608124,
+        "panel_front_clearance_m": -0.0015617146938772253,
+        "aperture_lateral_clearance_m": 0.014396705801142495,
+        "support_clearance_m": 0.014857425154940512,
+        "other_finger_front_clearance_m": 0.05817822830224306,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "pull_m": 0.225,
+      "geometry_sweep_pass": false,
+      "elapsed_seconds": 0.0013777159911114722
+    }
+  ],
+  "limitation": "CPU full authored finger mesh and kinematic reachability only; no physical/contact/self-collision validity claim."
+}

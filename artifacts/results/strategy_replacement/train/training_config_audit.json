@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "baseline_train_config_sha256": "44338ba38d0eb12bf33d344dd4a6cb83ff014ab3b53ffac394a601d648777b09",
+  "changes": [
+    "replace four task demonstrations",
+    "new dataset normalization",
+    "output paths",
+    "keep latest checkpoint only"
+  ],
+  "action_representation": "absolute_joint_targets_v1",
+  "original_forward_loss_unchanged": true,
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "training_steps": 25000,
+  "training_seed": 1000,
+  "batch_size": 16
+}

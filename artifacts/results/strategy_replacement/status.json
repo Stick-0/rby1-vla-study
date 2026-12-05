@@ -1,0 +1,155 @@
+{
+  "status": "complete",
+  "stage": "complete",
+  "updated_at": "2026-12-05T04:19:47+09:00",
+  "supervisor_pid": 2989870,
+  "supervisor_identity": {
+    "pid": 2989870,
+    "pgrp": 2989870,
+    "session": 2989870,
+    "start_ticks": 17487494
+  },
+  "parent_run": "/home/jm/robot_sim/vla/runs/joint_delta_action15_20261203",
+  "collection": {
+    "preflight_oracles": {
+      "T7": {
+        "saved": 3,
+        "target": 3,
+        "attempts": 6
+      },
+      "T10": {
+        "saved": 3,
+        "target": 3,
+        "attempts": 3
+      },
+      "T3": {
+        "saved": 3,
+        "target": 3,
+        "attempts": 3
+      },
+      "T4": {
+        "saved": 3,
+        "target": 3,
+        "attempts": 3
+      }
+    },
+    "oracles": {
+      "T7": {
+        "saved": 50,
+        "target": 50,
+        "attempts": 61
+      },
+      "T10": {
+        "saved": 50,
+        "target": 50,
+        "attempts": 55
+      },
+      "T3": {
+        "saved": 50,
+        "target": 50,
+        "attempts": 50
+      },
+      "T4": {
+        "saved": 50,
+        "target": 50,
+        "attempts": 50
+      }
+    }
+  },
+  "training": {
+    "status": "complete",
+    "step": 25000,
+    "last_checkpoint": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/025000",
+    "steps": 25000,
+    "attempt": 0,
+    "training_mode": "official",
+    "updated_at": "2026-12-04T22:03:57.647045+09:00",
+    "finished_at": "2026-12-04T22:03:57.645103+09:00",
+    "elapsed_seconds": 5458.8204704730015,
+    "max_torch_reserved_gib": 6.1328125
+  },
+  "evaluation": {
+    "tasks": {
+      "T1": {
+        "evaluated": 25,
+        "successes": 16,
+        "target": 25
+      },
+      "T2": {
+        "evaluated": 25,
+        "successes": 14,
+        "target": 25
+      },
+      "T3": {
+        "evaluated": 25,
+        "successes": 19,
+        "target": 25
+      },
+      "T4": {
+        "evaluated": 25,
+        "successes": 6,
+        "target": 25
+      },
+      "T5": {
+        "evaluated": 25,
+        "successes": 17,
+        "target": 25
+      },
+      "T6": {
+        "evaluated": 25,
+        "successes": 25,
+        "target": 25
+      },
+      "T7": {
+        "evaluated": 25,
+        "successes": 8,
+        "target": 25
+      },
+      "T8": {
+        "evaluated": 25,
+        "successes": 13,
+        "target": 25
+      },
+      "T9": {
+        "evaluated": 25,
+        "successes": 9,
+        "target": 25
+      },
+      "T10": {
+        "evaluated": 25,
+        "successes": 20,
+        "target": 25
+      }
+    },
+    "evaluated": 250,
+    "successes": 147,
+    "target": 250
+  },
+  "completed_stages": [
+    "action15_and_publication",
+    "pilot_T7",
+    "pilot_T10",
+    "pilot_T3",
+    "pilot_T4",
+    "collect_T7",
+    "collect_T10",
+    "collect_T3",
+    "collect_T4",
+    "prepare_dataset",
+    "cpu_dataset_check",
+    "training",
+    "eval_T1",
+    "eval_T2",
+    "eval_T3",
+    "eval_T4",
+    "eval_T5",
+    "eval_T6",
+    "eval_T7",
+    "eval_T8",
+    "eval_T9",
+    "eval_T10",
+    "analysis"
+  ],
+  "finished_at": "2026-12-05T04:19:47+09:00",
+  "report": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/analysis/report.html"
+}

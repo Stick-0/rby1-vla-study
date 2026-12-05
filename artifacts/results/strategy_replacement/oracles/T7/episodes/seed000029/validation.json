@@ -1,0 +1,41 @@
+{
+  "episodes": 1,
+  "frames": 724,
+  "fps": 15,
+  "format": "rby1",
+  "numeric_arrays_exact_to_raw": true,
+  "all_video_frame_counts_match": true,
+  "max_raw_to_video_mse": 7.748331163194444,
+  "episode_checks": [
+    {
+      "episode_index": 0,
+      "frames": 724,
+      "max_camera_clock_error_s": 0.0,
+      "max_state_action_difference": 0.5908178091049194,
+      "is_smoke_test": false
+    }
+  ],
+  "video_probes": [
+    {
+      "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000029/dataset/videos/observation.images.front/chunk-000/file-000.mp4",
+      "nb_frames": 724,
+      "width": 640,
+      "height": 480,
+      "r_frame_rate": "15"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000029/dataset/videos/observation.images.right/chunk-000/file-000.mp4",
+      "nb_frames": 724,
+      "width": 480,
+      "height": 640,
+      "r_frame_rate": "15"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000029/dataset/videos/observation.images.left/chunk-000/file-000.mp4",
+      "nb_frames": 724,
+      "width": 480,
+      "height": 640,
+      "r_frame_rate": "15"
+    }
+  ]
+}

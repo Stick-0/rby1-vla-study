@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "count": 10,
+  "checks": [
+    "frozen_v1_v2_source_hashes_unchanged",
+    "original_cache_methods_warmed_closed_apply_translation_once",
+    "separate_collider_key_does_not_warm_root_late_cache_reproduces_double_travel",
+    "v3_warms_body_root_before_frozen_parent_initialization",
+    "T4_constructor_avoids_T7_cache_or_replanning",
+    "already_open_drawer_rejected_before_parent_init",
+    "live_translation_identity_passes_correct_and_rejects_double_shift",
+    "T4_route_delegates_to_frozen_parent",
+    "T7_all_speeds_grips_gates_preserved_only_pull_and_following_withdraw_x_shift25mm",
+    "original_bowl_plan_and_method_gates_inherited_unchanged"
+  ],
+  "source_sha256": {
+    "oracle_strategy_drawer.py": "dfc20c687184d2e5f987e2c46773753b1a276449f0a4f349aa02ec76aebaae84",
+    "oracle_strategy_drawer_v2.py": "e19590509574923a34794934ea3b3435c589a2bb97128340fd76c5657b1ca81c"
+  },
+  "late_cache_error_m": 0.21698620915412903,
+  "expected_recorded_drawer_travel_m": 0.21698620915412903,
+  "limitation": "CPU ordering/transform/route regression only; new physical pilot remains required."
+}

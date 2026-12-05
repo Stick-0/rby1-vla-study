@@ -1,0 +1,126 @@
+{
+  "status": "failed",
+  "stage": "stopped",
+  "updated_at": "2026-12-04T15:08:20+09:00",
+  "supervisor_pid": 2977639,
+  "supervisor_identity": {
+    "pid": 2977639,
+    "pgrp": 2977639,
+    "session": 2977639,
+    "start_ticks": 17138591
+  },
+  "parent_run": "/home/jm/robot_sim/vla/runs/joint_delta_action15_20261203",
+  "collection": {
+    "preflight_oracles": {
+      "T3": {
+        "saved": 3,
+        "target": 3,
+        "attempts": 3
+      },
+      "T4": {
+        "saved": 3,
+        "target": 3,
+        "attempts": 3
+      },
+      "T7": {
+        "saved": 0,
+        "target": 3,
+        "attempts": 15
+      },
+      "T10": {
+        "saved": 0,
+        "target": 3,
+        "attempts": 0
+      }
+    },
+    "oracles": {
+      "T3": {
+        "saved": 0,
+        "target": 50,
+        "attempts": 0
+      },
+      "T4": {
+        "saved": 0,
+        "target": 50,
+        "attempts": 0
+      },
+      "T7": {
+        "saved": 0,
+        "target": 50,
+        "attempts": 0
+      },
+      "T10": {
+        "saved": 0,
+        "target": 50,
+        "attempts": 0
+      }
+    }
+  },
+  "training": {
+    "status": "queued",
+    "completed_steps": 0
+  },
+  "evaluation": {
+    "tasks": {
+      "T1": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T2": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T3": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T4": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T5": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T6": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T7": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T8": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T9": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      },
+      "T10": {
+        "evaluated": 0,
+        "successes": 0,
+        "target": 25
+      }
+    },
+    "evaluated": 0,
+    "successes": 0,
+    "target": 250
+  },
+  "error": "ValueError('pilot_T7 exited1; inspect /home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v2_20261204/logs/pilot_T7_attempt01.log')",
+  "completed_stages": [
+    "action15_and_publication",
+    "pilot_T3",
+    "pilot_T4"
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "task": "T10",
+  "seed": 38,
+  "status": "ready_to_export",
+  "success_original": true,
+  "final_raw_predicate": true,
+  "strategy_report": {
+    "schema": "side-grasp-strategy-v1",
+    "task": "T10",
+    "strategy": "oblique_side_cans",
+    "passed": true,
+    "status": "PASS",
+    "success_original": true,
+    "objects": {
+      "alphabet_soup": {
+        "status": "PASS",
+        "side": "left",
+        "approach_pass": true,
+        "grasp_orientation_pass": true,
+        "held_evidence_pass": true,
+        "release_pass": true,
+        "approach_distance_m": 0.10077138762845068,
+        "approach_alignment_cos": 0.9974358046965858,
+        "measured_insertion_pitch_deg": 30.94138082651495,
+        "requested_pitch_deg": 35.00000000000001,
+        "grasp_pitch_median_deg": 34.202228152512504,
+        "grasp_pitch_max_error_deg": 0.8028488217559584,
+        "grasp_orientation_frames": 18,
+        "max_object_lift_m": 0.34234332475896645,
+        "held_frames": 139,
+        "max_held_consecutive": 139,
+        "geometry": {
+          "task": "T10",
+          "side": "left",
+          "strategy": "oblique_side_cans",
+          "object_initial_center": [
+            0.49886052811423154,
+            0.2799796831783396,
+            0.7575335171072568
+          ],
+          "size": [
+            0.06076320111751565,
+            0.06577039957046527,
+            0.07412320077419277
+          ],
+          "grasp": [
+            0.49886052811423154,
+            0.2799796831783396,
+            0.7655335171072568
+          ],
+          "pregrasp": [
+            0.4169453236853323,
+            0.2799796831783396,
+            0.8228911607423615
+          ],
+          "safe": [
+            0.4169453236853323,
+            0.2799796831783396,
+            0.9428911607423615
+          ],
+          "rotation": [
+            [
+              -0.0,
+              0.5735764363510462,
+              -0.8191520442889919
+            ],
+            [
+              -1.0,
+              -0.0,
+              -0.0
+            ],
+            [
+              -0.0,
+              0.8191520442889919,
+              0.5735764363510462
+            ]
+          ],
+          "approach": [
+            0.8191520442889918,
+            0.0,
+            -0.573576436351046
+          ],
+          "closing_axis": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "downward_pitch_deg": 35.00000000000001,
+          "approach_distance_m": 0.1,
+          "horizontal_width_bound_m": 0.06577039957046527,
+          "open_gripper_width_m": 0.09,
+          "grasp_front_bias_m": 0.0,
+          "top_down_fallback": false
+        }
+      },
+      "tomato_sauce": {
+        "status": "PASS",
+        "side": "right",
+        "approach_pass": true,
+        "grasp_orientation_pass": true,
+        "held_evidence_pass": true,
+        "release_pass": true,
+        "approach_distance_m": 0.1004521860118401,
+        "approach_alignment_cos": 0.9984746441463466,
+        "measured_insertion_pitch_deg": 31.890318271058725,
+        "requested_pitch_deg": 35.00000000000001,
+        "grasp_pitch_median_deg": 34.4068607716529,
+        "grasp_pitch_max_error_deg": 0.5967541889919943,
+        "grasp_orientation_frames": 18,
+        "max_object_lift_m": 0.36255692532028794,
+        "held_frames": 136,
+        "max_held_consecutive": 136,
+        "geometry": {
+          "task": "T10",
+          "side": "right",
+          "strategy": "oblique_side_cans",
+          "object_initial_center": [
+            0.5107688694756236,
+            -0.2653942464911339,
+            0.7561316328792688
+          ],
+          "size": [
+            0.05600000023841867,
+            0.05600000023841867,
+            0.07199999988079075
+          ],
+          "grasp": [
+            0.5107688694756236,
+            -0.2653942464911339,
+            0.7641316328792688
+          ],
+          "pregrasp": [
+            0.4288536650467244,
+            -0.2653942464911339,
+            0.8214892765143734
+          ],
+          "safe": [
+            0.4288536650467244,
+            -0.2653942464911339,
+            0.9414892765143734
+          ],
+          "rotation": [
+            [
+              0.0,
+              -0.5735764363510462,
+              -0.8191520442889919
+            ],
+            [
+              1.0,
+              0.0,
+              -0.0
+            ],
+            [
+              0.0,
+              -0.8191520442889919,
+              0.5735764363510462
+            ]
+          ],
+          "approach": [
+            0.8191520442889918,
+            0.0,
+            -0.573576436351046
+          ],
+          "closing_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "downward_pitch_deg": 35.00000000000001,
+          "approach_distance_m": 0.1,
+          "horizontal_width_bound_m": 0.05600000023841867,
+          "open_gripper_width_m": 0.09,
+          "grasp_front_bias_m": 0.0,
+          "top_down_fallback": false
+        }
+      }
+    },
+    "top_down_grasp_fallback": false,
+    "evidence": "Measured TCP insertion/orientation and sustained object-to-TCP co-lift; command-close alone is not held evidence.",
+    "thresholds": {
+      "minimum_insertion_m": 0.04,
+      "maximum_direction_error_deg": 25.0,
+      "maximum_grasp_pitch_error_deg": 20.0,
+      "minimum_lift_m": 0.045,
+      "maximum_hold_offset_change_m": 0.035,
+      "minimum_consecutive_held_frames": 8
+    }
+  },
+  "self_contacts": {},
+  "scene_contacts": {
+    "ee_left|/World/Objects/alphabet_soup": {
+      "frames": 58,
+      "max_impulse": 4.661410573973292
+    },
+    "ee_right|/World/Objects/tomato_sauce": {
+      "frames": 282,
+      "max_impulse": 2.910066847137293
+    }
+  },
+  "frames": 964,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000038/raw/episode-004884c4f4af42adb1a9ddcb86e5fa18",
+  "failure_stage": null,
+  "error": null,
+  "moves": [
+    [
+      "alphabet_soup:approach_high",
+      0.0022,
+      0.06,
+      []
+    ],
+    [
+      "alphabet_soup:align_side",
+      0.0002,
+      0.0,
+      []
+    ],
+    [
+      "alphabet_soup:insert_side",
+      0.0071,
+      0.014,
+      []
+    ],
+    [
+      "alphabet_soup:lift_back",
+      0.0003,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:lift",
+      0.0014,
+      0.018,
+      []
+    ],
+    [
+      "alphabet_soup:carry_ready",
+      0.0002,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:lift_clear",
+      0.0003,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:carry",
+      0.001,
+      0.002,
+      []
+    ],
+    [
+      "alphabet_soup:place_above_rim",
+      0.0008,
+      0.002,
+      []
+    ],
+    [
+      "alphabet_soup:release_up",
+      0.0009,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:retreat_high",
+      0.0001,
+      0.0,
+      []
+    ],
+    [
+      "alphabet_soup:retreat",
+      0.0002,
+      0.001,
+      []
+    ],
+    [
+      "tomato_sauce:approach_high",
+      0.002,
+      0.073,
+      []
+    ],
+    [
+      "tomato_sauce:align_side",
+      0.0002,
+      0.001,
+      []
+    ],
+    [
+      "tomato_sauce:insert_side",
+      0.0053,
+      0.017,
+      []
+    ],
+    [
+      "tomato_sauce:lift_back",
+      0.0004,
+      0.001,
+      []
+    ],
+    [
+      "tomato_sauce:lift",
+      0.0004,
+      0.001,
+      []
+    ],
+    [
+      "tomato_sauce:carry_ready",
+      0.0002,
+      0.001,
+      []
+    ],
+    [
+      "tomato_sauce:lift_clear",
+      0.0003,
+      0.001,
+      []
+    ],
+    [
+      "tomato_sauce:carry",
+      0.0008,
+      0.001,
+      []
+    ],
+    [
+      "tomato_sauce:place_above_rim",
+      0.0007,
+      0.001,
+      []
+    ],
+    [
+      "tomato_sauce:release_up",
+      0.0009,
+      0.001,
+      []
+    ]
+  ],
+  "notes": {
+    "strategy_schema": "side-grasp-strategy-v1",
+    "strategy": "oblique_side_cans",
+    "top_down_grasp_fallback": false,
+    "grasp_geometry": {
+      "alphabet_soup": {
+        "task": "T10",
+        "side": "left",
+        "strategy": "oblique_side_cans",
+        "object_initial_center": [
+          0.49886052811423154,
+          0.2799796831783396,
+          0.7575335171072568
+        ],
+        "size": [
+          0.06076320111751565,
+          0.06577039957046527,
+          0.07412320077419277
+        ],
+        "grasp": [
+          0.49886052811423154,
+          0.2799796831783396,
+          0.7655335171072568
+        ],
+        "pregrasp": [
+          0.4169453236853323,
+          0.2799796831783396,
+          0.8228911607423615
+        ],
+        "safe": [
+          0.4169453236853323,
+          0.2799796831783396,
+          0.9428911607423615
+        ],
+        "rotation": [
+          [
+            -0.0,
+            0.5735764363510462,
+            -0.8191520442889919
+          ],
+          [
+            -1.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.8191520442889919,
+            0.5735764363510462
+          ]
+        ],
+        "approach": [
+          0.8191520442889918,
+          0.0,
+          -0.573576436351046
+        ],
+        "closing_axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "downward_pitch_deg": 35.00000000000001,
+        "approach_distance_m": 0.1,
+        "horizontal_width_bound_m": 0.06577039957046527,
+        "open_gripper_width_m": 0.09,
+        "grasp_front_bias_m": 0.0,
+        "top_down_fallback": false
+      },
+      "tomato_sauce": {
+        "task": "T10",
+        "side": "right",
+        "strategy": "oblique_side_cans",
+        "object_initial_center": [
+          0.5107688694756236,
+          -0.2653942464911339,
+          0.7561316328792688
+        ],
+        "size": [
+          0.05600000023841867,
+          0.05600000023841867,
+          0.07199999988079075
+        ],
+        "grasp": [
+          0.5107688694756236,
+          -0.2653942464911339,
+          0.7641316328792688
+        ],
+        "pregrasp": [
+          0.4288536650467244,
+          -0.2653942464911339,
+          0.8214892765143734
+        ],
+        "safe": [
+          0.4288536650467244,
+          -0.2653942464911339,
+          0.9414892765143734
+        ],
+        "rotation": [
+          [
+            0.0,
+            -0.5735764363510462,
+            -0.8191520442889919
+          ],
+          [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            -0.8191520442889919,
+            0.5735764363510462
+          ]
+        ],
+        "approach": [
+          0.8191520442889918,
+          0.0,
+          -0.573576436351046
+        ],
+        "closing_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "downward_pitch_deg": 35.00000000000001,
+        "approach_distance_m": 0.1,
+        "horizontal_width_bound_m": 0.05600000023841867,
+        "open_gripper_width_m": 0.09,
+        "grasp_front_bias_m": 0.0,
+        "top_down_fallback": false
+      }
+    },
+    "release_geometry": {
+      "alphabet_soup": {
+        "lift": [
+          0.366105298185139,
+          0.30282911872917295,
+          1.0882641716029773
+        ],
+        "carry": [
+          0.6532143821982734,
+          0.043159329648446085,
+          1.0882641716029773
+        ],
+        "release": [
+          0.6532143821982734,
+          0.043159329648446085,
+          1.0482641716029772
+        ],
+        "object_goal": [
+          0.6468070316575256,
+          0.03472734217066957,
+          1.0350661662003664
+        ],
+        "object_radius_bound_m": 0.05812091052865054,
+        "rim_top_z": 0.9419452556717157
+      },
+      "tomato_sauce": {
+        "lift": [
+          0.3661052976247143,
+          -0.3028291156126452,
+          1.083168578086409
+        ],
+        "carry": [
+          0.6474029406163024,
+          -0.03958651814059434,
+          1.083168578086409
+        ],
+        "release": [
+          0.6474029406163024,
+          -0.03958651814059434,
+          1.043168578086409
+        ],
+        "object_goal": [
+          0.6470545216696435,
+          -0.03501096331583432,
+          1.0304641767252365
+        ],
+        "object_radius_bound_m": 0.053516352725684814,
+        "rim_top_z": 0.9419478239995515
+      }
+    }
+  },
+  "wall_seconds": 78.31,
+  "finished_at": "2026-12-04T18:56:28+09:00"
+}

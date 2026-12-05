@@ -1,0 +1,290 @@
+{
+  "status": "PASS",
+  "checks": [
+    "method_rejection_is_per_seed_value_error",
+    "convex_hull_edge_intersections_cover_vertex_free_slab",
+    "T4_full_mesh_single_open_finger_clearance",
+    "T4_vertical_insertion_swept_geometry",
+    "T4_misaligned_finger_rejected",
+    "T4_two_fingers_in_aperture_rejected",
+    "T4_bounded_continuous_IK_insertion_pull_withdraw",
+    "T4_original_DLS_slew_ideal_tracking",
+    "T7_full_mesh_single_open_finger_clearance",
+    "T7_vertical_insertion_swept_geometry",
+    "T7_misaligned_finger_rejected",
+    "T7_two_fingers_in_aperture_rejected",
+    "T7_bounded_continuous_IK_insertion_pull_withdraw",
+    "T7_original_DLS_slew_ideal_tracking",
+    "upright_inclination_bound_enforced"
+  ],
+  "count": 15,
+  "details": {
+    "T4": {
+      "geometry": {
+        "bar_bounds": [
+          [
+            0.7363965880865229,
+            -0.06577952663900537,
+            0.9752798249398804
+          ],
+          [
+            0.7591787875455769,
+            0.06578987156655454,
+            0.9994517207438235
+          ]
+        ],
+        "panel_bounds": [
+          [
+            0.7827853540573428,
+            -0.1586696610399741,
+            0.9459887817925362
+          ],
+          [
+            0.7908030365274865,
+            0.15932692657831854,
+            1.0350629614571116
+          ]
+        ],
+        "support_bounds": [
+          [
+            [
+              0.7589711609882663,
+              -0.054760491966107376,
+              0.9791958798145501
+            ],
+            [
+              0.790244198924307,
+              -0.03975052489338187,
+              0.9955356568653212
+            ]
+          ],
+          [
+            [
+              0.7589715129872443,
+              0.041068346339060154,
+              0.9790816842070175
+            ],
+            [
+              0.7902445509232849,
+              0.05607831341178566,
+              0.9956498614766864
+            ]
+          ]
+        ],
+        "gap_x": [
+          0.7591787875455769,
+          0.7827853540573428
+        ],
+        "gap_y": [
+          -0.03975052489338187,
+          0.041068346339060154
+        ],
+        "gap_width_m": 0.02360656651176596,
+        "gap_length_m": 0.08081887123244202,
+        "mesh_paths": {
+          "1": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider1_m",
+          "2": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider2_m",
+          "3": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider3_m",
+          "4": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider4_m"
+        }
+      },
+      "tcp": [
+        0.7141834970283946,
+        -0.014341089277160858,
+        1.0147738565239286
+      ],
+      "rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry_evidence": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.009113341511130302,
+        "bar_rear_clearance_m": 0.002530104095096908,
+        "panel_front_clearance_m": 0.011091379815365121,
+        "aperture_lateral_clearance_m": 0.01424491739459681,
+        "support_clearance_m": 0.014705636748394868,
+        "other_finger_front_clearance_m": 0.0624608320905341,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "kinematic_corridor": {
+        "status": "PASS",
+        "arm": "right",
+        "sampled_poses": 44,
+        "deterministic_attempt": 0,
+        "maximum_position_error_m": 8.700807947229783e-05,
+        "maximum_orientation_error_rad": 0.0002442779765516949,
+        "minimum_joint_limit_margin_rad": 0.26240817549191414,
+        "initial_arm_goal": [
+          -2.256741678204311,
+          -0.3823965023258402,
+          1.9034979909211487,
+          -0.5459025815676452,
+          1.0356244805336334,
+          -1.272156196541412,
+          -0.6492369313774821
+        ],
+        "limitation": "Kinematic screening only; physical contact gates remain mandatory."
+      },
+      "dls_kinematics": {
+        "position_errors_m": [
+          6.653329179618097e-09,
+          6.938893903907228e-18
+        ],
+        "maximum_axis_degrees": 8.004333083111822,
+        "maximum_insertion_xy_drift_m": 0.00037024063597411975,
+        "limitation": "Ideal joint tracking; real contact dynamics remain untested."
+      }
+    },
+    "T7": {
+      "geometry": {
+        "bar_bounds": [
+          [
+            0.574396588086522,
+            0.11422047336099524,
+            0.9752798249398804
+          ],
+          [
+            0.5971787875455761,
+            0.24578987156655516,
+            0.9994517207438235
+          ]
+        ],
+        "panel_bounds": [
+          [
+            0.620785354057342,
+            0.021330338960026524,
+            0.9459887817925362
+          ],
+          [
+            0.6288030365274857,
+            0.33932692657831914,
+            1.0350629614571116
+          ]
+        ],
+        "support_bounds": [
+          [
+            [
+              0.5969711609882655,
+              0.12523950803389325,
+              0.9791958798145501
+            ],
+            [
+              0.6282441989243062,
+              0.14024947510661875,
+              0.9955356568653212
+            ]
+          ],
+          [
+            [
+              0.5969715129872435,
+              0.22106834633906078,
+              0.9790816842070175
+            ],
+            [
+              0.6282445509232841,
+              0.23607831341178628,
+              0.9956498614766864
+            ]
+          ]
+        ],
+        "gap_x": [
+          0.5971787875455761,
+          0.620785354057342
+        ],
+        "gap_y": [
+          0.14024947510661875,
+          0.22106834633906078
+        ],
+        "gap_width_m": 0.02360656651176596,
+        "gap_length_m": 0.08081887123244202,
+        "mesh_paths": {
+          "1": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider1_m",
+          "2": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider2_m",
+          "3": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider3_m",
+          "4": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider4_m"
+        }
+      },
+      "tcp": [
+        0.5521834970283938,
+        0.16565891072283978,
+        1.0147738565239286
+      ],
+      "rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "geometry_evidence": {
+        "single_finger_inside_hole": true,
+        "collision_free": true,
+        "tip_depth_below_bar_top_m": 0.009113341511130302,
+        "bar_rear_clearance_m": 0.002530104095096908,
+        "panel_front_clearance_m": 0.011091379815365121,
+        "aperture_lateral_clearance_m": 0.014244917394596823,
+        "support_clearance_m": 0.014705636748394868,
+        "other_finger_front_clearance_m": 0.0624608320905341,
+        "palm_camera_clear": true,
+        "clearance_margin_m": 0.0005,
+        "collision_geometry": "full-mesh conservative convex-hull slab intersections"
+      },
+      "kinematic_corridor": {
+        "status": "PASS",
+        "arm": "right",
+        "sampled_poses": 44,
+        "deterministic_attempt": 0,
+        "maximum_position_error_m": 0.00024208070130399544,
+        "maximum_orientation_error_rad": 0.0006223905671630137,
+        "minimum_joint_limit_margin_rad": 0.003129481595961721,
+        "initial_arm_goal": [
+          -2.2008747264287183,
+          -0.11158755049827918,
+          1.3130750213805948,
+          -0.9161250153569326,
+          1.672039554072369,
+          -1.5003574145438154,
+          -1.3529179917119056
+        ],
+        "limitation": "Kinematic screening only; physical contact gates remain mandatory."
+      },
+      "dls_kinematics": {
+        "position_errors_m": [
+          1.3877787807814457e-16,
+          0.0028694105553514157
+        ],
+        "maximum_axis_degrees": 8.118112746242623,
+        "maximum_insertion_xy_drift_m": 4.6231185474428376e-05,
+        "limitation": "Ideal joint tracking; real contact dynamics remain untested."
+      }
+    }
+  },
+  "limitation": "CPU geometry and IK only; live contact, self-collision, controller tracking and official success require pilot validation."
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "stage": "cpu_dataset_check",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/vla/train_strategy_replacement.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204",
+    "--cpu-check"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/logs/cpu_dataset_check_attempt01.log",
+  "log_sha256": "ba1cee7bed256590d3623aeaf52e5b4f99050918b4ae019d642712d441fd0d65",
+  "finished_at": "2026-12-04T20:32:49+09:00",
+  "elapsed_seconds": 12.438568437995855,
+  "peak_gpu_mib": 0
+}

@@ -43,6 +43,232 @@ def paired(left, right):
                 candidate_successes=sum(right.values()), failure_to_success=fs,
                 success_to_failure=sf, mcnemar_exact_two_sided_p=p)
 
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def check_paired(left, right, saved, label):
+    measured = paired(left, right)
+    for key, value in measured.items():
+        field = "baseline_successes" if key == "control_successes" else key
+        assert math.isclose(value, saved[field], rel_tol=0, abs_tol=1e-12), (label, field)
+    for key, value in {
+        "baseline_rate": measured["control_successes"] / len(left),
+        "candidate_rate": measured["candidate_successes"] / len(right),
+        "difference_pp": 100 * (measured["candidate_successes"] - measured["control_successes"]) / len(left),
+    }.items():
+        assert math.isclose(value, saved[key], rel_tol=0, abs_tol=1e-12), (label, key)
+    return measured
+
+def verify_strategy_replacement(base, entry):
+    """Check public evidence only; excluded weights/data are not reconstructed."""
+    folder = RESULTS / "strategy_replacement"
+    tasks = {f"T{i}" for i in range(1, 11)}
+    changed = {"T3", "T4", "T7", "T10"}
+    seeds = list(range(100000, 100025))
+    comparison = read(folder / "analysis/comparison.json")
+    status = read(folder / "status.json")
+    assert status["status"] == comparison["status"] == entry["status"] == "complete"
+    right = outcomes(folder / "eval")
+    assert set(right) == {(task, seed) for task in tasks for seed in seeds}
+    assert totals(right) == {"episodes": 250, "successes": 147}
+    assert status["evaluation"]["evaluated"] == 250 and status["evaluation"]["successes"] == 147
+    left = {key: base[key] for key in right}
+    measured = check_paired(left, right, comparison["combined"], "strategy replacement overall")
+    check_paired(left, right, entry["paired"], "strategy replacement summary")
+    assert set(comparison["tasks"]) == tasks
+    assert set(comparison["groups"]) == {"changed4", "retained6"}
+    group_results = {}
+    for group, selected in (("changed4", changed), ("retained6", tasks - changed)):
+        subleft = {k: v for k, v in left.items() if k[0] in selected}
+        subright = {k: v for k, v in right.items() if k[0] in selected}
+        group_results[group] = check_paired(subleft, subright, comparison["groups"][group], group)
+        check_paired(subleft, subright, entry["groups"][group], ("summary", group))
+    assert (group_results["changed4"]["candidate_successes"],
+            group_results["retained6"]["candidate_successes"]) == (53, 94)
+
+    # The model itself and processor tensors are deliberately not distributed.
+    # Check their recorded identities agree, and hash the published JSON/config bytes.
+    checkpoint_dir = folder / "train/checkpoints/025000/pretrained_model"
+    identity_path = checkpoint_dir / "strategy_replacement_manifest.json"
+    identity = read(identity_path)
+    checkpoint = comparison["checkpoint"]
+    assert identity["schema"] == "strategy-replacement-checkpoint-v1"
+    assert identity["training_mode"] == "official" and identity["completed_steps"] == 25000
+    assert identity["action_representation"] == "absolute_joint_targets_v1"
+    assert identity["initial_policy_revision"] == "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6"
+    assert identity["initial_policy_sha256"] == "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb"
+    assert checkpoint["checkpoint_manifest_sha256"] == sha256(identity_path)
+    for key in ("model_sha256", "config_sha256", "training_config_sha256", "processor_sha256",
+                "stats_sha256", "dataset_manifest_sha256", "dataset_frames", "initial_policy_sha256"):
+        assert checkpoint[key] == identity[key], ("checkpoint identity", key)
+    assert checkpoint["training_attempt"] == identity["attempt"] == 0
+    assert checkpoint["resume_from_step"] == identity["resume_from_step"] == 0
+    assert checkpoint["policy_path"] == str(Path(identity["run_root"]) / "train/checkpoints/025000/pretrained_model")
+    for filename, field in (("config.json", "config_sha256"), ("train_config.json", "training_config_sha256")):
+        assert sha256(checkpoint_dir / filename) == identity[field], filename
+    for filename, digest in identity["processor_sha256"].items():
+        if filename.endswith(".json"):
+            assert sha256(checkpoint_dir / filename) == digest, filename
+    for filename, digest in identity["training_state_sha256"].items():
+        if filename.endswith(".json"):
+            assert sha256(checkpoint_dir.parent / "training_state" / filename) == digest, filename
+    config = read(checkpoint_dir / "config.json")
+    train = read(checkpoint_dir / "train_config.json")
+    assert config["chunk_size"] == config["n_action_steps"] == 50
+    assert config["output_features"]["action"]["shape"] == [16]
+    assert config["use_delta_joint_actions_aloha"] is False
+    assert (train["steps"], train["batch_size"], train["seed"], train["save_freq"]) == (25000, 16, 1000, 5000)
+    assert train["policy"]["pretrained_path"] == identity["initial_policy"]
+    audit = read(folder / "train/training_config_audit.json")
+    assert audit == identity["training_config_audit"]
+    assert audit["status"] == "PASS" and audit["original_forward_loss_unchanged"] is True
+    protocol = read(folder / "experiment_protocol.json")
+    assert protocol == comparison["protocol"]
+    assert sha256(folder / "experiment_protocol.json") == comparison["protocol_sha256"]
+
+    # Validate composition metadata and bind each replacement to its acceptance receipt.
+    dataset = read(folder / "dataset_manifest.json")
+    validation = read(folder / "dataset_validation.json")
+    collection = read(folder / "collection_manifest.json")
+    assert sha256(folder / "dataset_manifest.json") == identity["dataset_manifest_sha256"]
+    assert sha256(folder / "dataset_validation.json") == dataset["validation_sha256"]
+    assert sha256(folder / "collection_manifest.json") == dataset["collection_manifest_sha256"]
+    assert dataset["status"] == validation["status"] == "PASS" and collection["status"] == "complete"
+    for key, expected in (("episodes", 500), ("frames", 215641), ("tasks", 10), ("fps", 15),
+                          ("original_episodes", 300), ("replacement_episodes", 200)):
+        assert dataset[key] == validation[key] == expected, key
+    assert (identity["dataset_episodes"], identity["dataset_frames"], identity["original_episodes"],
+            identity["replacement_episodes"]) == (500, 215641, 300, 200)
+    assert set(dataset["replaced_tasks"]) == set(collection["tasks"]) == changed
+    assert dataset["state_dim"] == dataset["action_dim"] == 16
+    assert dataset["action_representation"] == identity["action_representation"]
+    assert dataset["source_modified"] is validation["source_modified"] is False
+    for key in ("numeric_arrays_exact_to_sources", "episode_indices_and_task_mapping_match",
+                "video_references_and_durations_valid"):
+        assert validation[key] is True, key
+    stats = folder / "datasets/merged/RBY1-T1-T10-StrategyReplacement/meta/stats.json"
+    assert sha256(stats) == identity["stats_sha256"] == dataset["files"]["meta/stats.json"]["sha256"]
+    provenance = dataset["provenance"]
+    assert [row["episode_index"] for row in provenance] == list(range(500))
+    assert sum(row["frames"] for row in provenance) == 215641
+    assert set(row["task"] for row in provenance) == tasks
+    source_run = Path(identity["run_root"])
+    for task in tasks:
+        rows = [row for row in provenance if row["task"] == task]
+        assert len(rows) == len({row["raw_episode_id"] for row in rows}) == 50
+        expected_origin = "strategy_replacement" if task in changed else "original"
+        assert all(row["origin"] == expected_origin and row["frames"] > 0 for row in rows)
+        if task not in changed:
+            assert sorted(row["source_episode_index"] for row in rows) == list(range(50))
+            continue
+        accepted = collection["tasks"][task]["episodes"]
+        assert len(accepted) == len({row["seed"] for row in accepted}) == 50
+        accepted = {row["seed"]: row for row in accepted}
+        assert {row["seed"] for row in rows} == set(accepted)
+        for row in rows:
+            saved = accepted[row["seed"]]
+            assert saved["success_original"] is saved["strategy_valid"] is True
+            assert saved["raw_episode_id"] == row["raw_episode_id"]
+            assert saved["dataset_directory"] == row["source_dataset"]
+            assert saved["commit_path"] == row["commit_path"]
+            commit_file = folder / Path(row["commit_path"]).relative_to(source_run)
+            assert sha256(commit_file) == row["commit_sha256"] == saved["commit_sha256"]
+            commit = read(commit_file)
+            assert commit["status"] == "PASS" and commit["strategy_report"]["passed"] is True
+            assert (commit["task"], commit["seed"], commit["frames"]) == (task, row["seed"], row["frames"])
+            receipt = saved["validation_receipt"]
+            assert sha256(folder / Path(receipt["path"]).relative_to(source_run)) == receipt["sha256"] == commit["validation_sha256"]
+
+    # Validate all task outcomes, metadata and the saved post-evaluation receipts.
+    frozen = read(folder / "immutable_manifest.json")["source_sha256"]
+    validations = {row["task"]: row for row in comparison["validation"]}
+    summary_pairs = {row["task"]: row["paired"] for row in entry["task_pairs"]}
+    assert len(comparison["validation"]) == len(entry["task_pairs"]) == 10
+    assert set(validations) == set(summary_pairs) == tasks
+    for task in tasks:
+        sub = folder / "eval" / task
+        episodes, summary = read(sub / "episodes.json"), read(sub / "summary.json")
+        metadata, receipt = read(sub / "evaluation_manifest.json"), read(sub / "validation.json")
+        assert [row["seed"] for row in episodes] == seeds
+        assert all(row["task"] == task and row["chunk_size"] == row["n_action_steps"] == 50 for row in episodes)
+        assert summary["task"] == metadata["task"] == receipt["task"] == task
+        assert summary["episodes"] == receipt["episodes"] == 25
+        assert summary["successes"] == receipt["successes"] == sum(row["success"] for row in episodes)
+        assert summary["chunk_size"] == summary["n_action_steps"] == metadata["chunk_size"] == metadata["n_action_steps"] == 50
+        assert summary["seeds"] == [seeds[0], seeds[-1]] and metadata["seeds"] == seeds
+        assert metadata["fps"] == 15 and metadata["source_sha256"] == frozen
+        assert summary["policy_path"] == metadata["policy_path"] == checkpoint["policy_path"]
+        assert summary["horizon_steps"] == metadata["horizon_steps"] == read(RESULTS / "baseline" / task / "summary.json")["horizon_steps"]
+        assert receipt == validations[task] and receipt["status"] == "PASS"
+        assert receipt["checkpoint"] == checkpoint
+        assert [row["seed"] for row in receipt["episode_checks"]] == seeds
+        for filename in ("summary", "episodes", "evaluation_manifest"):
+            assert sha256(sub / (filename + ".json")) == receipt[filename + "_sha256"], (task, filename)
+        for key in ("model_sha256", "config_sha256", "processor_sha256", "checkpoint_manifest_sha256"):
+            assert metadata[key] == checkpoint[key], (task, key)
+        for filename in ("summary", "episodes"):
+            assert sha256(RESULTS / "baseline" / task / (filename + ".json")) == comparison["historical_baseline"]["artifacts"][task][filename + "_sha256"]
+        subleft = {k: v for k, v in left.items() if k[0] == task}
+        subright = {k: v for k, v in right.items() if k[0] == task}
+        check_paired(subleft, subright, comparison["tasks"][task]["paired"], task)
+        check_paired(subleft, subright, summary_pairs[task], ("summary", task))
+        assert comparison["tasks"][task]["demonstration_group"] == ("changed4" if task in changed else "retained6")
+    for key, value in {"episodes": 250, "successes": 147, "training_steps": 25000,
+                       "training_episodes": 500, "training_frames": 215641, "batch_size": 16,
+                       "training_seed": 1000, "chunk_size": 50, "n_action_steps": 50,
+                       "action_representation": identity["action_representation"],
+                       "model_sha256": identity["model_sha256"]}.items():
+        assert entry[key] == value, ("summary", key)
+    assert ROOT / entry["paired_evidence"] == folder / "analysis/comparison.json"
+    assert entry["comparison_sha256"] == sha256(folder / "analysis/comparison.json")
+
+    # Hash every selected source/evidence file without relying on machine-local paths.
+    archive = read(folder / "archive_provenance.json")
+    assert archive["schema"] == "strategy-replacement-archive-v1" and archive["status"] == "PASS"
+    published, selected = set(), set()
+    for row in archive["files"]:
+        path = ROOT / row["published"]
+        assert path.resolve().is_relative_to(ROOT) and path.is_file() and not path.is_symlink(), path
+        assert row["published"] not in published and row["transformation"] == "none", path
+        published.add(row["published"])
+        assert path.stat().st_size == row["bytes"] and sha256(path) == row["sha256"], path
+        if row["kind"] == "frozen_source":
+            logical = row["logical_source"]
+            assert logical not in selected, logical
+            selected.add(logical)
+            assert frozen[logical] == row["expected_source_sha256"] == row["sha256"], logical
+    omitted = archive["omitted_frozen_sources"]
+    omitted_names = {row["source"] for row in omitted}
+    assert len(omitted_names) == len(omitted) and not selected & omitted_names
+    assert selected == set(archive["selected_frozen_sources"])
+    assert selected | omitted_names == set(frozen)
+    assert all(row["reason"] and frozen[row["source"]] == row["sha256"] for row in omitted)
+    required = (
+        "vla/run_strategy_replacement_v3.py", "vla/run_strategy_replacement_v2.py",
+        "vla/run_strategy_replacement_pipeline.py", "vla/train_strategy_replacement.py",
+        "vla/prepare_strategy_replacement.py", "vla/analyze_strategy_replacement.py",
+        "vla/export_strategy_episode.py", "vla/strategy_replacement_io.py", "vla/verify_merged_oracles.py",
+        "vla_lab/scripts/collect_strategy_replacement.py", "vla_lab/scripts/collect_strategy_replacement_v2.py",
+        "vla_lab/scripts/collect_strategy_replacement_v3.py", "vla_lab/scripts/oracle_strategy_drawer.py",
+        "vla_lab/scripts/oracle_strategy_drawer_v2.py", "vla_lab/scripts/oracle_strategy_drawer_v3.py",
+        "vla_lab/scripts/oracle_strategy_pickplace.py", "vla_lab/scripts/oracle.py", "vla_lab/scripts/sim_env.py",
+        "vla_lab/scripts/eval_smolvla_instrumented.py", "vla_lab/scripts/eval_diagnostics.py",
+        "scripts/success_original.py", "scripts/vendor/original_predicates.py",
+        "scripts/export_keyboard_episode.py", "scripts/validate_keyboard_dataset.py",
+        "lerobot/scripts/lerobot_train.py", "lerobot/policies/smolvla/modeling_smolvla.py",
+        "lerobot/policies/smolvla/processor_smolvla.py", "lerobot/policies/smolvla/smolvlm_with_expert.py",
+        "lerobot/datasets/factory.py", "lerobot/datasets/aggregate.py", "lerobot/datasets/lerobot_dataset.py",
+    )
+    for suffix in required:
+        assert any(path.endswith("/" + suffix) for path in selected), ("required frozen source", suffix)
+    assert archive["file_count"] == len(published)
+    assert archive["copied_bytes"] == sum(row["bytes"] for row in archive["files"])
+    assert archive["verified_all_frozen_source_count"] == len(frozen)
+    assert sha256(ROOT / archive["report"]["published"]) == archive["report"]["sha256"]
+    return {**measured, "groups": group_results, "training_episodes": 500, "training_frames": 215641,
+            "archived_files": len(published), "frozen_sources_checked": len(selected),
+            "excluded_model_weights_checked": False, "excluded_dataset_samples_checked": False}
+
 class LinkParser(HTMLParser):
     def __init__(self):
         super().__init__(); self.links = []
@@ -143,6 +369,7 @@ def main():
     for name, field in (("config.json", "config_sha256"), ("train_config.json", "training_config_sha256"),
                         ("joint_delta_stats.json", "stats_sha256")):
         assert hashlib.sha256((ROOT / "artifacts/configs/joint_delta" / name).read_bytes()).hexdigest() == identity[field]
+    report["strategy_replacement"] = verify_strategy_replacement(base, summary_entries["strategy_replacement"])
     # Every evidence file copied to the publication is checked against its manifest.
     copies = read(ROOT / "artifacts/provenance/copied_files.json")["files"]
     for row in copies:

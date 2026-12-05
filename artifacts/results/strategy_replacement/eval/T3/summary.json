@@ -1,0 +1,23 @@
+{
+  "task": "T3",
+  "instruction": "Pick up the ketchup, and put it in the basket.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 19,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 760,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 22.6,
+  "videos": {
+    "success": "T3_success_seed100000.mp4",
+    "failure": "T3_failure_seed100001.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 265,
+  "select_action_wall_seconds": 85.92145299999997
+}

@@ -1,6 +1,6 @@
 {
   "schema": "vla-public-experiment-summary-v1",
-  "evidence_cutoff": "Completed joint-delta action50 and same-model action15, 250 episodes each; 2026-12-04",
+  "evidence_cutoff": "Completed grasp-strategy replacement absolute-action50 training and evaluation, 250 episodes; 2026-12-05",
   "experiments": [
     {
       "id": "baseline",
@@ -1285,11 +1285,233 @@
       ],
       "paired_evidence": "artifacts/results/joint_delta_action15/analysis/comparison.json",
       "comparison_sha256": "21db38c7e1ed638e8d2186fc6e9b6f4873f20ae0dc9811e97f7b3c71e62b95c4"
+    },
+    {
+      "id": "strategy_replacement",
+      "status": "complete",
+      "episodes": 250,
+      "successes": 147,
+      "success_rate": 0.588,
+      "training_steps": 25000,
+      "additional_training_steps": null,
+      "training_episodes": 500,
+      "training_frames": 215641,
+      "training_seed": 1000,
+      "batch_size": 16,
+      "chunk_size": 50,
+      "n_action_steps": 50,
+      "action_representation": "absolute_joint_targets_v1",
+      "model_sha256": "8ba3df23d7f04f721e2597a94f3495b89abf137d37e6b0b54d3b0a479176bd27",
+      "comparison_baseline": "absolute_baseline_action50",
+      "paired": {
+        "episodes": 250,
+        "baseline_successes": 126,
+        "candidate_successes": 147,
+        "baseline_rate": 0.504,
+        "candidate_rate": 0.588,
+        "difference_pp": 8.4,
+        "failure_to_success": 60,
+        "success_to_failure": 39,
+        "mcnemar_exact_two_sided_p": 0.0438752935870152
+      },
+      "groups": {
+        "changed4": {
+          "episodes": 100,
+          "baseline_successes": 24,
+          "candidate_successes": 53,
+          "baseline_rate": 0.24,
+          "candidate_rate": 0.53,
+          "difference_pp": 29.0,
+          "failure_to_success": 41,
+          "success_to_failure": 12,
+          "mcnemar_exact_two_sided_p": 8.171334999262925e-05
+        },
+        "retained6": {
+          "episodes": 150,
+          "baseline_successes": 102,
+          "candidate_successes": 94,
+          "baseline_rate": 0.68,
+          "candidate_rate": 0.6266666666666667,
+          "difference_pp": -5.333333333333333,
+          "failure_to_success": 19,
+          "success_to_failure": 27,
+          "mcnemar_exact_two_sided_p": 0.3019956131896606
+        }
+      },
+      "task_pairs": [
+        {
+          "task": "T1",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 18,
+            "candidate_successes": 16,
+            "baseline_rate": 0.72,
+            "candidate_rate": 0.64,
+            "difference_pp": -8.0,
+            "failure_to_success": 2,
+            "success_to_failure": 4,
+            "mcnemar_exact_two_sided_p": 0.6875
+          }
+        },
+        {
+          "task": "T2",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 10,
+            "candidate_successes": 14,
+            "baseline_rate": 0.4,
+            "candidate_rate": 0.56,
+            "difference_pp": 16.0,
+            "failure_to_success": 5,
+            "success_to_failure": 1,
+            "mcnemar_exact_two_sided_p": 0.21875
+          }
+        },
+        {
+          "task": "T3",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 5,
+            "candidate_successes": 19,
+            "baseline_rate": 0.2,
+            "candidate_rate": 0.76,
+            "difference_pp": 56.0,
+            "failure_to_success": 14,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 0.0001220703125
+          }
+        },
+        {
+          "task": "T4",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 10,
+            "candidate_successes": 6,
+            "baseline_rate": 0.4,
+            "candidate_rate": 0.24,
+            "difference_pp": -16.0,
+            "failure_to_success": 4,
+            "success_to_failure": 8,
+            "mcnemar_exact_two_sided_p": 0.3876953125
+          }
+        },
+        {
+          "task": "T5",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 17,
+            "candidate_successes": 17,
+            "baseline_rate": 0.68,
+            "candidate_rate": 0.68,
+            "difference_pp": 0.0,
+            "failure_to_success": 4,
+            "success_to_failure": 4,
+            "mcnemar_exact_two_sided_p": 1.0
+          }
+        },
+        {
+          "task": "T6",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 24,
+            "candidate_successes": 25,
+            "baseline_rate": 0.96,
+            "candidate_rate": 1.0,
+            "difference_pp": 4.0,
+            "failure_to_success": 1,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 1.0
+          }
+        },
+        {
+          "task": "T7",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 5,
+            "candidate_successes": 8,
+            "baseline_rate": 0.2,
+            "candidate_rate": 0.32,
+            "difference_pp": 12.0,
+            "failure_to_success": 6,
+            "success_to_failure": 3,
+            "mcnemar_exact_two_sided_p": 0.5078125
+          }
+        },
+        {
+          "task": "T8",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 21,
+            "candidate_successes": 13,
+            "baseline_rate": 0.84,
+            "candidate_rate": 0.52,
+            "difference_pp": -32.0,
+            "failure_to_success": 3,
+            "success_to_failure": 11,
+            "mcnemar_exact_two_sided_p": 0.057373046875
+          }
+        },
+        {
+          "task": "T9",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 12,
+            "candidate_successes": 9,
+            "baseline_rate": 0.48,
+            "candidate_rate": 0.36,
+            "difference_pp": -12.0,
+            "failure_to_success": 4,
+            "success_to_failure": 7,
+            "mcnemar_exact_two_sided_p": 0.548828125
+          }
+        },
+        {
+          "task": "T10",
+          "paired": {
+            "episodes": 25,
+            "baseline_successes": 4,
+            "candidate_successes": 20,
+            "baseline_rate": 0.16,
+            "candidate_rate": 0.8,
+            "difference_pp": 64.0,
+            "failure_to_success": 17,
+            "success_to_failure": 1,
+            "mcnemar_exact_two_sided_p": 0.00014495849609375
+          }
+        }
+      ],
+      "replaced_tasks": [
+        "T3",
+        "T4",
+        "T7",
+        "T10"
+      ],
+      "retained_tasks": [
+        "T1",
+        "T2",
+        "T5",
+        "T6",
+        "T8",
+        "T9"
+      ],
+      "replacement_episodes": 200,
+      "retained_original_episodes": 300,
+      "paired_evidence": "artifacts/results/strategy_replacement/analysis/comparison.json",
+      "comparison_sha256": "089f19431afafb6d5e157573057fda032d35e93c128dbed607e2f76e59d95fcc",
+      "comparison_limits": [
+        "One fresh training run per dataset; one rollout per public layout seed.",
+        "Changed collection trajectories also change episode lengths, action/state statistics and training samples.",
+        "Retained6 tasks share the newly trained model and are not an unaffected independent control group.",
+        "Same layout seeds do not imply deterministic rendering, physics or identical policy noise consumption.",
+        "Resume restores optimizer/scheduler/RNG but not an exact DataLoader sampler cursor.",
+        "Failure stages are shared post-hoc trace diagnostics, not the original success predicate.",
+        "Task/group p-values are exploratory and not adjusted for multiple comparisons."
+      ]
     }
   ],
   "report": {
     "path": "vla/reports/failure_analysis_20261127/failure_analysis.html",
-    "sha256": "785ecad170920d80b934fe92a6ad1dbc8cc5bc3d36b818a2e3bb7d3db156c496",
+    "sha256": "4997b79cc74ea2a3fe50faeec413d0d8de37384cb3f9593cf0c7923a393e78d3",
     "headings": [
       "1. 평가 결과와 우선순위",
       "2. 어느 단계에서 실패하는가",
@@ -1302,7 +1524,8 @@
       "후속 평가: 관측 상태 예측의 행동 연결",
       "후속 평가: 정답 위치 입력의 효과",
       "관절 증분 행동 재학습 — T1~T10 각 25회",
-      "같은 증분 모델의 재계획 주기: action50 → action15"
+      "같은 증분 모델의 재계획 주기: action50 → action15",
+      "T3·T4·T7·T10 수집 동작 교체 후 절대 행동 재학습"
     ],
     "latest_gt_append_status": "APPENDED",
     "latest_gt_append_sha_matches": false,
@@ -1312,16 +1535,19 @@
       "state_observer",
       "gt_pose",
       "joint_delta",
-      "joint_delta_action15"
+      "joint_delta_action15",
+      "strategy_replacement"
     ],
     "not_included_as_appended_sections": [
       "recovery_mix",
       "recovery_only_finetune",
       "joint_target_slew"
     ],
-    "published_sha256": "bf83174f7d6349b102108dd9624bccb7748e6ade9f27f0d8c37e4e44fee0fc14",
+    "published_sha256": "f2f78f858772c8fdb5881fd848f17dad795a449d0bb78fab13285bc12fe2383b",
     "latest_gt_append_note": "Historical GT append hash predates the subsequent joint-delta sections.",
-    "latest_joint_delta_append_chain_verified": true
+    "latest_joint_delta_append_chain_verified": true,
+    "latest_strategy_replacement_append_chain_verified": true,
+    "latest_strategy_replacement_append_receipt": "artifacts/results/strategy_replacement/analysis/append_report_receipt.json"
   },
   "comparability_notes": [
     "Do not rank across different task sets, seeds, training budgets, or privileged-input conditions.",

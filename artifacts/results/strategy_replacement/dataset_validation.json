@@ -1,0 +1,1049 @@
+{
+  "status": "PASS",
+  "root": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/datasets/merged/RBY1-T1-T10-StrategyReplacement",
+  "episodes": 500,
+  "frames": 215641,
+  "tasks": 10,
+  "fps": 15,
+  "numeric_arrays_exact_to_sources": true,
+  "episode_indices_and_task_mapping_match": true,
+  "video_references_and_durations_valid": true,
+  "sampled_video_images": 1908,
+  "max_sampled_video_mse": 0.0,
+  "sources": [
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T1/oracle",
+      "episodes": 50,
+      "frames": 13145
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T2/oracle",
+      "episodes": 50,
+      "frames": 12715
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000000/dataset",
+      "episodes": 1,
+      "frames": 414
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000001/dataset",
+      "episodes": 1,
+      "frames": 424
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000002/dataset",
+      "episodes": 1,
+      "frames": 414
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000003/dataset",
+      "episodes": 1,
+      "frames": 425
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000004/dataset",
+      "episodes": 1,
+      "frames": 404
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000005/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000006/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000007/dataset",
+      "episodes": 1,
+      "frames": 416
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000008/dataset",
+      "episodes": 1,
+      "frames": 419
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000009/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000010/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000011/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000012/dataset",
+      "episodes": 1,
+      "frames": 416
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000013/dataset",
+      "episodes": 1,
+      "frames": 409
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000014/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000015/dataset",
+      "episodes": 1,
+      "frames": 402
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000016/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000017/dataset",
+      "episodes": 1,
+      "frames": 422
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000018/dataset",
+      "episodes": 1,
+      "frames": 413
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000019/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000020/dataset",
+      "episodes": 1,
+      "frames": 424
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000021/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000022/dataset",
+      "episodes": 1,
+      "frames": 425
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000023/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000024/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000025/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000026/dataset",
+      "episodes": 1,
+      "frames": 416
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000027/dataset",
+      "episodes": 1,
+      "frames": 419
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000028/dataset",
+      "episodes": 1,
+      "frames": 419
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000029/dataset",
+      "episodes": 1,
+      "frames": 409
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000030/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000031/dataset",
+      "episodes": 1,
+      "frames": 407
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000032/dataset",
+      "episodes": 1,
+      "frames": 404
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000033/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000034/dataset",
+      "episodes": 1,
+      "frames": 422
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000035/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000036/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000037/dataset",
+      "episodes": 1,
+      "frames": 411
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000038/dataset",
+      "episodes": 1,
+      "frames": 416
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000039/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000040/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000041/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000042/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000043/dataset",
+      "episodes": 1,
+      "frames": 411
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000044/dataset",
+      "episodes": 1,
+      "frames": 430
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000045/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000046/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000047/dataset",
+      "episodes": 1,
+      "frames": 401
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000048/dataset",
+      "episodes": 1,
+      "frames": 424
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000049/dataset",
+      "episodes": 1,
+      "frames": 411
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000000/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000001/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000002/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000003/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000004/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000005/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000006/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000007/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000008/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000009/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000010/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000011/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000012/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000013/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000014/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000015/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000016/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000017/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000018/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000019/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000020/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000021/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000022/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000023/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000024/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000025/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000026/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000027/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000028/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000029/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000030/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000031/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000032/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000033/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000034/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000035/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000036/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000037/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000038/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000039/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000040/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000041/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000042/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000043/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000044/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000045/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000046/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000047/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000048/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T4/episodes/seed000049/dataset",
+      "episodes": 1,
+      "frames": 318
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T5/oracle",
+      "episodes": 50,
+      "frames": 20300
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T6/oracle",
+      "episodes": 50,
+      "frames": 10700
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000000/dataset",
+      "episodes": 1,
+      "frames": 743
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000001/dataset",
+      "episodes": 1,
+      "frames": 733
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000002/dataset",
+      "episodes": 1,
+      "frames": 739
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000003/dataset",
+      "episodes": 1,
+      "frames": 721
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000005/dataset",
+      "episodes": 1,
+      "frames": 748
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000006/dataset",
+      "episodes": 1,
+      "frames": 747
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000007/dataset",
+      "episodes": 1,
+      "frames": 749
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000008/dataset",
+      "episodes": 1,
+      "frames": 733
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000011/dataset",
+      "episodes": 1,
+      "frames": 728
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000012/dataset",
+      "episodes": 1,
+      "frames": 733
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000013/dataset",
+      "episodes": 1,
+      "frames": 760
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000015/dataset",
+      "episodes": 1,
+      "frames": 749
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000016/dataset",
+      "episodes": 1,
+      "frames": 748
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000018/dataset",
+      "episodes": 1,
+      "frames": 746
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000020/dataset",
+      "episodes": 1,
+      "frames": 744
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000021/dataset",
+      "episodes": 1,
+      "frames": 755
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000022/dataset",
+      "episodes": 1,
+      "frames": 722
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000023/dataset",
+      "episodes": 1,
+      "frames": 751
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000024/dataset",
+      "episodes": 1,
+      "frames": 738
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000025/dataset",
+      "episodes": 1,
+      "frames": 741
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000026/dataset",
+      "episodes": 1,
+      "frames": 749
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000028/dataset",
+      "episodes": 1,
+      "frames": 758
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000029/dataset",
+      "episodes": 1,
+      "frames": 724
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000030/dataset",
+      "episodes": 1,
+      "frames": 729
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000031/dataset",
+      "episodes": 1,
+      "frames": 569
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000032/dataset",
+      "episodes": 1,
+      "frames": 740
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000033/dataset",
+      "episodes": 1,
+      "frames": 742
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000034/dataset",
+      "episodes": 1,
+      "frames": 727
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000035/dataset",
+      "episodes": 1,
+      "frames": 719
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000036/dataset",
+      "episodes": 1,
+      "frames": 738
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000037/dataset",
+      "episodes": 1,
+      "frames": 754
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000038/dataset",
+      "episodes": 1,
+      "frames": 743
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000039/dataset",
+      "episodes": 1,
+      "frames": 736
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000040/dataset",
+      "episodes": 1,
+      "frames": 741
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000041/dataset",
+      "episodes": 1,
+      "frames": 767
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000042/dataset",
+      "episodes": 1,
+      "frames": 788
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000044/dataset",
+      "episodes": 1,
+      "frames": 723
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000045/dataset",
+      "episodes": 1,
+      "frames": 744
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000047/dataset",
+      "episodes": 1,
+      "frames": 753
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000048/dataset",
+      "episodes": 1,
+      "frames": 744
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000049/dataset",
+      "episodes": 1,
+      "frames": 741
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000050/dataset",
+      "episodes": 1,
+      "frames": 741
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000052/dataset",
+      "episodes": 1,
+      "frames": 748
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000053/dataset",
+      "episodes": 1,
+      "frames": 742
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000054/dataset",
+      "episodes": 1,
+      "frames": 740
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000055/dataset",
+      "episodes": 1,
+      "frames": 757
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000057/dataset",
+      "episodes": 1,
+      "frames": 734
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000058/dataset",
+      "episodes": 1,
+      "frames": 731
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000059/dataset",
+      "episodes": 1,
+      "frames": 746
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000060/dataset",
+      "episodes": 1,
+      "frames": 725
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T8/oracle",
+      "episodes": 50,
+      "frames": 14123
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T9/oracle",
+      "episodes": 50,
+      "frames": 25352
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000000/dataset",
+      "episodes": 1,
+      "frames": 884
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000001/dataset",
+      "episodes": 1,
+      "frames": 928
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000002/dataset",
+      "episodes": 1,
+      "frames": 913
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000003/dataset",
+      "episodes": 1,
+      "frames": 922
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000004/dataset",
+      "episodes": 1,
+      "frames": 927
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000005/dataset",
+      "episodes": 1,
+      "frames": 938
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000006/dataset",
+      "episodes": 1,
+      "frames": 961
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000008/dataset",
+      "episodes": 1,
+      "frames": 956
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000009/dataset",
+      "episodes": 1,
+      "frames": 933
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000010/dataset",
+      "episodes": 1,
+      "frames": 925
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000011/dataset",
+      "episodes": 1,
+      "frames": 882
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000012/dataset",
+      "episodes": 1,
+      "frames": 928
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000013/dataset",
+      "episodes": 1,
+      "frames": 897
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000014/dataset",
+      "episodes": 1,
+      "frames": 932
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000015/dataset",
+      "episodes": 1,
+      "frames": 898
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000017/dataset",
+      "episodes": 1,
+      "frames": 903
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000018/dataset",
+      "episodes": 1,
+      "frames": 906
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000019/dataset",
+      "episodes": 1,
+      "frames": 942
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000020/dataset",
+      "episodes": 1,
+      "frames": 881
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000021/dataset",
+      "episodes": 1,
+      "frames": 918
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000022/dataset",
+      "episodes": 1,
+      "frames": 907
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000023/dataset",
+      "episodes": 1,
+      "frames": 888
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000024/dataset",
+      "episodes": 1,
+      "frames": 908
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000025/dataset",
+      "episodes": 1,
+      "frames": 928
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000026/dataset",
+      "episodes": 1,
+      "frames": 914
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000027/dataset",
+      "episodes": 1,
+      "frames": 898
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000028/dataset",
+      "episodes": 1,
+      "frames": 917
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000029/dataset",
+      "episodes": 1,
+      "frames": 886
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000030/dataset",
+      "episodes": 1,
+      "frames": 902
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000031/dataset",
+      "episodes": 1,
+      "frames": 905
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000034/dataset",
+      "episodes": 1,
+      "frames": 921
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000035/dataset",
+      "episodes": 1,
+      "frames": 911
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000036/dataset",
+      "episodes": 1,
+      "frames": 893
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000037/dataset",
+      "episodes": 1,
+      "frames": 894
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000038/dataset",
+      "episodes": 1,
+      "frames": 964
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000039/dataset",
+      "episodes": 1,
+      "frames": 912
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000040/dataset",
+      "episodes": 1,
+      "frames": 895
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000041/dataset",
+      "episodes": 1,
+      "frames": 925
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000043/dataset",
+      "episodes": 1,
+      "frames": 922
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000044/dataset",
+      "episodes": 1,
+      "frames": 907
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000045/dataset",
+      "episodes": 1,
+      "frames": 930
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000046/dataset",
+      "episodes": 1,
+      "frames": 921
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000047/dataset",
+      "episodes": 1,
+      "frames": 891
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000048/dataset",
+      "episodes": 1,
+      "frames": 906
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000049/dataset",
+      "episodes": 1,
+      "frames": 901
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000050/dataset",
+      "episodes": 1,
+      "frames": 909
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000051/dataset",
+      "episodes": 1,
+      "frames": 911
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000052/dataset",
+      "episodes": 1,
+      "frames": 898
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000053/dataset",
+      "episodes": 1,
+      "frames": 919
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000054/dataset",
+      "episodes": 1,
+      "frames": 898
+    }
+  ],
+  "original_episodes": 300,
+  "replacement_episodes": 200,
+  "video_storage": "immutable hardlinks; zero re-encoding/copy",
+  "source_modified": false
+}

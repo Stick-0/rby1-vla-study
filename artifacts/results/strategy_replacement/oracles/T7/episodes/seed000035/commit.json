@@ -1,0 +1,300 @@
+{
+  "status": "PASS",
+  "task": "T7",
+  "seed": 35,
+  "frames": 719,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000035/raw/episode-4e9c67af32524823835e630b4b2375a2",
+  "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T7/episodes/seed000035/dataset",
+  "strategy_report": {
+    "strategy": "single-open-finger-vertical-insertion-pull-v1",
+    "passed": true,
+    "failure_reason": null,
+    "phase": "finished",
+    "criteria": {
+      "measured_single_finger_insertion": true,
+      "opening_during_exclusive_finger_pull": true,
+      "fully_open_drawer_phase": true,
+      "measured_axis_within_10deg": true,
+      "vertical_insertion_xy_within_3mm": true
+    },
+    "metrics": {
+      "observed_frames": 719,
+      "maximum_finger_axis_degrees": 8.028420204961344,
+      "maximum_insertion_xy_drift_m": 0.00010102221625340048,
+      "maximum_opening_during_insertion_m": 0.0,
+      "gripper_open_violations": 0,
+      "opening_during_pull_m": 0.1947976052761078,
+      "outward_tcp_pull_m": 0.1996285632517204,
+      "contact_frames": {
+        "pull:ee_finger_r2": 73
+      },
+      "contact_max_impulse_ns": {
+        "pull:ee_finger_r2": 1.7872380020179082
+      },
+      "gripper_measurement_frames": 120,
+      "command_closed_frames": 0,
+      "maximum_inward_closure_per_finger_m": [
+        0.0,
+        2.4369060993192915e-05
+      ],
+      "maximum_outward_deflection_per_finger_m": [
+        0.0004881079494953172,
+        0.005000000745058061
+      ],
+      "maximum_finger_inward_closure_m": 2.4369060993192915e-05,
+      "maximum_finger_outward_deflection_m": 0.005000000745058061,
+      "minimum_measured_finger_outward_position_m": 0.044975630939006805,
+      "maximum_handle_translation_identity_error_m": 7.251217997429632e-07
+    },
+    "geometry": {
+      "bar_bounds": [
+        [
+          0.5743966186859748,
+          0.11422041207406343,
+          0.9752798457485856
+        ],
+        [
+          0.5971788126465061,
+          0.24578980937243494,
+          0.9994517418566347
+        ]
+      ],
+      "panel_bounds": [
+        [
+          0.620785388522403,
+          0.02133027892933298,
+          0.9459888023645692
+        ],
+        [
+          0.6288030577455611,
+          0.3393268663985606,
+          1.0350629826976447
+        ]
+      ],
+      "support_bounds": [
+        [
+          [
+            0.5969711911301561,
+            0.1252394480627972,
+            0.9791959006021094
+          ],
+          [
+            0.6282442284584779,
+            0.14024941385318157,
+            0.9955356777281105
+          ]
+        ],
+        [
+          [
+            0.5969715390990173,
+            0.22106828636900935,
+            0.9790817051926152
+          ],
+          [
+            0.6282445764276616,
+            0.2360782521598658,
+            0.9956498825375142
+          ]
+        ]
+      ],
+      "gap_x": [
+        0.5971788126465061,
+        0.620785388522403
+      ],
+      "gap_y": [
+        0.14024941385318157,
+        0.22106828636900935
+      ],
+      "gap_width_m": 0.023606575875896874,
+      "gap_length_m": 0.08081887251582778,
+      "mesh_paths": {
+        "1": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider1_m",
+        "2": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider2_m",
+        "3": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider3_m",
+        "4": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider4_m"
+      }
+    },
+    "parameters": {
+      "strategy": "single-open-finger-vertical-insertion-pull-v1",
+      "task": "T7",
+      "arm": "right",
+      "inserted_finger": "ee_finger_r2",
+      "other_finger": "ee_finger_r1",
+      "gripper_command": "fully_open_throughout_drawer_phase",
+      "insertion_path": "constant robot-frame x/y, decreasing z",
+      "nominal_axis_degrees": 0.0,
+      "commanded_axis_degrees": 8.0,
+      "maximum_measured_axis_degrees": 10.0,
+      "insertion_depth_m": 0.008,
+      "insertion_clearance_m": 0.065,
+      "position_tolerance_m": 0.0015,
+      "insertion_xy_tolerance_m": 0.003,
+      "geometry_margin_m": 0.0005,
+      "target_tcp": [
+        0.5521835268113892,
+        0.16565885011109543,
+        1.0147738776367399
+      ],
+      "target_rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "physics_controller": "unchanged TaskEnv.action / finger_step / apply",
+      "fallback": "none",
+      "geometry": {
+        "bar_bounds": [
+          [
+            0.5743966186859748,
+            0.11422041207406343,
+            0.9752798457485856
+          ],
+          [
+            0.5971788126465061,
+            0.24578980937243494,
+            0.9994517418566347
+          ]
+        ],
+        "panel_bounds": [
+          [
+            0.620785388522403,
+            0.02133027892933298,
+            0.9459888023645692
+          ],
+          [
+            0.6288030577455611,
+            0.3393268663985606,
+            1.0350629826976447
+          ]
+        ],
+        "support_bounds": [
+          [
+            [
+              0.5969711911301561,
+              0.1252394480627972,
+              0.9791959006021094
+            ],
+            [
+              0.6282442284584779,
+              0.14024941385318157,
+              0.9955356777281105
+            ]
+          ],
+          [
+            [
+              0.5969715390990173,
+              0.22106828636900935,
+              0.9790817051926152
+            ],
+            [
+              0.6282445764276616,
+              0.2360782521598658,
+              0.9956498825375142
+            ]
+          ]
+        ],
+        "gap_x": [
+          0.5971788126465061,
+          0.620785388522403
+        ],
+        "gap_y": [
+          0.14024941385318157,
+          0.22106828636900935
+        ],
+        "gap_width_m": 0.023606575875896874,
+        "gap_length_m": 0.08081887251582778,
+        "mesh_paths": {
+          "1": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider1_m",
+          "2": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider2_m",
+          "3": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider3_m",
+          "4": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider4_m"
+        }
+      },
+      "kinematic_precheck": {
+        "status": "PASS",
+        "arm": "right",
+        "sampled_poses": 44,
+        "deterministic_attempt": 0,
+        "maximum_position_error_m": 4.6689609180616995e-05,
+        "maximum_orientation_error_rad": 0.00011377125210804194,
+        "minimum_joint_limit_margin_rad": 2.3220336764495642e-10,
+        "initial_arm_goal": [
+          -2.1438688294555983,
+          -0.09372491607755014,
+          1.2036373209220717,
+          -0.9161253285542424,
+          1.792879448274032,
+          -1.561925954399474,
+          -1.342870812563622
+        ],
+        "limitation": "Kinematic screening only; physical contact gates remain mandatory."
+      },
+      "measurement_revision": "open-gripper-directional-clearance-v2",
+      "gripper_open_measurement": "command open and each signed outward finger position >= nominal minus inward tolerance",
+      "nominal_finger_outward_position_m": 0.045,
+      "inward_closure_tolerance_m": 0.0015,
+      "minimum_finger_outward_position_m": 0.0435,
+      "outward_deflection_handling": "reported separately; does not constitute an inward closing action",
+      "motion_and_physics_revision": "T7 pull endpoint 20cm; original controller/physics and T4 motion unchanged",
+      "route_revision": "t7-closed-fixture-cache-and-20cm-pull-v3",
+      "requested_pull_m": 0.2,
+      "body_root_mesh_cached_before_opening": true,
+      "initial_handle_robot": [
+        0.5803966186859748,
+        0.18000511072324918,
+        0.9873657938026101
+      ],
+      "original_bowl_plan_unchanged": true
+    },
+    "limitation": "Geometric and contact-based method evidence; official task success is checked separately.",
+    "measurement_revision": "open-gripper-directional-clearance-v2",
+    "route_revision": "t7-closed-fixture-cache-and-20cm-pull-v3"
+  },
+  "artifact_sha256": {
+    ".export.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempt.json": "7db5fedb0f8a14fd104254a3db59f65df0c0d911b117be2d9bbfbcadb3777f68",
+    "dataset/README.md": "2d4b0c93c42d33f7415cad00c24fd8d3a4851e353f492867708583215e030c44",
+    "dataset/data/chunk-000/file-000.parquet": "2530db9564df7b5e7d84aa995a165c8c719cd139bc0905ce4250866c7ec2e9d3",
+    "dataset/meta/episodes/chunk-000/file-000.parquet": "bcf30eadcf337263dea7851489db302e300e50fa48dfa15a04c0569957d46324",
+    "dataset/meta/info.json": "bf65e7034231af5c1c7462cf44659ad0fdb8765da5c9dcf817d337ced3468462",
+    "dataset/meta/keyboard_collection.json": "ac3f31ce959f064c7e24ff11aaff97e2cbcbf8a2c9d848a5436e87d4e279ea37",
+    "dataset/meta/keyboard_episodes.json": "c1d63a39bacdcde71e6d7c3fae6b20e8964142dcba86e5a18c4dc6c32e4d2a89",
+    "dataset/meta/stats.json": "542e400cbc62a99bab6419d94c06eca4c5f38f0c586a29fd8d6397bd6f371d00",
+    "dataset/meta/tasks.parquet": "60bf850d2ac3f59f99f9f04197fb8cbde5478ba2884c8945ac8bea4f7fe8ee17",
+    "dataset/videos/observation.images.front/chunk-000/file-000.mp4": "7aafc457c59950696af5fc9259166b2ac6590c0509f6861dc48f9b7f93506a20",
+    "dataset/videos/observation.images.left/chunk-000/file-000.mp4": "45add3822c3e60cf5298435f4f41cb4e3fe59a1198899c4229ea041bcfdacb93",
+    "dataset/videos/observation.images.right/chunk-000/file-000.mp4": "46c81a768f3e487707983b420d53e826e656a6d3d7dc508f9fcaf82bd31f52ca",
+    "dataset.export.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "export_verified.json": "c10a05b4d41d177af35d2b7f1c0add62bdb877fd8c4962e0e0e886cfd96402df",
+    "png_retention.json": "fbc3fcbac4fbfb18a524cb95306b09778542d79a4aa182941a0426760c7102d5",
+    "preview/first_person_000000.png": "a46dedfd192b6fac731271203241923cd063e8962534e270d411b31d526308e1",
+    "preview/first_person_000359.png": "1c8f0a9b23331906fa13e3d2a9a26d2715d87fbc6001cd71f5e5579266584006",
+    "preview/first_person_000718.png": "4512fc886d8df98ea82c17adf5b56344728777a31c0897e7fdd23548dd1722a0",
+    "preview/left_hand_000000.png": "c053576d43a9c7da65c279ce2bfdb089092370b6a72e5ac5eca8d14dcd2daa6b",
+    "preview/left_hand_000359.png": "3dc25da11f93b6f024b318da1a2a54c46cf050802feb1d7c40ebd4ea75b8ef5e",
+    "preview/left_hand_000718.png": "1a3e88df3202b76d78f6505961bb744f968ad6ef631fba35423f8b5b9b305452",
+    "preview/right_hand_000000.png": "e3112b71460a933b1d6e5d65904c5a35fd32870a6d0dd594edb5958a00bb755d",
+    "preview/right_hand_000359.png": "4f8f6dadba0bb6f1a2736abdc4288691744e822e767ecefeebbc198387b2ff96",
+    "preview/right_hand_000718.png": "8d96ec6896f05d60a3f38f37083f04af402c98cfeeac00f3dbe775c334883e60",
+    "raw/episode-4e9c67af32524823835e630b4b2375a2/episode.json": "f55c04d9ab88b0450b4affb32d3ffe8d054cc9b2bda04462a012b6e5b43535b3",
+    "raw/episode-4e9c67af32524823835e630b4b2375a2/initial_state.json": "bce9c839bf743e31ee9bef7ea74fd823dc273175348f9b60ac23e0ce735ca594",
+    "raw/episode-4e9c67af32524823835e630b4b2375a2/success_state.jsonl": "4e97db899310c832b8fa08515a0722a4d2709d0a576e7d6904333d21047fc691",
+    "raw/episode-4e9c67af32524823835e630b4b2375a2/trajectory.npz": "c104a11cd9ef2c544d093b8952fa8a4f65d693d387c89eb4e909a825e25c5450",
+    "strategy_trace.jsonl": "0ead1b5bc5cfbb7942413efc947426af8222bac3942196118db8065946b36750",
+    "validation.json": "6f91937cb6ad1004efd00a656b549b0cacf487878239c0bd71c677322d8ee88a"
+  },
+  "validation_sha256": "6f91937cb6ad1004efd00a656b549b0cacf487878239c0bd71c677322d8ee88a",
+  "committed_at": "2026-12-04T17:03:53+09:00"
+}

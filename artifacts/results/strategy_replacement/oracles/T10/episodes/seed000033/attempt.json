@@ -1,0 +1,49 @@
+{
+  "task": "T10",
+  "seed": 33,
+  "status": "FAILED",
+  "success_original": false,
+  "final_raw_predicate": false,
+  "strategy_report": {
+    "schema": "side-grasp-strategy-v1",
+    "task": "T10",
+    "strategy": "oblique_side_cans",
+    "passed": false,
+    "status": "FAIL",
+    "success_original": false,
+    "objects": {
+      "alphabet_soup": {
+        "status": "FAIL",
+        "reason": "object plan never started"
+      },
+      "tomato_sauce": {
+        "status": "FAIL",
+        "reason": "object plan never started"
+      }
+    },
+    "top_down_grasp_fallback": false,
+    "evidence": "Measured TCP insertion/orientation and sustained object-to-TCP co-lift; command-close alone is not held evidence.",
+    "thresholds": {
+      "minimum_insertion_m": 0.04,
+      "maximum_direction_error_deg": 25.0,
+      "maximum_grasp_pitch_error_deg": 20.0,
+      "minimum_lift_m": 0.045,
+      "maximum_hold_offset_change_m": 0.035,
+      "minimum_consecutive_held_frames": 8
+    }
+  },
+  "self_contacts": {},
+  "scene_contacts": {},
+  "frames": 0,
+  "raw_directory": null,
+  "failure_stage": "start",
+  "error": "ValueError('Invalid rotation')",
+  "moves": [],
+  "notes": {
+    "strategy_schema": "side-grasp-strategy-v1",
+    "strategy": "oblique_side_cans",
+    "top_down_grasp_fallback": false
+  },
+  "wall_seconds": 0.0,
+  "finished_at": "2026-12-04T18:47:50+09:00"
+}

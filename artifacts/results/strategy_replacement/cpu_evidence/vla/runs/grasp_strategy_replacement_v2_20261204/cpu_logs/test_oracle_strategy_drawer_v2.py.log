@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "count": 12,
+  "checks": [
+    "nominal_open_passes",
+    "recorded_outward_deflection_is_not_inward_closing",
+    "closed_command_rejected_even_with_open_measured_joints",
+    "either_inward_finger_or_closed_pair_rejected",
+    "original_1p5mm_inward_tolerance_boundary_preserved",
+    "nonfinite_and_wrong_shape_measurements_rejected",
+    "nonboolean_command_rejected",
+    "motion_geometry_contact_axis_gates_inherited_without_override",
+    "all_15_recorded_physics_traces_pass_directional_open_and_existing_method_gates",
+    "inherited_pull_gate_still_rejects_other_finger_contact",
+    "inherited_pull_gate_still_rejects_nonvertical_axis",
+    "metadata_and_report_revision_and_diagnostics_are_json_native"
+  ],
+  "recorded_regression": [
+    {
+      "seed": 9000,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9001,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9002,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9003,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9004,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9005,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9006,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9007,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9008,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9009,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9010,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9011,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9012,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9013,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    },
+    {
+      "seed": 9014,
+      "recorded_old_open_violations": 36,
+      "new_open_violations": 0,
+      "maximum_finger_outward_deflection_m": 0.0032775792479515092,
+      "maximum_finger_inward_closure_m": 2.5065690279005293e-05,
+      "method_evidence_passed": true,
+      "official_success_reinterpreted": false
+    }
+  ],
+  "frozen_original_sha256": "dfc20c687184d2e5f987e2c46773753b1a276449f0a4f349aa02ec76aebaae84",
+  "limitation": "Recorded method evidence only; earlier attempts remain failed, and new live withdrawal/retreat plus official success must still be verified."
+}

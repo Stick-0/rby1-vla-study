@@ -1,0 +1,55 @@
+{
+  "schema": "strategy-replacement-checkpoint-v1",
+  "run_root": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204",
+  "training_mode": "official",
+  "completed_steps": 25000,
+  "dataset_manifest_sha256": "35dc038149cbcfef5f4eb6836c03ef06cf89abf06fd171da29f987b758d0b93a",
+  "dataset_root": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/datasets/merged/RBY1-T1-T10-StrategyReplacement",
+  "dataset_episodes": 500,
+  "dataset_frames": 215641,
+  "original_episodes": 300,
+  "replacement_episodes": 200,
+  "action_representation": "absolute_joint_targets_v1",
+  "initial_policy": "/home/jm/.cache/huggingface/hub/models--lerobot--smolvla_base/snapshots/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+  "initial_policy_revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+  "initial_policy_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+  "model_sha256": "8ba3df23d7f04f721e2597a94f3495b89abf137d37e6b0b54d3b0a479176bd27",
+  "config_sha256": "5ac1e2fd22f50866af77e178693bf06b149f2359710dbecce2b2873eee5def5a",
+  "training_config_sha256": "de122e8754cbffb8040e9b8b6ac73a0db212b499ed3df3ca3fec17c82776949b",
+  "processor_sha256": {
+    "policy_preprocessor.json": "9ab6981b4ae06d45caa33f5fd1707416ec66067a710ec075a76adcff9d3e463f",
+    "policy_preprocessor_step_5_normalizer_processor.safetensors": "a798973a9f9d1b7ed4e245cbc7e74cb7a70629dbb59916c13f4787393f014058",
+    "policy_postprocessor.json": "68470e2ef2c5263e75791636bc3303dd73b0b51fe3bcb40e997e22d1fba84b64",
+    "policy_postprocessor_step_0_unnormalizer_processor.safetensors": "a798973a9f9d1b7ed4e245cbc7e74cb7a70629dbb59916c13f4787393f014058"
+  },
+  "stats_sha256": "9c687758bb6dc49ae17bda0a70f54b28d029bd2eeff1ff819c43dd3a98db131a",
+  "training_config_audit": {
+    "status": "PASS",
+    "baseline_train_config_sha256": "44338ba38d0eb12bf33d344dd4a6cb83ff014ab3b53ffac394a601d648777b09",
+    "changes": [
+      "replace four task demonstrations",
+      "new dataset normalization",
+      "output paths",
+      "keep latest checkpoint only"
+    ],
+    "action_representation": "absolute_joint_targets_v1",
+    "original_forward_loss_unchanged": true,
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "training_steps": 25000,
+    "training_seed": 1000,
+    "batch_size": 16
+  },
+  "training_state_sha256": {
+    "optimizer_param_groups.json": "8cf0ce8e4ff2fbc4c8c64da4707fb9a8028d47ff001d8eca5cb4ef8f16f9b7fd",
+    "rng_state.safetensors": "c7416f97008ed88c6913f0b5623de25c7743d804afa3bc42cb19a27b1ac86b03",
+    "training_step.json": "42b2bddc3a7a637a88b84a517798f1c65e4d573fc4899f355435be5bdf408445",
+    "optimizer_state.safetensors": "19fff9925aef1c000104b897ec458d0cf01f5080b0dc27b5281d67100bd07969",
+    "scheduler_state.json": "6a20b1ad44a71a5c41292f8eb9fc35707daf5289d9700859a3c5dce0a177a26f"
+  },
+  "checkpoint_retention": "latest complete only; earlier new-run checkpoints retired after replacement validates",
+  "resume_from_step": 0,
+  "resume_sampler_exact": false,
+  "attempt": 0,
+  "saved_at": "2026-12-04T22:03:55.693564+09:00"
+}

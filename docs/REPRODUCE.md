@@ -154,3 +154,17 @@ python vla/train_joint_delta.py --run "$VLA_RUNS/joint_delta_20261203" \
 학습 resume은 완료 checkpoint의 `train_config.json`과 optimizer/scheduler/RNG를 복원하지만 DataLoader sampler 위치는 저장하지 않아 bit-exact 연속 실행은 보장하지 않는다. 평가의 per-seed commit은 완료된 episode를 보존한다. 취소된 다른 실험을 재개하지 않는다.
 
 공개 `scripts/verify_archive.py`는 두250회 평가의 seed, 집계, primary action50→15 및 참고 절대 baseline 비교, 모델 식별자와 해시를 검증한다. 데이터·weights·NPZ·전체 영상은 별도 확보해야 한다. [실험별 조건과 파일](JOINT_DELTA.md)
+
+## T3·T4·T7·T10 시범 교체 실험
+
+완료 실행은 `grasp_strategy_replacement_v3_20261204`다. 공개 base에서 새로 학습했으며 증분 행동 모델이나 기존 Baseline 체크포인트를 이어 학습하지 않았다. [상세 조건](STRATEGY_REPLACEMENT.md)과 [실행 프로토콜](../artifacts/results/strategy_replacement/experiment_protocol.json)을 먼저 확인한다.
+
+1. T3 수평 측면, T10 하향 35° 측면, T4·T7 한 손가락 삽입·당김 전략으로 각 3개 시범 검증을 통과했다. 이 12개는 학습에서 제외했다.
+2. 각 과제에서 원래 성공·최종 성공 상태·방법·자기 접촉 기준을 모두 통과한 50개를 채택했다. 공식 수집은 seed 0부터 한 seed당 한 번 시도했다. 거절된 시도도 기록했다.
+3. 나머지 6개 과제의 원본 300개와 합쳐 500개·215,641프레임으로 구성했다. 수치 배열·과제 매핑·영상 참조를 검증하고 새 정규화 통계를 계산했다.
+4. 공개 base에서 25,000스텝, batch 16, seed 1000으로 절대 행동을 학습했다. 입력·손실·구조와 예측/실행 길이 50을 유지했다.
+5. 최종 25k 체크포인트를 T1~T10 각 25회, seed 100000–100024로 평가했다. 기존 절대 행동 모델의 같은 seed와 짝 비교했다.
+
+사용한 수집기·오라클·감독·학습·평가·분석 코드의 동결 복사본은 [실험 source](../artifacts/results/strategy_replacement/source/)에 있다. 기존 `overlay`를 소급 수정하지 않았다. 소스는 원래 작업공간 상대 구조와 경로·해시 검사를 보존한다. 새 환경에서는 필요한 외부 의존성·원본 데이터·모델을 준비하고 새 run ID와 그에 맞는 출처 manifest를 생성해야 한다. 완료된 run의 재개 스크립트를 그대로 실행하는 것으로 새 실험을 시작하지 않는다.
+
+`python3 scripts/verify_archive.py`는 공개된 episode 결과에서 전체·태스크별·교체/유지 그룹의 짝 비교를 재계산하고, 500개 데이터 검증 기록·학습 설정·평가 모델 식별자·복사 해시를 확인한다. 데이터·가중치·원시 궤적은 공개하지 않아 물리 시뮬레이션을 다시 실행하거나 모든 수집 접촉을 재판정하는 검사는 아니다.

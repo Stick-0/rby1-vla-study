@@ -1,0 +1,709 @@
+{
+  "status": "complete",
+  "task": "T10",
+  "target": 50,
+  "saved": 50,
+  "episodes": [
+    {
+      "seed": 0,
+      "raw_episode_id": "0256375136914fa4bd0ba03bb55341d4",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000000/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000000/raw/episode-0256375136914fa4bd0ba03bb55341d4",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000000/validation.json",
+        "sha256": "867223811791a5597064ef0b0b5b325b245a24f4991db1b157a79b78731f320b"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000000/commit.json",
+      "commit_sha256": "4779aa935b855dcd01dd275bb343145db390ac6547a7c275a985ee97d4c99032"
+    },
+    {
+      "seed": 1,
+      "raw_episode_id": "c77d72fb744e467b8145d3aa0d7cb31c",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000001/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000001/raw/episode-c77d72fb744e467b8145d3aa0d7cb31c",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000001/validation.json",
+        "sha256": "2137273c88274a246ccbe8f77f7fb69d4194c18eaf41a5fe180ddae1bf6d3f8e"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000001/commit.json",
+      "commit_sha256": "ca5edd679960bbf769f053db4db462ad5fdb1ae2bebe0f4bf46f0122b458c9ed"
+    },
+    {
+      "seed": 2,
+      "raw_episode_id": "9295d1fcc8d147ca8d78372ca49ba429",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000002/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000002/raw/episode-9295d1fcc8d147ca8d78372ca49ba429",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000002/validation.json",
+        "sha256": "39aecae568a7d4ced9191f23a343aa587a5d477929630a0e71e8b81ddc60f3ee"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000002/commit.json",
+      "commit_sha256": "dd4a67992ab9711584506e6ed53cd4839b388375bde1b3ddf207413fcfd3dc4b"
+    },
+    {
+      "seed": 3,
+      "raw_episode_id": "f7b6b58ca72e4479ac4cba130ec127ba",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000003/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000003/raw/episode-f7b6b58ca72e4479ac4cba130ec127ba",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000003/validation.json",
+        "sha256": "9d16f116f2697f25b529859e20f411fe63a588c486015f8a11d44952835878ae"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000003/commit.json",
+      "commit_sha256": "a22acc8147b9e4d652e068b89ad83f85a27499b5f8bd1f64285566f6b93c5f5b"
+    },
+    {
+      "seed": 4,
+      "raw_episode_id": "cd360e2e32d844a1bd9f85c413616213",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000004/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000004/raw/episode-cd360e2e32d844a1bd9f85c413616213",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000004/validation.json",
+        "sha256": "941bee36933667da2702878a919a68f348faf499fc6a66a07705b3d274bb514d"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000004/commit.json",
+      "commit_sha256": "e0ac66f263e63f63b7005ad72789f68c6115d609c93f5ac84574baecd22477f2"
+    },
+    {
+      "seed": 5,
+      "raw_episode_id": "36b3b48ac19448218edab5b665c0aeba",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000005/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000005/raw/episode-36b3b48ac19448218edab5b665c0aeba",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000005/validation.json",
+        "sha256": "c7736f3c6e1a61a2aa6e38a485cdf1a7d8174466fda52b77444f01f4427ec938"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000005/commit.json",
+      "commit_sha256": "b23f3feed85f57631bb0d91dab37eae9794434e10ba415c24c945f762565386f"
+    },
+    {
+      "seed": 6,
+      "raw_episode_id": "314375bc676b4aa58084008797b5b0dc",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000006/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000006/raw/episode-314375bc676b4aa58084008797b5b0dc",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000006/validation.json",
+        "sha256": "40fde80f26a7d7110912f304f1c564e78e6ceded9ba9d6d9ee87ef81f4c6fa78"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000006/commit.json",
+      "commit_sha256": "a5861477fd14e2fc752c288fd3b83dddc5e79bf8ff9c8fe616966e7313ae909e"
+    },
+    {
+      "seed": 8,
+      "raw_episode_id": "e773fca9adbc4bcab96e63c79f9c7075",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000008/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000008/raw/episode-e773fca9adbc4bcab96e63c79f9c7075",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000008/validation.json",
+        "sha256": "09378c422c18b6a880e945c2afbd7640008d4a075fb82f24d23a0cd1c2c466c7"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000008/commit.json",
+      "commit_sha256": "ffb0f5d4d00e6291661a79c9b6f370c8365f36fd61cb4c5ca074e12afe01f10f"
+    },
+    {
+      "seed": 9,
+      "raw_episode_id": "2c44d30744cb42d6a3582aec26457528",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000009/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000009/raw/episode-2c44d30744cb42d6a3582aec26457528",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000009/validation.json",
+        "sha256": "e6a86ab05a73b8f3185ee277e32dbec36d1741d8b903a6eb25372d85616ea865"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000009/commit.json",
+      "commit_sha256": "3baf3ea694a18be11bc3cde45b88ab6b72046e1fb7f318bdb9063e4e2895e6f8"
+    },
+    {
+      "seed": 10,
+      "raw_episode_id": "af160c5a284b4c8a8ab2d0de034bb0d2",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000010/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000010/raw/episode-af160c5a284b4c8a8ab2d0de034bb0d2",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000010/validation.json",
+        "sha256": "4a51929bb20b3d3ab60b2235bff821634dae706cef477660a1933b12ba6d8416"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000010/commit.json",
+      "commit_sha256": "c59fece5d23cc8ffd6d2d35d8a31d80b80012f46bab0ee2dcfceece086d4b256"
+    },
+    {
+      "seed": 11,
+      "raw_episode_id": "a25880eef5ea4fe5a6f630ce7cb3c9ed",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000011/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000011/raw/episode-a25880eef5ea4fe5a6f630ce7cb3c9ed",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000011/validation.json",
+        "sha256": "84dd051b62dd3698e2a6fd3b7baab6e54b6d5571d487d575ef764cad7f6633e1"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000011/commit.json",
+      "commit_sha256": "bc62f5f888ce983247c68c46992ebb8980e046b5854c2f5b23f58f646036ab41"
+    },
+    {
+      "seed": 12,
+      "raw_episode_id": "f0b57441b20e44579b8a571b045d7f67",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000012/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000012/raw/episode-f0b57441b20e44579b8a571b045d7f67",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000012/validation.json",
+        "sha256": "06af64cce7daeced24687832b91d91d597b2ffc5dd157270b82b3b039f26bef1"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000012/commit.json",
+      "commit_sha256": "43a357dec716bb29023586275c2c46f3becff15e02367f9b689ff7b392162ca3"
+    },
+    {
+      "seed": 13,
+      "raw_episode_id": "3796e0da83974cfa94c3c6d444fbd3d7",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000013/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000013/raw/episode-3796e0da83974cfa94c3c6d444fbd3d7",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000013/validation.json",
+        "sha256": "dd11df4d7b30b0243ed1f4ab5e2752033d2fa90e94b674bffc5cb9fc23f1376a"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000013/commit.json",
+      "commit_sha256": "20716db4252dc11fcddce4db39300d71193d0844a1ea22c6ac4156c9ee6bbee7"
+    },
+    {
+      "seed": 14,
+      "raw_episode_id": "0d8bed5d655a424bac335bfb42dfdd4e",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000014/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000014/raw/episode-0d8bed5d655a424bac335bfb42dfdd4e",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000014/validation.json",
+        "sha256": "fd6182c7225fcba1759c8b6764f61452f58813f207386f99f13b75037557d673"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000014/commit.json",
+      "commit_sha256": "c0ecd19c4f82045aaaf3d14b6141094a597c929ea6b52c41da6cbcb5f130ed0b"
+    },
+    {
+      "seed": 15,
+      "raw_episode_id": "acf2a2ce8f4c42d9b5afb3c6e4f7937d",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000015/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000015/raw/episode-acf2a2ce8f4c42d9b5afb3c6e4f7937d",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000015/validation.json",
+        "sha256": "adfcaf46a5d3d82e71adcfafab0a6a44a1bbb89d8a21e310dfd6cc8f07c7df36"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000015/commit.json",
+      "commit_sha256": "d2f1fb96d473c5d0dfdd82292df3be2b73da1c4186c91a322c28ea3b382b9379"
+    },
+    {
+      "seed": 17,
+      "raw_episode_id": "039c7f6a80e34eda8df6186d0705e389",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000017/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000017/raw/episode-039c7f6a80e34eda8df6186d0705e389",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000017/validation.json",
+        "sha256": "f28a64158702c703d626e8deab98604e9cb623f33cfc71183662e2c5f718bbd7"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000017/commit.json",
+      "commit_sha256": "526d642836f20305690ed7a5a7391a31d67a7b569108f4a130b2e4a57f4257c2"
+    },
+    {
+      "seed": 18,
+      "raw_episode_id": "ed60506b383f45b7b87f24f0c25b5a1d",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000018/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000018/raw/episode-ed60506b383f45b7b87f24f0c25b5a1d",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000018/validation.json",
+        "sha256": "7ce114ba5ce29782dc09595ce945f80a22e7cee11f1fe18ea0b82efd2f19762d"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000018/commit.json",
+      "commit_sha256": "f0d2237c1fdfd6e47d8aaaafef8df03e74e817be4126bc4ae029bae97d47e810"
+    },
+    {
+      "seed": 19,
+      "raw_episode_id": "e534676c72ea4cf3b98af37e6a8a4e44",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000019/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000019/raw/episode-e534676c72ea4cf3b98af37e6a8a4e44",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000019/validation.json",
+        "sha256": "4989799f73a677c53ce103cc12c581bbfbd14946438089270846b90c5197b285"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000019/commit.json",
+      "commit_sha256": "6b16c69496c11a22ddfe99471b34140f49a006b0493c4c3cbdace16526a67086"
+    },
+    {
+      "seed": 20,
+      "raw_episode_id": "5e3239aa7c4b4ad9971d836c9ab81e19",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000020/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000020/raw/episode-5e3239aa7c4b4ad9971d836c9ab81e19",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000020/validation.json",
+        "sha256": "e4fd2bd8c69b3376f52a9b86e01b8cc35179c34bcd23777fce532daa2990ad3e"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000020/commit.json",
+      "commit_sha256": "c1f63063ca092e03b8cae47a435634e96a4130f68488b2e8e1cf36cfb3148cc2"
+    },
+    {
+      "seed": 21,
+      "raw_episode_id": "f0179dd81596433199065f5de3c78450",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000021/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000021/raw/episode-f0179dd81596433199065f5de3c78450",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000021/validation.json",
+        "sha256": "7e2b08161377e9ab117cae4e7f7844358a4cb9f091a413688ef3daff4d728b86"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000021/commit.json",
+      "commit_sha256": "875957056dfc069ee42b24b93f62dc942a5d6ba04b5d63482e7a1d896c11b0af"
+    },
+    {
+      "seed": 22,
+      "raw_episode_id": "29665cbd766f46afabfbf0aa867d45e0",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000022/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000022/raw/episode-29665cbd766f46afabfbf0aa867d45e0",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000022/validation.json",
+        "sha256": "ae63eb74fe402a1b6917742b363063069bc29e36cec0061033bd80455ed823d6"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000022/commit.json",
+      "commit_sha256": "0c06ed6531e0480176d76397ea3dc6b790a12d207f06bf7615b54d6d8293486c"
+    },
+    {
+      "seed": 23,
+      "raw_episode_id": "98b20022537347ba8c9f0e3804388645",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000023/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000023/raw/episode-98b20022537347ba8c9f0e3804388645",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000023/validation.json",
+        "sha256": "8534841454fe5537107f057fa113c71e48d81771f3c501810ec0fec8204b596e"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000023/commit.json",
+      "commit_sha256": "cb8d11c1754f99cd47975e657c703877c2938fed563d36a9335d892e2e5bcf3c"
+    },
+    {
+      "seed": 24,
+      "raw_episode_id": "310ff74e0fc94c3489941f0ec5fa1cf1",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000024/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000024/raw/episode-310ff74e0fc94c3489941f0ec5fa1cf1",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000024/validation.json",
+        "sha256": "f257fe6012b9ce6132f1a692191a91c2e786e972428da4c70961874b561d1eda"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000024/commit.json",
+      "commit_sha256": "2be7d85d0bc497ea5a0cdb07154fce4781bd205b420ab31eb334f7e473d96b41"
+    },
+    {
+      "seed": 25,
+      "raw_episode_id": "cc99e57ceca64548be6942ab28028669",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000025/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000025/raw/episode-cc99e57ceca64548be6942ab28028669",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000025/validation.json",
+        "sha256": "4bdb03f7574db97cb76189bf3afe5d05dfebba45ecbe598ff3235dbf72c2e1e9"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000025/commit.json",
+      "commit_sha256": "ed4a6968ac7b3ccecf98cee19b2f160eda35951ff51d690d88446d2e6c711c1e"
+    },
+    {
+      "seed": 26,
+      "raw_episode_id": "3922167cc86345e3a89bfb6f9bd1814c",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000026/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000026/raw/episode-3922167cc86345e3a89bfb6f9bd1814c",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000026/validation.json",
+        "sha256": "eb66454f4eb0bdce59d11355a29e9e4768741957b1b869befcb0386f8ac8e718"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000026/commit.json",
+      "commit_sha256": "468606cbe5c68b80b0501433266b9fc862fc327676e97136060a073ab3633f4b"
+    },
+    {
+      "seed": 27,
+      "raw_episode_id": "80fd8d272d0646aab2e92fbbc2275863",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000027/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000027/raw/episode-80fd8d272d0646aab2e92fbbc2275863",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000027/validation.json",
+        "sha256": "a7ac4651fa5da09f6bc59fa741e793224902bb891214449c15ccf43d562b5761"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000027/commit.json",
+      "commit_sha256": "006c482772c43176566dcb235f1638c8a5fa14055615dc9a907725e2a15d5563"
+    },
+    {
+      "seed": 28,
+      "raw_episode_id": "12fe37aca6324b3998a7556463247efa",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000028/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000028/raw/episode-12fe37aca6324b3998a7556463247efa",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000028/validation.json",
+        "sha256": "d735a5d6c0accd6ee52aa21de313e2b33befd3f01ee5129b41151df76eb3c708"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000028/commit.json",
+      "commit_sha256": "b322c7c60bcea836f229f26319dd2b73ab276ca39adc45f53e4fd512a09166b6"
+    },
+    {
+      "seed": 29,
+      "raw_episode_id": "ac10af54c03148ca8547268412d1b5e9",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000029/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000029/raw/episode-ac10af54c03148ca8547268412d1b5e9",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000029/validation.json",
+        "sha256": "ab2a67068684afc7216d42020a3ed682ad69ef7a94cacdcfef81ded18754516f"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000029/commit.json",
+      "commit_sha256": "d8b2d78b4f991b6e9c8b1b7c2b12b002bfb5021c65c4b2bb877317fffe00a44a"
+    },
+    {
+      "seed": 30,
+      "raw_episode_id": "52e05fe649eb4e4f897bda1341c3455a",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000030/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000030/raw/episode-52e05fe649eb4e4f897bda1341c3455a",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000030/validation.json",
+        "sha256": "e0d62bb75d0182d090c0210a86bc5aa9b57cce1cd1781bdd5c23022c81749312"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000030/commit.json",
+      "commit_sha256": "a3d8d5a292a73e2d6ff56596ec4f442a0e3867c1600819b19b3c786b4caf2835"
+    },
+    {
+      "seed": 31,
+      "raw_episode_id": "6890893cbae147ed9c1bb4c5a3029126",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000031/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000031/raw/episode-6890893cbae147ed9c1bb4c5a3029126",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000031/validation.json",
+        "sha256": "c51f729fad4dd52b51645e5238a48839cc8df016242419085d2ca523a3299223"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000031/commit.json",
+      "commit_sha256": "59d614fed9dea622b8ecd0aa1f0154c6e9d9d642c78c0f2c7559f2646dd0cedc"
+    },
+    {
+      "seed": 34,
+      "raw_episode_id": "6716d5753d694595a0b9f8782e8b72e1",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000034/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000034/raw/episode-6716d5753d694595a0b9f8782e8b72e1",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000034/validation.json",
+        "sha256": "1048eb527eab2cd1ae6ef930adce5a6925bebd68729850eebce20ae3b06c0e5d"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000034/commit.json",
+      "commit_sha256": "0dc5834844f4f179c6ff6946dca170bf6557714b8b23d6b82ba6e3fabf2ad340"
+    },
+    {
+      "seed": 35,
+      "raw_episode_id": "1c939c3ec8e643c5852b68aa77f0432f",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000035/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000035/raw/episode-1c939c3ec8e643c5852b68aa77f0432f",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000035/validation.json",
+        "sha256": "a3840d8ca68e3bb5cc7514d738c4dc373b5ddf78b02ff236856bb4cfc973be39"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000035/commit.json",
+      "commit_sha256": "39c0abcd38807f3bb523eb539b3d2d78e830bca088345f5d6f545005de6ea961"
+    },
+    {
+      "seed": 36,
+      "raw_episode_id": "ffd399e14ea74facb22e0f9b3c246f96",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000036/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000036/raw/episode-ffd399e14ea74facb22e0f9b3c246f96",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000036/validation.json",
+        "sha256": "2e4d062e4fcb01c9f58b2fc9fe1eeb2d859dabc4156052a8a0cf5640120937d2"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000036/commit.json",
+      "commit_sha256": "9bdfaa8eb3f4dd8eee08909ac82346a1c61e8eda26e716bb3b9498a1f76a651a"
+    },
+    {
+      "seed": 37,
+      "raw_episode_id": "ffcdac5e31ec40c2aea157ec976f69da",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000037/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000037/raw/episode-ffcdac5e31ec40c2aea157ec976f69da",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000037/validation.json",
+        "sha256": "6a5ec8db5bd8d08da976967c454426547429dd8c7d0abf6efc84bd126a59804e"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000037/commit.json",
+      "commit_sha256": "ca9792559e09a861c9f374b0381e6d3cae05cbd27bda60c8231c51431dab4212"
+    },
+    {
+      "seed": 38,
+      "raw_episode_id": "004884c4f4af42adb1a9ddcb86e5fa18",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000038/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000038/raw/episode-004884c4f4af42adb1a9ddcb86e5fa18",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000038/validation.json",
+        "sha256": "2ffc8893327d959092c501b59a795c3c92ccc134efda8e14ce508eb553f6666c"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000038/commit.json",
+      "commit_sha256": "f28e448fe80b3abd3c7b8658e180c28f1b9cf349e0a8382ed1768d598e2e4297"
+    },
+    {
+      "seed": 39,
+      "raw_episode_id": "a3f581ffb04b445d8cb7dc35cd2c74a6",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000039/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000039/raw/episode-a3f581ffb04b445d8cb7dc35cd2c74a6",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000039/validation.json",
+        "sha256": "af550f703903c61b8c1bd0a5a79e6e4f49c17e6d762c2391683acdf42b1b6610"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000039/commit.json",
+      "commit_sha256": "719a3345bf55b7065d614f5ba4edc42ba446002e0583505d3372c65db37a9284"
+    },
+    {
+      "seed": 40,
+      "raw_episode_id": "65f44e0242d64885b38198b90b16c05b",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000040/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000040/raw/episode-65f44e0242d64885b38198b90b16c05b",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000040/validation.json",
+        "sha256": "a101417868365246201d507df737bd804ccc4a575202be5dca06187bbc7ca960"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000040/commit.json",
+      "commit_sha256": "d100a384eb8551cdb356cc50f611807161c90c08b610ae7fda4f7285cdd9313f"
+    },
+    {
+      "seed": 41,
+      "raw_episode_id": "52e16bdb2e2f41eb9d787827bfd0d7e7",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000041/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000041/raw/episode-52e16bdb2e2f41eb9d787827bfd0d7e7",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000041/validation.json",
+        "sha256": "10bbe17bfacbe18e563c92a89cbf5e478892e881c2bb5c11749fc87f10117a7f"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000041/commit.json",
+      "commit_sha256": "23f1f7d7783a67f6432cd0bba428c1c027f426800ce5be8c708f1c5d2c178c40"
+    },
+    {
+      "seed": 43,
+      "raw_episode_id": "50b1949c46d44ef09f0c413174ea7244",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000043/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000043/raw/episode-50b1949c46d44ef09f0c413174ea7244",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000043/validation.json",
+        "sha256": "998ad09a96b4f87980d933a44abcab7cd2ae729b22c159e28fcd489ce7ae18e7"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000043/commit.json",
+      "commit_sha256": "d69a0fbe5406c4339f1b6568fb7f2b733959648b5ab23f042c6724eddb9c6946"
+    },
+    {
+      "seed": 44,
+      "raw_episode_id": "1a7e2f1d68ff40c588141df312c9f928",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000044/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000044/raw/episode-1a7e2f1d68ff40c588141df312c9f928",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000044/validation.json",
+        "sha256": "af4532ed7de3a7dea6b82c6ef48a2526ab7dfb3010607891bc6d8f80c20f008f"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000044/commit.json",
+      "commit_sha256": "a2c27acca1a50f2252fb2e90acebdb2556ab8c92e35213caf7b1cac4cd6f7198"
+    },
+    {
+      "seed": 45,
+      "raw_episode_id": "b1342eb7ab31419fb757cf7f9360845c",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000045/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000045/raw/episode-b1342eb7ab31419fb757cf7f9360845c",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000045/validation.json",
+        "sha256": "18b34d90631e4d56265da812fbfdae5c9493936fcd24f7aad8f70412932e6cf1"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000045/commit.json",
+      "commit_sha256": "4cb7b3edcc73227d636ff74c829c0a43a3fc53efc7994d43d512f68935ed8e5c"
+    },
+    {
+      "seed": 46,
+      "raw_episode_id": "41a74d8ea84a4a3bb14a61ba96a6548f",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000046/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000046/raw/episode-41a74d8ea84a4a3bb14a61ba96a6548f",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000046/validation.json",
+        "sha256": "df3b9fded45e6519480596d1177b49615a273284277a8a6edff45b948668ce07"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000046/commit.json",
+      "commit_sha256": "c8bada4fa8b716dbf50ca6d24476bb55187149e138f36dee45fb961ffc041811"
+    },
+    {
+      "seed": 47,
+      "raw_episode_id": "6a5ecf29653c4a1786ae7839a4143a02",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000047/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000047/raw/episode-6a5ecf29653c4a1786ae7839a4143a02",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000047/validation.json",
+        "sha256": "522317493e16a61f0218e8bcc3c51bba103e6fdce605e210ae82c691bef95002"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000047/commit.json",
+      "commit_sha256": "d9b558e9b4cb823ddb2e6afa3f511d7640def5c655d709fce12d007bdc41f2a1"
+    },
+    {
+      "seed": 48,
+      "raw_episode_id": "33abac57a01049a8bf9a2c9335b13806",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000048/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000048/raw/episode-33abac57a01049a8bf9a2c9335b13806",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000048/validation.json",
+        "sha256": "1668992cf48d59b6399a4e348fefd3d38ffe2091e65038ac4533893f27cbfcde"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000048/commit.json",
+      "commit_sha256": "dfa2830e969ac4ac4050ebac6d01686459d3e3306576b68c302b31c4851761b0"
+    },
+    {
+      "seed": 49,
+      "raw_episode_id": "64e85b797519432f9548483c68bf32af",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000049/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000049/raw/episode-64e85b797519432f9548483c68bf32af",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000049/validation.json",
+        "sha256": "1a8fed4f60c8387f8ebf7c93837a4e68a5dc6edfdbdbd65023d25bcf51b60912"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000049/commit.json",
+      "commit_sha256": "862fd883456c6038efa9cb949908b46b5e0345d9b4cbc5b2af230dc9fcce2781"
+    },
+    {
+      "seed": 50,
+      "raw_episode_id": "234c163b450f4d83a566c0c26f20b0f3",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000050/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000050/raw/episode-234c163b450f4d83a566c0c26f20b0f3",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000050/validation.json",
+        "sha256": "2369d3bf9afea1bbc5f12edae9ac7181e2f388660c62f85a60e11ae674b6e77e"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000050/commit.json",
+      "commit_sha256": "1e2e3968c72ef14c7b2d9a7b0ba21a4f198d4734ffba9ff986370656bde145fc"
+    },
+    {
+      "seed": 51,
+      "raw_episode_id": "42ec8e54a04349c686151f7c86312b34",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000051/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000051/raw/episode-42ec8e54a04349c686151f7c86312b34",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000051/validation.json",
+        "sha256": "8364394519d807cb1bd42baf85f793b6d3defd0170b0ce03529218988cea88e8"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000051/commit.json",
+      "commit_sha256": "13bdb9a58ae1e0a7c4102b3ac8a67a7296f3ae1be9feb676d5402c636ecc1327"
+    },
+    {
+      "seed": 52,
+      "raw_episode_id": "8284b8da6b684d6b9af381577cdf9c3b",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000052/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000052/raw/episode-8284b8da6b684d6b9af381577cdf9c3b",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000052/validation.json",
+        "sha256": "1ccb7ec32df802ace14e15c04173a72583f103dd95459e719d52f3309f912b61"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000052/commit.json",
+      "commit_sha256": "324812c439f7821535b7dc61e2b9a7bc83d5c528f95c9f111576e2efc53ec82a"
+    },
+    {
+      "seed": 53,
+      "raw_episode_id": "91115f8f99c747e5bc3c970f7cf72949",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000053/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000053/raw/episode-91115f8f99c747e5bc3c970f7cf72949",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000053/validation.json",
+        "sha256": "7b02b38a458b88dd2477495562114626d59f11b2ef87c007d4afaa548f8137ac"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000053/commit.json",
+      "commit_sha256": "8e1d994561601d7b90947a109702fe575ba0613ac5ba70c456db786023103895"
+    },
+    {
+      "seed": 54,
+      "raw_episode_id": "e931984d52824eac940517eab9aefe6b",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000054/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000054/raw/episode-e931984d52824eac940517eab9aefe6b",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000054/validation.json",
+        "sha256": "c01f5695094d1d191fbdca79138db9037bba1530cb432c1bbbfae7b21aeec669"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000054/commit.json",
+      "commit_sha256": "29a8d1db37280f74f17471176661534b7e697db523ea650e733148ab46eb0f30"
+    }
+  ],
+  "updated_at": "2026-12-04T19:25:50+09:00"
+}

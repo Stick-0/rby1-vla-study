@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "task": "T3",
+  "seed": 9001,
+  "frames": 427,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/preflight_oracles/T3/episodes/seed009001/raw/episode-271b86fb6f174826984ab902ba687565",
+  "dataset_directory": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/preflight_oracles/T3/episodes/seed009001/dataset",
+  "strategy_report": {
+    "schema": "side-grasp-strategy-v1",
+    "task": "T3",
+    "strategy": "horizontal_side_ketchup",
+    "passed": true,
+    "status": "PASS",
+    "success_original": true,
+    "objects": {
+      "ketchup": {
+        "status": "PASS",
+        "side": "left",
+        "approach_pass": true,
+        "grasp_orientation_pass": true,
+        "held_evidence_pass": true,
+        "release_pass": true,
+        "approach_distance_m": 0.09963284691946772,
+        "approach_alignment_cos": 0.9999928533472817,
+        "measured_insertion_pitch_deg": 0.21558490945858755,
+        "requested_pitch_deg": -0.0,
+        "grasp_pitch_median_deg": 0.042051457041579504,
+        "grasp_pitch_max_error_deg": 0.05198270991361007,
+        "grasp_orientation_frames": 18,
+        "max_object_lift_m": 0.30635781293061026,
+        "held_frames": 142,
+        "max_held_consecutive": 142,
+        "geometry": {
+          "task": "T3",
+          "side": "left",
+          "strategy": "horizontal_side_ketchup",
+          "object_initial_center": [
+            0.5101346067249932,
+            0.34535438466341833,
+            0.7995722339832497
+          ],
+          "size": [
+            0.06749686631795493,
+            0.04485656932825788,
+            0.1576692015301473
+          ],
+          "grasp": [
+            0.4951346067249932,
+            0.34535438466341833,
+            0.8095722339832497
+          ],
+          "pregrasp": [
+            0.39513460672499323,
+            0.34535438466341833,
+            0.8095722339832497
+          ],
+          "safe": [
+            0.39513460672499323,
+            0.34535438466341833,
+            0.9295722339832497
+          ],
+          "rotation": [
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -1.0,
+              0.0,
+              -0.0
+            ],
+            [
+              -0.0,
+              1.0,
+              -0.0
+            ]
+          ],
+          "approach": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "closing_axis": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "downward_pitch_deg": -0.0,
+          "approach_distance_m": 0.1,
+          "horizontal_width_bound_m": 0.08104282062369673,
+          "open_gripper_width_m": 0.09,
+          "grasp_front_bias_m": 0.015,
+          "top_down_fallback": false
+        }
+      }
+    },
+    "top_down_grasp_fallback": false,
+    "evidence": "Measured TCP insertion/orientation and sustained object-to-TCP co-lift; command-close alone is not held evidence.",
+    "thresholds": {
+      "minimum_insertion_m": 0.04,
+      "maximum_direction_error_deg": 25.0,
+      "maximum_grasp_pitch_error_deg": 20.0,
+      "minimum_lift_m": 0.045,
+      "maximum_hold_offset_change_m": 0.035,
+      "minimum_consecutive_held_frames": 8
+    }
+  },
+  "artifact_sha256": {
+    ".export.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "attempt.json": "d15f571b37c35103e249687777751f130fdb1548966b9987325df50334308488",
+    "dataset/README.md": "480eb9b3157f99232c12456fb9e2b7203c9ec2a1e085da7fa89cdcd0813b46b9",
+    "dataset/data/chunk-000/file-000.parquet": "52fa320c837fdb5c61a90920c271a564645d307b434771aeb7c397ba369da32c",
+    "dataset/meta/episodes/chunk-000/file-000.parquet": "8640ea9f7e429c2fdb7d34a21b9c9069e0b3d15c973e98f966c8057f7fab6b52",
+    "dataset/meta/info.json": "7922a34db56f58e80b217ba79c15c37219e5b8abfa86168f9019c62177c853d5",
+    "dataset/meta/keyboard_collection.json": "17eb669578dc264752eb278b9de35323379b360a0bdc98f54b58e347ca4ddaea",
+    "dataset/meta/keyboard_episodes.json": "50c53574506edc3ec1f1971fad84dd44554ad76bfb290750e004a9eaa8406850",
+    "dataset/meta/stats.json": "0ac2e8b321fc76c8f5f14a836bb231e96945d12e044e2a7d733cf22b09bb29b6",
+    "dataset/meta/tasks.parquet": "09862f848779beae100aaf94242681fccbd25be6edc7f587772a87482bf7cce6",
+    "dataset/videos/observation.images.front/chunk-000/file-000.mp4": "c26ac961aea47c81dfcadacbadf42244261e4c532a0189cdc73cbf51bad86743",
+    "dataset/videos/observation.images.left/chunk-000/file-000.mp4": "c3b54a633cf325ca41ad5f91126da8f4ed1e12c768fa4510d7dffab33f8e5a3e",
+    "dataset/videos/observation.images.right/chunk-000/file-000.mp4": "241dc4281bf3b1172e2040c6706925a3736f0821f84db02b066b99e1dfe4b269",
+    "dataset.export.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "export_verified.json": "ed65e0070cd95eb38d9f2676711da575c9281f7ce64d7c193feadce44054924c",
+    "png_retention.json": "dc94619ebbbb6d982714b5c5b8f99ff13790f9ed99de1e48d5d481189171bf7f",
+    "preview/first_person_000000.png": "18f63313cdc42a126155c637f40e5581a71ad249dccb5898ce7ae84e4cc72dfe",
+    "preview/first_person_000213.png": "9b6ecbf41815cd3c98e2ff0c5770b0442ef2f8db5fcbb2a59ea3408308471094",
+    "preview/first_person_000426.png": "4a6bdd42897c20ef20664cb420afe664bb0dd34477bd9556ff9cdd106a4e7d05",
+    "preview/left_hand_000000.png": "81697e8023f7ee135fa97282c87de4d02f6cd4f812cd9e185feb94393d864589",
+    "preview/left_hand_000213.png": "0d902d5955065bbe164c86286d438df0ba9386ddb4844b99b4dbb71fe4acff8c",
+    "preview/left_hand_000426.png": "f60abc86546eaf9cce8d3eae0016beb9dd9de3175013754841bbb38108c28373",
+    "preview/right_hand_000000.png": "c611e6dd44ff7b46a6ba3fa52b6d70292782797dfce472ce42782586bcfcf3e0",
+    "preview/right_hand_000213.png": "2e467cf52c7f235220ccfa57ba2e0e5193ba1544e2dfbf012c156918f7f0161a",
+    "preview/right_hand_000426.png": "1116ad805196ba51a39e76b26e4b256c942f677aea483773a50df97e39598851",
+    "raw/episode-271b86fb6f174826984ab902ba687565/episode.json": "663a57715e4857122d0317ff09b00a0ab25826aeef76b59b95728423f2b11872",
+    "raw/episode-271b86fb6f174826984ab902ba687565/initial_state.json": "9cf8e8489245112d472a5eb1de5a44e95e58f9772a41106ca097f9629b58d293",
+    "raw/episode-271b86fb6f174826984ab902ba687565/success_state.jsonl": "dbbff43e35debe8ae224112c6b7cd5e3c6bd46e86ae35b562fe37c748dd49cf3",
+    "raw/episode-271b86fb6f174826984ab902ba687565/trajectory.npz": "05fb3cfb9ecb10126c9a98ceed152687879afb6a93186160cd225e3766fa97a9",
+    "strategy_trace.jsonl": "23062b61f9ccfdbcedc42dc64490466a9e147347968923c18ce8b56bc6b7e31d",
+    "validation.json": "b58e45e8c6fed4ba5a54926350be611f5241516ca590129dafcb3fed7fbaa831"
+  },
+  "validation_sha256": "b58e45e8c6fed4ba5a54926350be611f5241516ca590129dafcb3fed7fbaa831",
+  "committed_at": "2026-12-04T15:56:41+09:00"
+}

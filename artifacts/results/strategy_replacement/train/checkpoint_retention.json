@@ -1,0 +1,37 @@
+{
+  "policy": "retain latest complete checkpoint only",
+  "retired": [
+    {
+      "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/005000",
+      "completed_steps": 5000,
+      "model_sha256": "4a1212ac1661e7d002caba9749776bdc34503b028a2a8030e49f468b210ca09c",
+      "checkpoint_manifest_sha256": "f4609549749d233e0281e155856f19ce3b4e01b687766038ff937d0c5281ede9",
+      "replacement": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/010000",
+      "status": "retired"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/010000",
+      "completed_steps": 10000,
+      "model_sha256": "83952d2dc4563cda766bf94b495bf3a519a3b06bafa840a13de4b0e6d53d3f1b",
+      "checkpoint_manifest_sha256": "1557b7fb43a334d7a2726f9da1681929e34315313ca918ada64d11a7f5d8b294",
+      "replacement": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/015000",
+      "status": "retired"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/015000",
+      "completed_steps": 15000,
+      "model_sha256": "e5b68738b2f10dcef96370a32b174d7befd9b6c7a4bb37287d0db37f40d6784b",
+      "checkpoint_manifest_sha256": "3bee5ed4b537ee82b60767e195ac453ca5c8967097b29c0efe4a54c57177ebef",
+      "replacement": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/020000",
+      "status": "retired"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/020000",
+      "completed_steps": 20000,
+      "model_sha256": "10d22a22362782b8c56fb9ccab35f5108d616b7a9d7489d4531d9f1a35d6e167",
+      "checkpoint_manifest_sha256": "b82ceae24b3ab782abf6f190abd777c0965c6797ce68f1344b5c065daf3352a6",
+      "replacement": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/train/checkpoints/025000",
+      "status": "retired"
+    }
+  ]
+}

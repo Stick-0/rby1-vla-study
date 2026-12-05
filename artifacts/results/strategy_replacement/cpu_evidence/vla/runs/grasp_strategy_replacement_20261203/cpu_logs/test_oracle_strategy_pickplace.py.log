@@ -1,0 +1,15 @@
+test_close_command_or_success_alone_is_not_grasp (__main__.GeometryTests.test_close_command_or_success_alone_is_not_grasp) ... ok
+test_measured_success_requires_all_gates (__main__.GeometryTests.test_measured_success_requires_all_gates) ... ok
+test_missing_second_can_rejected (__main__.GeometryTests.test_missing_second_can_rejected) ... ok
+test_reject_malformed_fallen_or_oversized_geometry (__main__.GeometryTests.test_reject_malformed_fallen_or_oversized_geometry) ... ok
+test_release_clears_full_rotated_object (__main__.GeometryTests.test_release_clears_full_rotated_object) ... ok
+test_wrong_motion_and_vertical_grasp_rejected (__main__.GeometryTests.test_wrong_motion_and_vertical_grasp_rejected) ... ok
+test_yaw_bounds_and_requested_angles (__main__.GeometryTests.test_yaw_bounds_and_requested_angles) ... ok
+test_authored_usd_full_route_at_layout_bounds (__main__.KinematicBoundsTests.test_authored_usd_full_route_at_layout_bounds)
+Pose feasibility only: does not certify contact, physics, or success. ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.960s
+
+OK
+{"cpu_ik": "PASS", "routes": 48, "pose_samples": 28800, "max_position_error_m": 0.0009993628561567318, "max_rotation_error_rad": 0.009997621809169367, "scope": "Authored USD pose feasibility; no simulator/contact validation"}

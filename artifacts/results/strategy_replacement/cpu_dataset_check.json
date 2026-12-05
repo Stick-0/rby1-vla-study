@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "frames": 215641,
+  "episodes": 500,
+  "original_episodes": 300,
+  "replacement_episodes": 200,
+  "factory": "unmodified make_dataset",
+  "checked_indices": [
+    0,
+    13144,
+    13145,
+    25859,
+    25860,
+    46689,
+    46690,
+    62589,
+    62590,
+    82889,
+    82890,
+    93589,
+    93590,
+    130510,
+    130511,
+    144633,
+    144634,
+    169985,
+    169986,
+    215640
+  ],
+  "normalized_action_roundtrip_max_error": 1.1920928955078125e-07,
+  "action_representation": "absolute_joint_targets_v1",
+  "cuda_initialized": false
+}

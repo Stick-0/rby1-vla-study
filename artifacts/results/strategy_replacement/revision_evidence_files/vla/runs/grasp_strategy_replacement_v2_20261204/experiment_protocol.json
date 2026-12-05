@@ -1,0 +1,152 @@
+{
+  "schema": "grasp-strategy-replacement-protocol-v2",
+  "requested_at": "2026-12-03",
+  "hypothesis": "Changing four tasks' demonstrated grasp/contact strategy can improve the original absolute-action policy without changing its inputs, architecture or loss.",
+  "depends_on": "/home/jm/robot_sim/vla/runs/joint_delta_action15_20261203",
+  "start_gate": "Wait for all 250 action15 evaluations, analysis and the already-authorized Git publication; then acquire the shared GPU locks.",
+  "collection": {
+    "replaced_tasks": [
+      "T3",
+      "T4",
+      "T7",
+      "T10"
+    ],
+    "retained_tasks": [
+      "T1",
+      "T2",
+      "T5",
+      "T6",
+      "T8",
+      "T9"
+    ],
+    "new_successes_per_task": 50,
+    "new_episodes": 200,
+    "retained_original_episodes": 300,
+    "total_training_episodes": 500,
+    "pilot": {
+      "successes_per_task": 3,
+      "first_seed": 9000,
+      "max_attempts_per_task": 15,
+      "excluded_from_training": true
+    },
+    "official": {
+      "first_seed": 0,
+      "max_attempts_per_task": 150,
+      "retry_same_seed": false,
+      "training_seed_range": [
+        0,
+        9999
+      ]
+    },
+    "fps": 15,
+    "joint_speed_rad_s": 0.8,
+    "max_frames": "unchanged official task evaluation horizon",
+    "T3": {
+      "method": "Horizontal side grasp of ketchup; no top-down fallback",
+      "nominal_downward_pitch_deg": 0
+    },
+    "T4": {
+      "method": "Both fingers open; insert one upright finger vertically through the handle aperture, then pull",
+      "nominal_vertical_axis_deg": 0,
+      "max_measured_axis_tilt_deg": 10,
+      "pinch_fallback": false
+    },
+    "T7": {
+      "method": "Both fingers open; insert one upright finger vertically through the handle aperture, then pull; retain the original bowl pick/place plan",
+      "nominal_vertical_axis_deg": 0,
+      "max_measured_axis_tilt_deg": 10,
+      "pinch_fallback": false
+    },
+    "T10": {
+      "method": "Oblique side grasp for both cans; no top-down fallback",
+      "nominal_downward_pitch_deg": 35
+    },
+    "acceptance": [
+      "Original success latch and final raw predicate",
+      "No robot self contact except the same hand's two fingers",
+      "Measured requested approach/grasp or insertion/pull evidence passes",
+      "Original export validator: exact numeric conversion, camera clocks, RGB/video agreement, full decoded frame counts, original success replay"
+    ],
+    "no_changes": [
+      "scene",
+      "layout RNG",
+      "physics",
+      "joint limits",
+      "IK controller",
+      "success predicate",
+      "recorded 16D absolute action semantics"
+    ],
+    "raw_retention": "After full validation, retain AV1, all numeric trajectories and success/initial-state snapshots, per-frame strategy measurements, final strategy metrics and three sample PNGs per camera. Remove only new temporary full-frame camera PNGs. Original datasets remain untouched."
+  },
+  "training": {
+    "initialization": "Fresh pinned public lerobot/smolvla_base, matching the original baseline recipe",
+    "public_revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+    "resume_original_trained_weights": false,
+    "steps": 25000,
+    "batch_size": 16,
+    "seed": 1000,
+    "save_freq": 5000,
+    "checkpoint_retention": "Latest verified checkpoint plus optimizer/scheduler/RNG; retire only earlier checkpoints of this new run after the replacement is verified",
+    "inputs": [
+      "RGB front/left/right",
+      "16D current joint/gripper state",
+      "language instruction"
+    ],
+    "output": "50 x 16 absolute actions: 14 joint targets and 2 original binary gripper commands",
+    "action_representation": "absolute_joint_targets_v1",
+    "architecture_and_forward_loss": "Original baseline unchanged",
+    "normalization": "Recompute original mean/std over exactly the composed 500 demonstrations",
+    "torch_vram_cap_gib": 7,
+    "resume_limit": "Upstream optimizer/scheduler/RNG resume; exact DataLoader sampler cursor is not saved"
+  },
+  "evaluation": {
+    "tasks": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10"
+    ],
+    "episodes_per_task": 25,
+    "total_episodes": 250,
+    "seeds": [
+      100000,
+      100024
+    ],
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "horizons_and_success": "Original course eval_horizons.json and success_original",
+    "evaluator": "Unmodified eval_smolvla_instrumented.py; absolute actions applied directly as in the baseline",
+    "comparison": "Matched original baseline first25/task; overall and replaced4/retained6 groups, paired seed outcomes and shared trace failure categories",
+    "partial_task_resume": "Preserve incomplete task artifacts and rerun that task's same 25 seeds; never mix partial attempts",
+    "outputs": [
+      "immutable per-task validation receipts",
+      "analysis/comparison.json",
+      "analysis/report.html",
+      "append cumulative failure_analysis.html after the action15 section"
+    ]
+  },
+  "resources": {
+    "max_gpu_compute_gib": 16,
+    "initial_free_disk_min_gib": 8,
+    "running_free_disk_min_gib": 3,
+    "video_composition": "Hardlink existing AV1; no recoding or full raw-image duplication"
+  },
+  "failure_behavior": "Stop before training if any requested method pilot, 50-success collection, conversion, dataset composition or source identity gate fails; retain diagnostics for correction. No silent top-grasp/pinch fallback.",
+  "revision": {
+    "created_at": "2026-12-04T14:36:56.578548+09:00",
+    "previous_run": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_20261203",
+    "reason": "Full-open measurement falsely treated outward contact deflection as closing",
+    "change": "Full-open command plus directional minimum opening; original1.5mm inward tolerance unchanged. Log outward deflection separately.",
+    "motion_and_physics_changed": false,
+    "official_success_changed": false,
+    "old_failed_attempts_relabelled": false,
+    "all_method_pilots_rerun": true,
+    "collector_entrypoint": "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/collect_strategy_replacement_v2.py"
+  }
+}

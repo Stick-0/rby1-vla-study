@@ -15,6 +15,8 @@
 
 `artifacts/results`에 있는 파일·디렉터리 이름은 공개 저장소용 이름이다. JSON 안의 절대 경로와 해시, `overlay`의 기존 경로는 실험 당시 기록이므로 그 경로의 모든 파일이 여기 포함됐다는 의미가 아니다. [copied_files.json](../artifacts/provenance/copied_files.json)은 원본 위치·공개 위치·바이트 수·SHA256을 연결한다. [files.sha256](../artifacts/provenance/files.sha256)은 최종 공개 파일을 검증한다.
 
+2026-12-05 완료한 [파지·서랍 시범 교체](STRATEGY_REPLACEMENT.md)는 [별도 결과 묶음](../artifacts/results/strategy_replacement/)에 수집·병합 검증 기록, 학습 설정, 250회 평가 결과, 분석과 사용 소스 복사본을 보관한다. 이 묶음의 [archive_provenance.json](../artifacts/results/strategy_replacement/archive_provenance.json)은 원본과 공개 파일의 경로·해시·제외 범위를 기록한다. 기존 실험의 소스·결과는 보존하고 통합 HTML에 새 결과를 추가했다.
+
 ## HTML의 공개용 링크
 
 통합 보고서의 수치·해석·삽입 그림은 보존한다. 별도 관측기·GT 보고서는 이 저장소 내부 링크로 바꾼다. 미포함 영상·NPZ 링크는 [로컬 자료 안내](../reports/local_artifacts.html)로 연결하고 원래 경로를 query에 기록한다. 동적 에피소드 표의 NPZ 링크도 같은 처리를 한다. 이 링크 변경과 안내 배너 때문에 공개 HTML의 해시는 로컬 원본과 다르며, 변환 전후 해시는 manifest에 기록한다.

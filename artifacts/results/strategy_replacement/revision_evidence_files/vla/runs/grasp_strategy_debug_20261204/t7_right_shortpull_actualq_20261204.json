@@ -1,0 +1,69 @@
+{
+  "status": "CPU_KINEMATIC_PASS",
+  "initialization": "actual seed9000 first q",
+  "task": "T7",
+  "side": "right",
+  "pitch": -8,
+  "y_offset": -0.015,
+  "mirrored": true,
+  "pull_m": 0.2,
+  "target": [
+    0.5521834970283938,
+    0.16565891072283978,
+    1.0147738565239286
+  ],
+  "rotation": [
+    [
+      -0.9902680687415704,
+      0.0,
+      -0.13917310096006544
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    [
+      -0.13917310096006544,
+      0.0,
+      0.9902680687415704
+    ]
+  ],
+  "initial_arm_goal": [
+    -2.160038774486435,
+    -0.0994665891083248,
+    1.23497541898969,
+    -0.9161250231820329,
+    1.7581724121852167,
+    -1.5443934275580355,
+    -1.3465117195805565
+  ],
+  "corridor": {
+    "status": "PASS",
+    "arm": "right",
+    "sampled_poses": 44,
+    "deterministic_attempt": 0,
+    "maximum_position_error_m": 9.931635445552068e-05,
+    "maximum_orientation_error_rad": 0.000237382556583788,
+    "minimum_joint_limit_margin_rad": 1.6516876755190424e-10,
+    "initial_arm_goal": [
+      -2.160038774486435,
+      -0.0994665891083248,
+      1.23497541898969,
+      -0.9161250231820329,
+      1.7581724121852167,
+      -1.5443934275580355,
+      -1.3465117195805565
+    ],
+    "limitation": "Kinematic screening only; physical contact gates remain mandatory."
+  },
+  "dls": {
+    "position_errors_m": [
+      1.1443916996305594e-16,
+      1.552890541016438e-08
+    ],
+    "maximum_axis_degrees": 8.000510681303085,
+    "maximum_insertion_xy_drift_m": 4.6417283052030334e-05,
+    "limitation": "Ideal joint tracking; real contact dynamics remain untested."
+  }
+}

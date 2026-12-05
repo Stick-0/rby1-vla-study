@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "stage": "collect_T10",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/collect_strategy_replacement_v3.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204",
+    "--task",
+    "T10"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/logs/collect_T10_attempt01.log",
+  "log_sha256": "1e48d2d66b32a64851da75933b70dafe0794ddcdca73dc9d7b1376e465448f3d",
+  "finished_at": "2026-12-04T19:25:49+09:00",
+  "elapsed_seconds": 5808.630233131989,
+  "peak_gpu_mib": 3878
+}

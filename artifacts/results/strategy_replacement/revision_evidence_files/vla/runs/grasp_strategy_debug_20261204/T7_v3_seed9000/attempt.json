@@ -1,0 +1,817 @@
+{
+  "schema": "drawer-candidate-probe-v1",
+  "status": "complete",
+  "task": "T7",
+  "seed": 9000,
+  "probe_only": true,
+  "training_eligible": false,
+  "oracle_module": "oracle_strategy_drawer_v3",
+  "frames": 723,
+  "horizon": 1254,
+  "stop_reason": "original_success_and_method_pass",
+  "success_original": true,
+  "final_raw_predicate": true,
+  "strategy_report": {
+    "strategy": "single-open-finger-vertical-insertion-pull-v1",
+    "passed": true,
+    "failure_reason": null,
+    "phase": "finished",
+    "criteria": {
+      "measured_single_finger_insertion": true,
+      "opening_during_exclusive_finger_pull": true,
+      "fully_open_drawer_phase": true,
+      "measured_axis_within_10deg": true,
+      "vertical_insertion_xy_within_3mm": true
+    },
+    "metrics": {
+      "observed_frames": 723,
+      "maximum_finger_axis_degrees": 8.06725390973511,
+      "maximum_insertion_xy_drift_m": 0.00010099618598451267,
+      "maximum_opening_during_insertion_m": 0.0,
+      "gripper_open_violations": 0,
+      "opening_during_pull_m": 0.19484277069568634,
+      "outward_tcp_pull_m": 0.19962490267538813,
+      "contact_frames": {
+        "pull:ee_finger_r2": 73
+      },
+      "contact_max_impulse_ns": {
+        "pull:ee_finger_r2": 1.9344736339507336
+      },
+      "gripper_measurement_frames": 120,
+      "command_closed_frames": 0,
+      "maximum_inward_closure_per_finger_m": [
+        0.0,
+        2.4387687444685224e-05
+      ],
+      "maximum_outward_deflection_per_finger_m": [
+        0.000495759695768358,
+        0.005000000745058061
+      ],
+      "maximum_finger_inward_closure_m": 2.4387687444685224e-05,
+      "maximum_finger_outward_deflection_m": 0.005000000745058061,
+      "minimum_measured_finger_outward_position_m": 0.04497561231255531,
+      "maximum_handle_translation_identity_error_m": 7.251217997429632e-07
+    },
+    "geometry": {
+      "bar_bounds": [
+        [
+          0.5743966186859748,
+          0.11422041207406343,
+          0.9752798457485856
+        ],
+        [
+          0.5971788126465061,
+          0.24578980937243494,
+          0.9994517418566347
+        ]
+      ],
+      "panel_bounds": [
+        [
+          0.620785388522403,
+          0.02133027892933298,
+          0.9459888023645692
+        ],
+        [
+          0.6288030577455611,
+          0.3393268663985606,
+          1.0350629826976447
+        ]
+      ],
+      "support_bounds": [
+        [
+          [
+            0.5969711911301561,
+            0.1252394480627972,
+            0.9791959006021094
+          ],
+          [
+            0.6282442284584779,
+            0.14024941385318157,
+            0.9955356777281105
+          ]
+        ],
+        [
+          [
+            0.5969715390990173,
+            0.22106828636900935,
+            0.9790817051926152
+          ],
+          [
+            0.6282445764276616,
+            0.2360782521598658,
+            0.9956498825375142
+          ]
+        ]
+      ],
+      "gap_x": [
+        0.5971788126465061,
+        0.620785388522403
+      ],
+      "gap_y": [
+        0.14024941385318157,
+        0.22106828636900935
+      ],
+      "gap_width_m": 0.023606575875896874,
+      "gap_length_m": 0.08081887251582778,
+      "mesh_paths": {
+        "1": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider1_m",
+        "2": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider2_m",
+        "3": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider3_m",
+        "4": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider4_m"
+      }
+    },
+    "parameters": {
+      "strategy": "single-open-finger-vertical-insertion-pull-v1",
+      "task": "T7",
+      "arm": "right",
+      "inserted_finger": "ee_finger_r2",
+      "other_finger": "ee_finger_r1",
+      "gripper_command": "fully_open_throughout_drawer_phase",
+      "insertion_path": "constant robot-frame x/y, decreasing z",
+      "nominal_axis_degrees": 0.0,
+      "commanded_axis_degrees": 8.0,
+      "maximum_measured_axis_degrees": 10.0,
+      "insertion_depth_m": 0.008,
+      "insertion_clearance_m": 0.065,
+      "position_tolerance_m": 0.0015,
+      "insertion_xy_tolerance_m": 0.003,
+      "geometry_margin_m": 0.0005,
+      "target_tcp": [
+        0.5521835268113892,
+        0.16565885011109543,
+        1.0147738776367399
+      ],
+      "target_rotation": [
+        [
+          -0.9902680687415704,
+          0.0,
+          -0.13917310096006544
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -0.13917310096006544,
+          0.0,
+          0.9902680687415704
+        ]
+      ],
+      "physics_controller": "unchanged TaskEnv.action / finger_step / apply",
+      "fallback": "none",
+      "geometry": {
+        "bar_bounds": [
+          [
+            0.5743966186859748,
+            0.11422041207406343,
+            0.9752798457485856
+          ],
+          [
+            0.5971788126465061,
+            0.24578980937243494,
+            0.9994517418566347
+          ]
+        ],
+        "panel_bounds": [
+          [
+            0.620785388522403,
+            0.02133027892933298,
+            0.9459888023645692
+          ],
+          [
+            0.6288030577455611,
+            0.3393268663985606,
+            1.0350629826976447
+          ]
+        ],
+        "support_bounds": [
+          [
+            [
+              0.5969711911301561,
+              0.1252394480627972,
+              0.9791959006021094
+            ],
+            [
+              0.6282442284584779,
+              0.14024941385318157,
+              0.9955356777281105
+            ]
+          ],
+          [
+            [
+              0.5969715390990173,
+              0.22106828636900935,
+              0.9790817051926152
+            ],
+            [
+              0.6282445764276616,
+              0.2360782521598658,
+              0.9956498825375142
+            ]
+          ]
+        ],
+        "gap_x": [
+          0.5971788126465061,
+          0.620785388522403
+        ],
+        "gap_y": [
+          0.14024941385318157,
+          0.22106828636900935
+        ],
+        "gap_width_m": 0.023606575875896874,
+        "gap_length_m": 0.08081887251582778,
+        "mesh_paths": {
+          "1": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider1_m",
+          "2": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider2_m",
+          "3": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider3_m",
+          "4": "/World/Scene/storage_furniture_right_group_1/StorageFurniture136_Drawer001/Collisions/StorageFurniture136_Drawer001_Collider4_m"
+        }
+      },
+      "kinematic_precheck": {
+        "status": "PASS",
+        "arm": "right",
+        "sampled_poses": 44,
+        "deterministic_attempt": 0,
+        "maximum_position_error_m": 4.6689609180616995e-05,
+        "maximum_orientation_error_rad": 0.00011377125210804194,
+        "minimum_joint_limit_margin_rad": 2.3220336764495642e-10,
+        "initial_arm_goal": [
+          -2.1438688294555983,
+          -0.09372491607755014,
+          1.2036373209220717,
+          -0.9161253285542424,
+          1.792879448274032,
+          -1.561925954399474,
+          -1.342870812563622
+        ],
+        "limitation": "Kinematic screening only; physical contact gates remain mandatory."
+      },
+      "measurement_revision": "open-gripper-directional-clearance-v2",
+      "gripper_open_measurement": "command open and each signed outward finger position >= nominal minus inward tolerance",
+      "nominal_finger_outward_position_m": 0.045,
+      "inward_closure_tolerance_m": 0.0015,
+      "minimum_finger_outward_position_m": 0.0435,
+      "outward_deflection_handling": "reported separately; does not constitute an inward closing action",
+      "motion_and_physics_revision": "unchanged frozen v1",
+      "route_revision": "t7-closed-fixture-cache-and-20cm-pull-v3",
+      "requested_pull_m": 0.2,
+      "body_root_mesh_cached_before_opening": true,
+      "initial_handle_robot": [
+        0.5803966186859748,
+        0.18000511072324918,
+        0.9873657938026101
+      ],
+      "original_bowl_plan_unchanged": true
+    },
+    "limitation": "Geometric and contact-based method evidence; official task success is checked separately.",
+    "measurement_revision": "open-gripper-directional-clearance-v2",
+    "route_revision": "t7-closed-fixture-cache-and-20cm-pull-v3"
+  },
+  "all_collection_gates_passed": true,
+  "self_contacts": {},
+  "nonfinger_self_contacts": {},
+  "scene_contacts": {
+    "ee_left|/World/Scene/storage_furniture_right_group_1": {
+      "pair": [
+        "ee_left",
+        "/World/Scene/storage_furniture_right_group_1"
+      ],
+      "frames": 41,
+      "first_frame": 594,
+      "max_impulse_ns": 6.33165489569401
+    }
+  },
+  "contact_scope": "All TaskEnv-reported contacts; its original scene filter excludes fingers/base/wheels. Candidate finger contacts remain in post_apply.",
+  "terminal_success_snapshot": {
+    "step": 722,
+    "predicate": true,
+    "success_original": true,
+    "rigid_objects": {
+      "akita_black_bowl": {
+        "data": {
+          "body_com_pos_w": [
+            [
+              [
+                2.6226184368133545,
+                -1.9684139490127563,
+                0.980125904083252
+              ]
+            ]
+          ],
+          "body_com_quat_w": [
+            [
+              [
+                0.878878116607666,
+                -0.005728002637624741,
+                0.006416795775294304,
+                0.4769688844680786
+              ]
+            ]
+          ],
+          "body_com_vel_w": [
+            [
+              [
+                -4.437242751009762e-08,
+                2.800370566546917e-07,
+                -1.2457992681902397e-07,
+                -3.809086774708703e-05,
+                9.812159987632185e-06,
+                4.435416485648602e-05
+              ]
+            ]
+          ]
+        }
+      },
+      "plate": {
+        "data": {
+          "body_com_pos_w": [
+            [
+              [
+                2.953991413116455,
+                -2.4287805557250977,
+                0.7305542826652527
+              ]
+            ]
+          ],
+          "body_com_quat_w": [
+            [
+              [
+                0.8301138877868652,
+                0.007453439757227898,
+                0.011978867463767529,
+                -0.5574153065681458
+              ]
+            ]
+          ],
+          "body_com_vel_w": [
+            [
+              [
+                -8.598435670137405e-07,
+                -1.4301622286438942e-07,
+                -4.7264620661735535e-06,
+                8.741067722439766e-05,
+                -0.0001220557969645597,
+                -1.2827626960643101e-06
+              ]
+            ]
+          ]
+        }
+      },
+      "wine_bottle": {
+        "data": {
+          "body_com_pos_w": [
+            [
+              [
+                2.3620333671569824,
+                -2.0363266468048096,
+                0.7989128828048706
+              ]
+            ]
+          ],
+          "body_com_quat_w": [
+            [
+              [
+                0.5721548199653625,
+                -0.0002619149163365364,
+                -0.00043917851871810853,
+                -0.8201454877853394
+              ]
+            ]
+          ],
+          "body_com_vel_w": [
+            [
+              [
+                -0.00016526262334082276,
+                -0.00017715823196340352,
+                -1.4189427020028234e-05,
+                0.0007401040638796985,
+                -0.0016494621522724628,
+                -5.3890078561380506e-05
+              ]
+            ]
+          ]
+        }
+      },
+      "cream_cheese": {
+        "data": {
+          "body_com_pos_w": [
+            [
+              [
+                2.067192554473877,
+                -2.032809019088745,
+                0.744286835193634
+              ]
+            ]
+          ],
+          "body_com_quat_w": [
+            [
+              [
+                0.9868801236152649,
+                1.5942221409659396e-07,
+                2.450403258080769e-08,
+                0.16145473718643188
+              ]
+            ]
+          ],
+          "body_com_vel_w": [
+            [
+              [
+                3.4931954360217787e-06,
+                -6.527845107484609e-05,
+                -7.480880412913393e-06,
+                0.00036861628177575767,
+                0.00025317902327515185,
+                3.639898932306096e-05
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "articulations": {
+      "storage_furniture_right_group_1": {
+        "data": {
+          "body_com_pos_w": [
+            [
+              [
+                2.6203882694244385,
+                -1.9689390659332275,
+                0.9828462600708008
+              ],
+              [
+                2.6203973293304443,
+                -2.150247097015381,
+                0.8820000290870667
+              ],
+              [
+                2.620303153991699,
+                -2.160465717315674,
+                0.7644975781440735
+              ],
+              [
+                2.616624355316162,
+                -2.2235538959503174,
+                0.8824020028114319
+              ]
+            ]
+          ],
+          "body_com_quat_w": [
+            [
+              [
+                0.00020953222701791674,
+                -9.998635505326092e-05,
+                -0.011028538458049297,
+                0.9999391436576843
+              ],
+              [
+                0.0006955740973353386,
+                -8.706701191840693e-05,
+                -0.003395357634872198,
+                0.9999939799308777
+              ],
+              [
+                -0.00035552814370021224,
+                -0.00018000348063651472,
+                -0.018193349242210388,
+                0.999834418296814
+              ],
+              [
+                0.007317704614251852,
+                -0.0004927869304083288,
+                -6.436388503061607e-05,
+                0.9999731183052063
+              ]
+            ]
+          ],
+          "body_com_vel_w": [
+            [
+              [
+                3.599425851775681e-14,
+                1.0491924662403562e-08,
+                5.862999933494207e-17,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                -3.6093226313120086e-24,
+                1.2459517142670718e-29,
+                -1.5069574895736797e-38,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "joint_names": [
+            "StorageFurniture136_Drawer001_joint",
+            "StorageFurniture136_Drawer002_joint",
+            "StorageFurniture136_Drawer003_joint"
+          ],
+          "joint_pos": [
+            [
+              0.18276582658290863,
+              1.1957616971244867e-12,
+              0.0
+            ]
+          ],
+          "joint_pos_limits": [
+            [
+              [
+                0.0,
+                0.2296285629272461
+              ],
+              [
+                0.0,
+                0.2296285629272461
+              ],
+              [
+                0.0,
+                0.2296285629272461
+              ]
+            ]
+          ]
+        }
+      },
+      "stovetop_front_group_1": {
+        "data": {
+          "body_com_pos_w": [
+            [
+              [
+                2.2697839736938477,
+                -2.4248688220977783,
+                0.7453263998031616
+              ],
+              [
+                2.2697317600250244,
+                -2.1831448078155518,
+                0.7446759939193726
+              ]
+            ]
+          ],
+          "body_com_quat_w": [
+            [
+              [
+                0.0010142050450667739,
+                -6.769099127268419e-05,
+                -2.4091228624456562e-05,
+                0.999999463558197
+              ],
+              [
+                -0.014230964705348015,
+                -0.11837297677993774,
+                0.04096801578998566,
+                0.9920216202735901
+              ]
+            ]
+          ],
+          "body_com_vel_w": [
+            [
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "joint_names": [
+            "knob_center_joint"
+          ],
+          "joint_pos": [
+            [
+              0.0
+            ]
+          ],
+          "joint_pos_limits": [
+            [
+              [
+                0.0,
+                3.1415998935699463
+              ]
+            ]
+          ]
+        }
+      }
+    },
+    "root_states": {
+      "articulation": {
+        "storage_furniture_right_group_1": {
+          "root_pose": [
+            [
+              2.6200027465820312,
+              -2.1678595542907715,
+              0.8826548457145691,
+              1.8365681171417236e-06,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "root_velocity": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "stovetop_front_group_1": {
+          "root_pose": [
+            [
+              2.269714117050171,
+              -2.3596014976501465,
+              0.7525848746299744,
+              -3.673252649605274e-06,
+              0.0,
+              -2.1174173525650986e-12,
+              1.0000001192092896
+            ]
+          ],
+          "root_velocity": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      }
+    },
+    "ee_frame": {
+      "data": {
+        "target_pos_w": [
+          [
+            [
+              2.8900034427642822,
+              -1.7299432754516602,
+              1.0999504327774048
+            ],
+            [
+              2.1370954513549805,
+              -1.7959715127944946,
+              0.9538654685020447
+            ]
+          ]
+        ],
+        "target_frame_names": [
+          "left",
+          "right"
+        ]
+      }
+    },
+    "sensors": {
+      "left_gripper_contact": {
+        "_data": {
+          "net_forces_w": [
+            [
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        }
+      },
+      "right_gripper_contact": {
+        "_data": {
+          "net_forces_w": [
+            [
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "previews": [
+    {
+      "label": "insert",
+      "frame": 111,
+      "sim_time": 7.400000282563269,
+      "camera_times": [
+        7.400000282563269,
+        7.400000282563269,
+        7.400000282563269
+      ],
+      "files": {
+        "preview/insert_000111_first_person.png": "4cf46013181f4d518ed22490c3f5dcbf4183f2e130c90e3b9b3659a5cc82307b",
+        "preview/insert_000111_left_hand.png": "8775d62e274ac3dc42428420989f885b225d9f990762afa148d7ec09c2ed192e",
+        "preview/insert_000111_right_hand.png": "45d123f7b0c4f28cb2ec2eec337633fc135a5af33b3df4919892dd104669498d"
+      }
+    },
+    {
+      "label": "pull",
+      "frame": 153,
+      "sim_time": 10.2000003894791,
+      "camera_times": [
+        10.2000003894791,
+        10.2000003894791,
+        10.2000003894791
+      ],
+      "files": {
+        "preview/pull_000153_first_person.png": "62864a88224239ac3aae84b1310a843c3e238cf72e4c491edf2a4c03570d2ee3",
+        "preview/pull_000153_left_hand.png": "a5ed7bcb7a29566772ff14c3b6d6e308d1dd44f915a8355868c7c86ce5efbb9f",
+        "preview/pull_000153_right_hand.png": "b2f8683cf49978be3efd9d96efb8a0245a24aa9a900b3122612e8c788aa00633"
+      }
+    },
+    {
+      "label": "terminal",
+      "frame": 723,
+      "sim_time": 48.20000184047967,
+      "camera_times": [
+        48.20000184047967,
+        48.20000184047967,
+        48.20000184047967
+      ],
+      "files": {
+        "preview/terminal_000723_first_person.png": "ccca9548e2a43ea38532ac4592cef3b67356eb15367455c7e1db82488af03e89",
+        "preview/terminal_000723_left_hand.png": "5144022a3d05bb2e53f122d5a616cbd0db7a3484efdfa90f79a0072e2311925c",
+        "preview/terminal_000723_right_hand.png": "5dc8ffd1cba76f4caaf0f6a63d03c2268f36f84d428f65f1a085fd81cb88a39b"
+      }
+    }
+  ],
+  "source_sha256": {
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/rby1_format.py": "bf295ad7331d33a0e8b47e67ee8a2466c6e6bca3dc00a9f0e05968addc514161",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/success_original.py": "88434a504a945370cb6d76b79a2c4de277b470c8da3839049274e5ac35b9aaf3",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/vendor/original_predicates.py": "d7b9a2bb58b678b9e3d05b1b7388929ab6ff40fb16adba55e5904a2fad3a0e37",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/eval_horizons.json": "e2d3851979dceeba6ecac08c9aac8c6009bd350363a0515d799d9c01e6f62c6e",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle.py": "9f38b67162fbe5d91fc2d34cb901a09b9b04b88f7ae3be095ee07cff8be839f5",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer.py": "dfc20c687184d2e5f987e2c46773753b1a276449f0a4f349aa02ec76aebaae84",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v2.py": "e19590509574923a34794934ea3b3435c589a2bb97128340fd76c5657b1ca81c",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v3.py": "4f527c9534db94d5c9d6de7424d94f7e503603594ea9fd59aeee27a10e25187e",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/sim_env.py": "c47064ddd249b7d26bf7e7d8acb9253f5b21112bccde2527b584a85a154d875f",
+    "/home/jm/robot_sim/vla/probe_strategy_drawer_candidate.py": "413a014ab92d6e7b80ae5d99a923683347d3e0fcbdbb82eaa9141c930f578541",
+    "/home/jm/robot_sim/vla/strategy_replacement_io.py": "b61745060c1d44e60a678e98634828c2f206e8c96a73e914a282088f53c7a22b"
+  },
+  "error": null,
+  "elapsed_seconds": 73.22709622100228,
+  "finished_at": "2026-12-04T15:34:59+09:00",
+  "artifact_sha256": {
+    "environment.json": "ce961b67b5303ed6eafcf40d4c2bc1734f37efca560c1d9b13712c643b19d73d",
+    "frames.jsonl": "043120b5d5676c333d8cb00de09979f8098b48de6dde26ea32ca1cfc28f852ba",
+    "initial_state.json": "f880391863b19e0ca7d79f99c20b6e712607b94e1ce1cdfab9a8a8df368dab92",
+    "preview/insert_000111_first_person.png": "4cf46013181f4d518ed22490c3f5dcbf4183f2e130c90e3b9b3659a5cc82307b",
+    "preview/insert_000111_left_hand.png": "8775d62e274ac3dc42428420989f885b225d9f990762afa148d7ec09c2ed192e",
+    "preview/insert_000111_right_hand.png": "45d123f7b0c4f28cb2ec2eec337633fc135a5af33b3df4919892dd104669498d",
+    "preview/pull_000153_first_person.png": "62864a88224239ac3aae84b1310a843c3e238cf72e4c491edf2a4c03570d2ee3",
+    "preview/pull_000153_left_hand.png": "a5ed7bcb7a29566772ff14c3b6d6e308d1dd44f915a8355868c7c86ce5efbb9f",
+    "preview/pull_000153_right_hand.png": "b2f8683cf49978be3efd9d96efb8a0245a24aa9a900b3122612e8c788aa00633",
+    "preview/terminal_000723_first_person.png": "ccca9548e2a43ea38532ac4592cef3b67356eb15367455c7e1db82488af03e89",
+    "preview/terminal_000723_left_hand.png": "5144022a3d05bb2e53f122d5a616cbd0db7a3484efdfa90f79a0072e2311925c",
+    "preview/terminal_000723_right_hand.png": "5dc8ffd1cba76f4caaf0f6a63d03c2268f36f84d428f65f1a085fd81cb88a39b",
+    "probe_manifest.json": "c8d4cec3786d23d1d2403dc93a084694df2c2c9e3f92b9c8cfa03d790b92160e",
+    "progress.json": "4e27babf497358cba45b58238747b9fe2eb41d56430d81753cb2ffda67f9d665",
+    "source/lightwheel_rby1_transfer/scripts/rby1_format.py": "bf295ad7331d33a0e8b47e67ee8a2466c6e6bca3dc00a9f0e05968addc514161",
+    "source/lightwheel_rby1_transfer/scripts/success_original.py": "88434a504a945370cb6d76b79a2c4de277b470c8da3839049274e5ac35b9aaf3",
+    "source/lightwheel_rby1_transfer/scripts/vendor/original_predicates.py": "d7b9a2bb58b678b9e3d05b1b7388929ab6ff40fb16adba55e5904a2fad3a0e37",
+    "source/lightwheel_rby1_transfer/vla_lab/eval_horizons.json": "e2d3851979dceeba6ecac08c9aac8c6009bd350363a0515d799d9c01e6f62c6e",
+    "source/lightwheel_rby1_transfer/vla_lab/scripts/oracle.py": "9f38b67162fbe5d91fc2d34cb901a09b9b04b88f7ae3be095ee07cff8be839f5",
+    "source/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer.py": "dfc20c687184d2e5f987e2c46773753b1a276449f0a4f349aa02ec76aebaae84",
+    "source/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v2.py": "e19590509574923a34794934ea3b3435c589a2bb97128340fd76c5657b1ca81c",
+    "source/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v3.py": "4f527c9534db94d5c9d6de7424d94f7e503603594ea9fd59aeee27a10e25187e",
+    "source/lightwheel_rby1_transfer/vla_lab/scripts/sim_env.py": "c47064ddd249b7d26bf7e7d8acb9253f5b21112bccde2527b584a85a154d875f",
+    "source/vla/probe_strategy_drawer_candidate.py": "413a014ab92d6e7b80ae5d99a923683347d3e0fcbdbb82eaa9141c930f578541",
+    "source/vla/strategy_replacement_io.py": "b61745060c1d44e60a678e98634828c2f206e8c96a73e914a282088f53c7a22b",
+    "source_manifest.json": "7985ca0b0156fdb0935cbda09e2af241d474805bffd77643f02fc70ed945d67a",
+    "trajectory.npz": "a904ee5fded740bd35290321dd6f57e070fd3a67f165b41b3576984ce249fc5d"
+  }
+}

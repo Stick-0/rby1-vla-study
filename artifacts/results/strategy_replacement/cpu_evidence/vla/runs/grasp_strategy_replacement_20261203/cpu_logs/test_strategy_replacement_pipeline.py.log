@@ -1,0 +1,16 @@
+test_changed_validated_bytes_refuse_cleanup (__main__.StrategyPipelineTests.test_changed_validated_bytes_refuse_cleanup) ... ok
+test_cleanup_cannot_follow_external_symlink (__main__.StrategyPipelineTests.test_cleanup_cannot_follow_external_symlink) ... ok
+test_failure_never_exports (__main__.StrategyPipelineTests.test_failure_never_exports) ... ok
+test_latched_success_without_requested_method_never_exports (__main__.StrategyPipelineTests.test_latched_success_without_requested_method_never_exports) ... STRATEGY_ATTEMPT {"task": "T4", "seed": 0, "status": "FAILED", "success_original": true, "final_raw_predicate": true, "strategy_report": {"passed": false}, "self_contacts": {}, "scene_contacts": {}, "frames": 8, "raw_directory": "/tmp/strategy-io-y5qo6_n_/oracles/T4/episodes/seed000000/raw/episode-449f6df5fd3c4e099a0cdb64dbe086bc", "failure_stage": "drawer:pull", "error": null, "moves": [], "notes": {}, "wall_seconds": 0.01, "finished_at": "2026-12-03T22:46:11+09:00"}
+ok
+test_monitoring_partial_json_keeps_last_progress (__main__.StrategyPipelineTests.test_monitoring_partial_json_keeps_last_progress) ... ok
+test_parent_gate_requires_eval_and_publication (__main__.StrategyPipelineTests.test_parent_gate_requires_eval_and_publication) ... ok
+test_partial_task_preserved_before_replay (__main__.StrategyPipelineTests.test_partial_task_preserved_before_replay) ... ok
+test_resume_after_validation_before_or_during_cleanup (__main__.StrategyPipelineTests.test_resume_after_validation_before_or_during_cleanup) ... ok
+test_success_latch_waits_for_complete_method_gate (__main__.StrategyPipelineTests.test_success_latch_waits_for_complete_method_gate) ... STRATEGY_ATTEMPT {"task": "T4", "seed": 0, "status": "ready_to_export", "success_original": true, "final_raw_predicate": true, "strategy_report": {"passed": true}, "self_contacts": {}, "scene_contacts": {}, "frames": 5, "raw_directory": "/tmp/strategy-io-r77v9hwg/oracles/T4/episodes/seed000000/raw/episode-d5981f704c8c40e5a05b2f858bc7bebb", "failure_stage": null, "error": null, "moves": [], "notes": {}, "wall_seconds": 0.0, "finished_at": "2026-12-03T22:46:11+09:00"}
+ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.290s
+
+OK
