@@ -1,0 +1,822 @@
+{
+  "schema": "submission-resources-v1",
+  "generated_at": "2026-12-07T02:15:57.340162+00:00",
+  "status": "verified_evidence_with_pending_submission_items",
+  "scope": "Read-derived documentation only; no evaluation, training, weight upload or source-run mutation performed.",
+  "assignment_dates_user_provided": {
+    "submission_deadline_local": "2026-12-15T23:59:00+09:00",
+    "presentation_date": "2026-12-17"
+  },
+  "statistics_definition": {
+    "mean": "Arithmetic mean of10 per-task success rates in percent",
+    "std": "Population standard deviation over the same10 task rates, ddof=0, units percentage points",
+    "not_training_seed_repeats": true,
+    "training_seed_repeats": 1
+  },
+  "results": {
+    "baseline": {
+      "tasks": [
+        {
+          "task": "T1",
+          "successes": 41,
+          "episodes": 50,
+          "success_rate_percent": 82.0
+        },
+        {
+          "task": "T2",
+          "successes": 24,
+          "episodes": 50,
+          "success_rate_percent": 48.0
+        },
+        {
+          "task": "T3",
+          "successes": 12,
+          "episodes": 50,
+          "success_rate_percent": 24.0
+        },
+        {
+          "task": "T4",
+          "successes": 24,
+          "episodes": 50,
+          "success_rate_percent": 48.0
+        },
+        {
+          "task": "T5",
+          "successes": 40,
+          "episodes": 50,
+          "success_rate_percent": 80.0
+        },
+        {
+          "task": "T6",
+          "successes": 49,
+          "episodes": 50,
+          "success_rate_percent": 98.0
+        },
+        {
+          "task": "T7",
+          "successes": 8,
+          "episodes": 50,
+          "success_rate_percent": 16.0
+        },
+        {
+          "task": "T8",
+          "successes": 43,
+          "episodes": 50,
+          "success_rate_percent": 86.0
+        },
+        {
+          "task": "T9",
+          "successes": 25,
+          "episodes": 50,
+          "success_rate_percent": 50.0
+        },
+        {
+          "task": "T10",
+          "successes": 8,
+          "episodes": 50,
+          "success_rate_percent": 16.0
+        }
+      ],
+      "episodes": 500,
+      "successes": 274,
+      "task_rate_mean_percent": 54.8,
+      "task_rate_population_std_pp": 28.79166546068497
+    },
+    "drawer_clearance_balanced": {
+      "tasks": [
+        {
+          "task": "T1",
+          "successes": 22,
+          "episodes": 25,
+          "success_rate_percent": 88.0
+        },
+        {
+          "task": "T2",
+          "successes": 23,
+          "episodes": 25,
+          "success_rate_percent": 92.0
+        },
+        {
+          "task": "T3",
+          "successes": 23,
+          "episodes": 25,
+          "success_rate_percent": 92.0
+        },
+        {
+          "task": "T4",
+          "successes": 21,
+          "episodes": 25,
+          "success_rate_percent": 84.0
+        },
+        {
+          "task": "T5",
+          "successes": 23,
+          "episodes": 25,
+          "success_rate_percent": 92.0
+        },
+        {
+          "task": "T6",
+          "successes": 25,
+          "episodes": 25,
+          "success_rate_percent": 100.0
+        },
+        {
+          "task": "T7",
+          "successes": 13,
+          "episodes": 25,
+          "success_rate_percent": 52.0
+        },
+        {
+          "task": "T8",
+          "successes": 25,
+          "episodes": 25,
+          "success_rate_percent": 100.0
+        },
+        {
+          "task": "T9",
+          "successes": 15,
+          "episodes": 25,
+          "success_rate_percent": 60.0
+        },
+        {
+          "task": "T10",
+          "successes": 23,
+          "episodes": 25,
+          "success_rate_percent": 92.0
+        }
+      ],
+      "episodes": 250,
+      "successes": 213,
+      "task_rate_mean_percent": 85.2,
+      "task_rate_population_std_pp": 15.393505123915086
+    },
+    "drawer_clearance_budget25k": {
+      "tasks": [
+        {
+          "task": "T1",
+          "successes": 14,
+          "episodes": 25,
+          "success_rate_percent": 56.0
+        },
+        {
+          "task": "T2",
+          "successes": 16,
+          "episodes": 25,
+          "success_rate_percent": 64.0
+        },
+        {
+          "task": "T3",
+          "successes": 15,
+          "episodes": 25,
+          "success_rate_percent": 60.0
+        },
+        {
+          "task": "T4",
+          "successes": 7,
+          "episodes": 25,
+          "success_rate_percent": 28.0
+        },
+        {
+          "task": "T5",
+          "successes": 15,
+          "episodes": 25,
+          "success_rate_percent": 60.0
+        },
+        {
+          "task": "T6",
+          "successes": 25,
+          "episodes": 25,
+          "success_rate_percent": 100.0
+        },
+        {
+          "task": "T7",
+          "successes": 8,
+          "episodes": 25,
+          "success_rate_percent": 32.0
+        },
+        {
+          "task": "T8",
+          "successes": 19,
+          "episodes": 25,
+          "success_rate_percent": 76.0
+        },
+        {
+          "task": "T9",
+          "successes": 7,
+          "episodes": 25,
+          "success_rate_percent": 28.0
+        },
+        {
+          "task": "T10",
+          "successes": 12,
+          "episodes": 25,
+          "success_rate_percent": 48.0
+        }
+      ],
+      "episodes": 250,
+      "successes": 138,
+      "task_rate_mean_percent": 55.2,
+      "task_rate_population_std_pp": 21.525798475317938
+    },
+    "baseline_matched25": {
+      "episodes": 250,
+      "successes": 126,
+      "task_rate_mean_percent": 50.4,
+      "task_rate_population_std_pp": 26.90427475328038,
+      "seed_range": [
+        100000,
+        100024
+      ]
+    }
+  },
+  "resource_measurements": {
+    "drawer_clearance_balanced": {
+      "training_steps": 100000,
+      "training_seed": 1000,
+      "batch_size": 16,
+      "checkpoint": {
+        "pretrained_model_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/100000/pretrained_model",
+        "model_safetensors_sha256": "60b257d9c083793c8bf89e326c88c9659a4419b605e0d38d8bd985bc2d9a4055",
+        "model_bytes": 906712520,
+        "exists_and_sha_verified": true,
+        "weight_publication_status": "pending_not_uploaded",
+        "training_state_required_for_inference_delivery": false
+      },
+      "dataset": {
+        "episodes": 500,
+        "episodes_per_task": 50,
+        "frames": 226547,
+        "training_layout_seed_range_allowed": [
+          0,
+          9999
+        ],
+        "actual_layout_seed_min": 0,
+        "actual_layout_seed_max": 61,
+        "all500_seeds_in_range": true,
+        "evaluation_seed_overlap": false,
+        "pilot_in_training": false
+      },
+      "wall_seconds": {
+        "training_stage": 21981.000885710004,
+        "trainer_internal": 21965.797070792993,
+        "evaluation_stages_sum": 17770.932070965937
+      },
+      "gpu_memory": {
+        "nvidia_smi_sampled_peak_training_mib": 6742,
+        "nvidia_smi_sampled_peak_evaluation_mib": 5771,
+        "sample_interval_seconds": 10,
+        "measurement": "sum of nvidia-smi query-compute-apps used_memory; all observed training/evaluation samples had at most one compute process",
+        "max_observed_compute_processes": 1,
+        "not_continuous_peak": true,
+        "pytorch_max_reserved_gib_separate": 6.1171875
+      },
+      "evaluation": {
+        "episodes_per_task": 25,
+        "episodes": 250,
+        "seed_range": [
+          100000,
+          100024
+        ],
+        "chunk_size": 50,
+        "n_action_steps": 50,
+        "required_episodes_per_task": 50,
+        "missing_episodes": 250
+      }
+    },
+    "drawer_clearance_budget25k": {
+      "training_steps": 25000,
+      "training_seed": 1000,
+      "batch_size": 16,
+      "checkpoint": {
+        "pretrained_model_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/025000/pretrained_model",
+        "model_safetensors_sha256": "aee0b9fd2a487c0289f47a88d956b93d53d9d8a1429a7cca2cfc273a226a3146",
+        "model_bytes": 906712520,
+        "exists_and_sha_verified": true,
+        "weight_publication_status": "pending_not_uploaded",
+        "training_state_required_for_inference_delivery": false
+      },
+      "dataset": {
+        "episodes": 500,
+        "episodes_per_task": 50,
+        "frames": 226547,
+        "training_layout_seed_range_allowed": [
+          0,
+          9999
+        ],
+        "actual_layout_seed_min": 0,
+        "actual_layout_seed_max": 61,
+        "all500_seeds_in_range": true,
+        "evaluation_seed_overlap": false,
+        "pilot_in_training": false
+      },
+      "wall_seconds": {
+        "training_stage": 5490.015841517947,
+        "trainer_internal": 5471.718449275009,
+        "evaluation_stages_sum": 24467.490277116944
+      },
+      "gpu_memory": {
+        "nvidia_smi_sampled_peak_training_mib": 6744,
+        "nvidia_smi_sampled_peak_evaluation_mib": 5691,
+        "sample_interval_seconds": 10,
+        "measurement": "sum of nvidia-smi query-compute-apps used_memory; all observed training/evaluation samples had at most one compute process",
+        "max_observed_compute_processes": 1,
+        "not_continuous_peak": true,
+        "pytorch_max_reserved_gib_separate": 6.119140625
+      },
+      "evaluation": {
+        "episodes_per_task": 25,
+        "episodes": 250,
+        "seed_range": [
+          100000,
+          100024
+        ],
+        "chunk_size": 50,
+        "n_action_steps": 50,
+        "required_episodes_per_task": 50,
+        "missing_episodes": 250
+      }
+    },
+    "baseline": {
+      "training": {
+        "wall_seconds": 5491.0,
+        "nvidia_smi_sampled_peak_mib": 6896,
+        "monitor_sample_interval_seconds": 1
+      },
+      "evaluation": {
+        "wall_seconds": 45775.0,
+        "nvidia_smi_sampled_peak_mib": 5769,
+        "monitor_sample_interval_seconds": 1
+      }
+    }
+  },
+  "same25seed_failure_stages": {
+    "baseline": {
+      "grasp": 60,
+      "transport": 14,
+      "place": 45,
+      "timeout": 2,
+      "approach": 3
+    },
+    "final100k": {
+      "place": 18,
+      "transport": 7,
+      "grasp": 10,
+      "timeout": 1,
+      "approach": 1
+    },
+    "same_data25k": {
+      "grasp": 61,
+      "transport": 14,
+      "timeout": 7,
+      "place": 26,
+      "approach": 4
+    }
+  },
+  "failure_stage_caveat": "Ordered heuristics from rollout traces; not full official predicate reconstruction or proven causal categories.",
+  "pending": [
+    "Final checkpoint evaluation on remaining25 prescribed seeds per task;250 additional episodes, then50/task aggregate.",
+    "Publish final inference checkpoint via permitted Hugging Face or Git LFS link and verify a downloadable matching eval command.",
+    "Prepare/publish presentation, selected success/failure videos and contribution roles; this audit does not claim these deliverables already exist."
+  ],
+  "source_hashes": [
+    {
+      "path": "artifacts/results/baseline/T1/episodes.json",
+      "sha256": "60bcdbe0b07033a963994b2348f7582ddde36a09a48191bfc30e2726516da9ff",
+      "bytes": 8397,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T2/episodes.json",
+      "sha256": "b730813b573528805db80295f66690c539837f95517d0f14af1c2bc6da1493b9",
+      "bytes": 8406,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T3/episodes.json",
+      "sha256": "67323debf74af2589661288e696af4d84fdb76b8e06d515d23b3d92c79761456",
+      "bytes": 8436,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T4/episodes.json",
+      "sha256": "9c75bbe80b793d4a0fe4a719337fd39c399b2f009937470ad3b1cf79211cc72e",
+      "bytes": 8391,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T5/episodes.json",
+      "sha256": "00a8e85f17e752d14a99d4b20511dc1bd9cfe67497db0eaeb9c57a214e45aa68",
+      "bytes": 8446,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T6/episodes.json",
+      "sha256": "69e51ae6bab6f0f7cb7c412b45be214f767c0cf20487316fb51d5811618e512d",
+      "bytes": 8390,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T7/episodes.json",
+      "sha256": "6411be76047bd1ade1c582c7eef5eb2699da79af7f219c034350af64901a2e8d",
+      "bytes": 8470,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T8/episodes.json",
+      "sha256": "e3a4b581e083179fdc1bc96839c1d3d27721a9843c2423b3e5acbaeeb30037df",
+      "bytes": 8384,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T9/episodes.json",
+      "sha256": "da7362f4e2bd311cf487288c04c3d6c4b7a4c008f03b6faad65bce401d174802",
+      "bytes": 8470,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/baseline/T10/episodes.json",
+      "sha256": "9e40705ad1c7fd5d8647fa1872d2127e53f9ea6cc1982bf0aaf84aca496cce06",
+      "bytes": 8531,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T1/episodes.json",
+      "sha256": "9cc834faa98f7108129e09631e9b434c00cbf4665739d21efa44f1cc2fc859a9",
+      "bytes": 9794,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T2/episodes.json",
+      "sha256": "0a88350add25acaff5ad858cc6860fad10e1a6dcfa4366d546dca1522d4cbb59",
+      "bytes": 9795,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T3/episodes.json",
+      "sha256": "a423d0e934b9e1b3e944d6a5f9e3c04a544b30d5b691d805d815109c83cc8ce0",
+      "bytes": 9789,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T4/episodes.json",
+      "sha256": "d41a7224440eb67343ca3caae4fb43e6368733ece4aa5b52dc124f439bd7d1af",
+      "bytes": 9790,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T5/episodes.json",
+      "sha256": "2c583fc4aafa7db14b4c99a1d7080cead7b46d3b9a68b45394750eaaf30a285f",
+      "bytes": 9817,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T6/episodes.json",
+      "sha256": "059edef95bae6f92d955867da61a5e2f5d22261f472af14131e99be6a4df350f",
+      "bytes": 9792,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T7/episodes.json",
+      "sha256": "5eccc8608b0e512c90d97c6ddd47276373be5db79dcba0a8ca5e7f669c335d38",
+      "bytes": 9843,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T8/episodes.json",
+      "sha256": "020e1708cdfbfa4dab4f4effa8b51f1b1ca5ecc62df4d4234e0cee5aeb5afb7f",
+      "bytes": 9785,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T9/episodes.json",
+      "sha256": "95c5c5321abb48a515524da76eb7336a82ec8700e528998a4b35a273adbf92e5",
+      "bytes": 9850,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/eval/T10/episodes.json",
+      "sha256": "9f4bf06c02a3941a7929fa45ab3d724acade1c27b9398a9a30f6805f57af17f0",
+      "bytes": 9842,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T1/episodes.json",
+      "sha256": "16dc794ab5c8282af7c8ad67456f14f182ea49e90a72fd4a60ea07fddd0dbbc9",
+      "bytes": 9803,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T2/episodes.json",
+      "sha256": "4ae640fbcc885803b92549f9d08c32426e731cd46dc8f8a0232c3c83483fe39a",
+      "bytes": 9803,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T3/episodes.json",
+      "sha256": "a502511a2ea011717ad0fc05c12e00e1b09d742159831ff5247235e4f3c79798",
+      "bytes": 9812,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T4/episodes.json",
+      "sha256": "6dabe755f8f79f6286c1632cde8792219eb9cef5c9d3ee4817f4c02b000d8458",
+      "bytes": 9798,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T5/episodes.json",
+      "sha256": "1dae0d615a62911e19c978c9e943ceb98f3bf424b937866635bcf3c66242afc6",
+      "bytes": 9828,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T6/episodes.json",
+      "sha256": "622dccb8c83559df0750f0ea6d6be09bd2d8a5273396b660b3eb0a8df65fa2eb",
+      "bytes": 9788,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T7/episodes.json",
+      "sha256": "6533feb935f38fa62d98db5a53bdc66c13ed44ea208474ae06cadb1da72e230f",
+      "bytes": 9943,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T8/episodes.json",
+      "sha256": "4cf95f0a6bcb2e8ca1b2d23b3686ba8dbc5f3e9d98d78fe1324478249b6beb8c",
+      "bytes": 9791,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T9/episodes.json",
+      "sha256": "2c4cd5c7c74703817dd5feb1de59220a621d6c112a60b7318c5e849ba784a672",
+      "bytes": 9861,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/eval/T10/episodes.json",
+      "sha256": "db436b78551a9c86937c900589252452b9b33270d7e428444559f4be36f34cae",
+      "bytes": 9870,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/dataset_manifest.json",
+      "sha256": "2b64d635ac5071903b09f882c8c8127a88b6b5bcdc698526163eff77ea075b8c",
+      "bytes": 3414389,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/dataset_validation.json",
+      "sha256": "2973c9ad8aee379ab2b935558ad77b3cfe72e7345ec7b4af0dce9f56d210a108",
+      "bytes": 36936,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/experiment_protocol.json",
+      "sha256": "a5e5d7f2916ac2ceb9c6c2f0e11014420cf7b033fa2e6ee7a0002a6417985b42",
+      "bytes": 4366,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/immutable_manifest.json",
+      "sha256": "3c3f568ffb007e6f14fb10fad55195429a2091591a706ced37d2ef7d0c0363fe",
+      "bytes": 361893,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/analysis/comparison.json",
+      "sha256": "c28c409580a15b5654883b4ecd188b4d6defb275ee5df8a429dc19077ece5946",
+      "bytes": 1060088,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/train/training_status.json",
+      "sha256": "b8d764a62f0f01eee3af32cfc1ddd8e22a7983b87afe4f8b7c0b2db655c5e037",
+      "bytes": 1646,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/training.json",
+      "sha256": "cd26e3216a344f89685c65c3dfeceb91efcaa19ee3aa6afb6f096a6bbc41fb5b",
+      "bytes": 1023,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T1.json",
+      "sha256": "1f598daba3aec686ac3ab718c0e532d94dded3df8a6c124551caf8f972a94fbd",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T2.json",
+      "sha256": "61129e2fcb5eea66b87163af4638aed1efea1f84bfb15b3a4ababb307808e2b3",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T3.json",
+      "sha256": "c4d86f8489eeb4661ea7e5dfc92dc5841d329f83f4e9a9c20822b040d9060b03",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T4.json",
+      "sha256": "ea4258f5f5cbb788169815bb82d5409d0605cf253089d3830e8ebecf862edc56",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T5.json",
+      "sha256": "fb72ae5f09f3a918b573a52ce084f027e2f16706274fcae99a0681d1d8ad03a5",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T6.json",
+      "sha256": "54a09c48178e0f806536d960d38ac0403ebdc32b8ddd1e56000cb59f04789b09",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T7.json",
+      "sha256": "4150ff5433a0db1fa9cbf6af17df51894049c5cd819222dc5635b0dedeeb1bcb",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T8.json",
+      "sha256": "25da8d25949e6bbea017fa2328615f2566d54ddefbe1fb110d753b50919f66ac",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T9.json",
+      "sha256": "10574655a2921889155a2f3acd34b61b14a4786208e1ac745f644bb011a0ea5d",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/stages/eval_T10.json",
+      "sha256": "959ba0563a0358f3e90245d0c26409ae0fb35c08d47affaeb0638854cdb5ac0b",
+      "bytes": 1158,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_balanced/train/checkpoints/100000/pretrained_model/drawer_clearance_balanced_manifest.json",
+      "sha256": "78c50f3ec8220fd04f8e487971f76fb178f1c48c22d05e473bd1890c57a4fc48",
+      "bytes": 5420,
+      "published": true
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/vram.csv",
+      "sha256": "97d6c9778da2fe7822e75f9f22dece6f9903efb4993bacb664e08b54d4a118a5",
+      "bytes": 412367,
+      "published": false
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/dataset_manifest.json",
+      "sha256": "f5bba44931257527194bd9a7cca2e22034e8bbe399c3b742c3c1fd63c1f9a372",
+      "bytes": 3414725,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/dataset_validation.json",
+      "sha256": "e006baa04901b121a691506a45ece8c30815503c598de16c67a8f9708c2a3f51",
+      "bytes": 629,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/experiment_protocol.json",
+      "sha256": "84c42d43319dd006975cb5814a13d37cb350733ec19b238b0a26d1947de34d60",
+      "bytes": 4061,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/immutable_manifest.json",
+      "sha256": "6696d7f176f053c27d25fc8df7a2a5f60f69f30beb4f2dd430f07ad877686a0e",
+      "bytes": 366660,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/analysis/comparison.json",
+      "sha256": "f2bb0689c575d37dda24538f4e471bb8e98c440f7aede889163fdee5cc764753",
+      "bytes": 241572,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/train/training_status.json",
+      "sha256": "7fd208041e916c860f8f84aea94a6d2178ba1670e0a13efdea2f4eb50a69d38a",
+      "bytes": 1634,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/training.json",
+      "sha256": "e23084d1c80b259d3816aae5f019155a4a02564bb750cd9884ad2f6a008b6fc9",
+      "bytes": 1016,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T1.json",
+      "sha256": "cd342250c955d9b3e8bda688a7b749c303d990a451a8390ef409dc255d1459e3",
+      "bytes": 1157,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T2.json",
+      "sha256": "cdf5ed507f66e32de5464c84e5fd61e5da75ac181f27c652d83501b3f9f1e523",
+      "bytes": 1158,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T3.json",
+      "sha256": "b127adc20d71f1605b0cbf6afec1906e90ec9f324c55a475d90c94b52f3d9d69",
+      "bytes": 1158,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T4.json",
+      "sha256": "6ef58108dbdff5e88e616ada10879b453db0600042ed0e5e390588d22084c84e",
+      "bytes": 1157,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T5.json",
+      "sha256": "25c7edd740ccff63670c02714f92dd6e9fbfead127a9e426b711b6f62662b171",
+      "bytes": 1157,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T6.json",
+      "sha256": "3b27481782a45919f700134f007fcd314026aad4dffd99fc7fdaa83e3b903fc1",
+      "bytes": 1157,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T7.json",
+      "sha256": "f444f3b4785466b06e0e7fbd697b55af7435798cfcba9c4c0ed55d11128cc303",
+      "bytes": 1158,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T8.json",
+      "sha256": "30b027eea67f693bfec5bad8c8fff441a327e030fbfd681fd04791cccac0334e",
+      "bytes": 1157,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T9.json",
+      "sha256": "99de6c6b885dcf59b0b9ba1b2be74d687bad0588456788fffc284017a88b0995",
+      "bytes": 1157,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/stages/eval_T10.json",
+      "sha256": "43658cb282c5caf68743cc3ea7fdc77ac4cf4ef033a3e4d42b3e5eeb9d70e074",
+      "bytes": 1161,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/drawer_clearance_budget25k/train/checkpoints/025000/pretrained_model/drawer_budget25k_manifest.json",
+      "sha256": "83854b706de16471db7e0a539166d0ecaf2cc45a3fcddf47f527effcd500b6f0",
+      "bytes": 11729,
+      "published": true
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/vram.csv",
+      "sha256": "fd1d918be0dac08ebb9bc79f07ab407114faeb7c70149abaf959ab08686f9aac",
+      "bytes": 249266,
+      "published": false
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/train_smolvla_20261126/status.json",
+      "sha256": "a88de9ecdf8038ff6a1f66d1fca2d82f64c632cfb633e2f33a67adbbe96c5768",
+      "bytes": 1471,
+      "published": false
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/train_smolvla_20261126/vram.csv",
+      "sha256": "ec60f1e68bac7e51ee3616a68510dde902ce032156353f8cde43e66969bb6569",
+      "bytes": 204558,
+      "published": false
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/eval_smolvla_20261126/status.json",
+      "sha256": "b6ee3a61089585fb3d15bd774ae9f280de04501862f370a2267ddca52960c4a5",
+      "bytes": 3781,
+      "published": false
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/eval_smolvla_20261126/vram.csv",
+      "sha256": "d969aff08140aca13103f8ac8bbd91a21fb98536de5aefc47c22360b68e679ae",
+      "bytes": 1710538,
+      "published": false
+    },
+    {
+      "path": "artifacts/results/failure_analysis/analysis.json",
+      "sha256": "78bcd9c8d4a23bd830a7d7d46f58bd70c2f51b6872f3c4552e5d4f3de1221d65",
+      "bytes": 214114,
+      "published": true
+    }
+  ],
+  "raw_csv_copied": false
+}

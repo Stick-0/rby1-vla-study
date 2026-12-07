@@ -1988,5 +1988,31 @@
       "experiment": "drawer_clearance_budget25k",
       "path": "reports/drawer_clearance_budget25k/report.html"
     }
-  ]
+  ],
+  "presentation_order": [
+    "baseline",
+    "action10",
+    "joint_target_slew",
+    "state_observer",
+    "gt_pose",
+    "joint_delta",
+    "joint_delta_action15",
+    "recovery_mix",
+    "recovery_only_finetune",
+    "strategy_replacement",
+    "drawer_clearance_budget25k",
+    "drawer_clearance_balanced"
+  ],
+  "presentation_note": "Editorial order follows diagnosis, hypotheses, controlled tests and judgments; chronology is preserved in source records. The 100k run preceded its same-data 25k follow-up but is presented last as the selected best observed model.",
+  "selected_final_model": {
+    "experiment": "drawer_clearance_balanced",
+    "steps": 100000,
+    "n_action_steps": 50,
+    "model_sha256": "60b257d9c083793c8bf89e326c88c9659a4419b605e0d38d8bd985bc2d9a4055",
+    "selection_rule": "Last completed 100000-step checkpoint from the best observed full-T1-T10 exploratory run; not a search over intermediate checkpoint evaluation scores.",
+    "public_validation_episodes_per_task_completed": 25,
+    "public_validation_episodes_per_task_required": 50,
+    "weights_published": false,
+    "evaluation_protocol_complete_for_assignment": false
+  }
 }

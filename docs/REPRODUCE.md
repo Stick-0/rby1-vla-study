@@ -2,12 +2,16 @@
 
 이 문서는 저장소에 보존한 실험의 실제 실행 기록에 근거한다. 설치·실행 순서와 정확한 실험 조건을 구분하며, 각 결과의 변경점과 비교 범위는 [실험 기록](EXPERIMENTS.md)을 따른다.
 
+최종 채택은 **시연 교체·태스크 균등 추출·100,000스텝** 모델이다. README와 실험 문서는 진단·가설·판정을 중심으로 재배열했지만, 이 문서와 동결 소스의 실제 실행 이력은 유지한다. 현재 최종 모델은 태스크당25회 탐색 평가이며 공지의50회 검증과 가중치 배포는 남아 있다. [제출 준비 상태](SUBMISSION.md)와 [로컬 최종 모델의50회 평가 명령](../submission/eval_command.local.txt)을 구분해 확인한다.
+
 ## 공개 파일로 바로 확인하기
 
 ```bash
 git clone https://github.com/Stick-0/rby1-vla-study.git
 cd rby1-vla-study
 python3 scripts/verify_archive.py
+# 과제 보고용 평균·태스크 간 표준편차와 평가 seed 범위를 재계산한다.
+python3 scripts/summarize_submission_evidence.py --check
 # 그림 재생성에만 numpy와 matplotlib이 필요하다.
 python3 scripts/plot_results.py
 ```
