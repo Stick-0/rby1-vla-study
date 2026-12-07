@@ -1,0 +1,20 @@
+test_accelerate_prepared_loader_preserves_stream (__main__.BalancedSamplerTests.test_accelerate_prepared_loader_preserves_stream) ... ok
+test_actual_dataloader_prefetch_resume (__main__.BalancedSamplerTests.test_actual_dataloader_prefetch_resume) ... ok
+test_actual_upstream_training_loop_uses_balanced_batches_cpu (__main__.BalancedSamplerTests.test_actual_upstream_training_loop_uses_balanced_batches_cpu)
+Run the original loop/update/Accelerate on a tiny CPU linear fixture. ... ok
+test_audit_counts_commit_only_and_invalid_batch (__main__.BalancedSamplerTests.test_audit_counts_commit_only_and_invalid_batch) ... ok
+test_every_aligned_block_and_full_budget_exact (__main__.BalancedSamplerTests.test_every_aligned_block_and_full_budget_exact) ... ok
+test_nonboundary_resume_identical (__main__.BalancedSamplerTests.test_nonboundary_resume_identical) ... ok
+test_pending_retirement_partial_and_already_removed (__main__.BalancedSamplerTests.test_pending_retirement_partial_and_already_removed) ... ok
+test_pending_retirement_unowned_and_symlink_reject (__main__.BalancedSamplerTests.test_pending_retirement_unowned_and_symlink_reject) ... ok
+test_pending_retirement_wrong_replacement_preserves_old (__main__.BalancedSamplerTests.test_pending_retirement_wrong_replacement_preserves_old) ... ok
+test_pool_change_and_missing_state_reject (__main__.BalancedSamplerTests.test_pool_change_and_missing_state_reject) ... ok
+test_real_config_allows_only_documented_changes (__main__.BalancedSamplerTests.test_real_config_allows_only_documented_changes) ... ok
+test_tail_exclusion_matches_episode_aware_range (__main__.BalancedSamplerTests.test_tail_exclusion_matches_episode_aware_range) ... ok
+test_torch_global_loader_not_patched (__main__.BalancedSamplerTests.test_torch_global_loader_not_patched) ... ok
+test_uniform_frames_within_unequal_tasks (__main__.BalancedSamplerTests.test_uniform_frames_within_unequal_tasks) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.528s
+
+OK

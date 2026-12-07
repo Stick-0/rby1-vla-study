@@ -1,0 +1,23 @@
+{
+  "task": "T8",
+  "instruction": "Stack the black bowl in the middle on the black bowl at the back.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/100000/pretrained_model",
+  "episodes": 25,
+  "successes": 25,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 594,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 11.9,
+  "videos": {
+    "success": "T8_success_seed100000.mp4",
+    "failure": null
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 150,
+  "select_action_wall_seconds": 51.72251300000002
+}

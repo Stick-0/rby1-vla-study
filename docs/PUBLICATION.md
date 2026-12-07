@@ -19,6 +19,8 @@
 
 ## HTML의 공개용 링크
 
+2026-12-07 업데이트에는 완료된 [T4·T7 접촉 회피 및 학습 예산 비교](DRAWER_CLEARANCE_BUDGET.md)를 추가했다. [100k 결과 묶음](../artifacts/results/drawer_clearance_balanced/)과 [25k 대조 실험 묶음](../artifacts/results/drawer_clearance_budget25k/)에는 수집·데이터 검증, 학습 설정·기록, 각각 250회 평가, 해석과 동결 소스를 보관한다. 각 묶음의 `archive_provenance.json`이 복사 범위와 변환 전후 해시를 기록한다. [25k·100k 최종 HTML](../reports/drawer_clearance_budget25k/report.html)에는 학습 곡선과 실제 소비한 표본의 시작 프레임 범위 분석을 포함했다. 원시 궤적과 가중치를 제외했으므로 공개 검증기는 기록된 결과·설정·해시를 확인하며 시뮬레이터의 성공 판정을 다시 수행하지 않는다.
+
 통합 보고서의 수치·해석·삽입 그림은 보존한다. 별도 관측기·GT 보고서는 이 저장소 내부 링크로 바꾼다. 미포함 영상·NPZ 링크는 [로컬 자료 안내](../reports/local_artifacts.html)로 연결하고 원래 경로를 query에 기록한다. 동적 에피소드 표의 NPZ 링크도 같은 처리를 한다. 이 링크 변경과 안내 배너 때문에 공개 HTML의 해시는 로컬 원본과 다르며, 변환 전후 해시는 manifest에 기록한다.
 
 ## 외부 프로젝트

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "stage": "validate_T1",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/vla/analyze_drawer_clearance_balanced.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205",
+    "--task",
+    "T1"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/logs/validate_T1_attempt01.log",
+  "log_sha256": "97049e8ee5d911633643bab641ad72c4c0fed32a81f527f66bac20315f6ca2d5",
+  "finished_at": "2026-12-06T06:07:58+09:00",
+  "elapsed_seconds": 12.39056376204826,
+  "peak_gpu_mib": 0
+}

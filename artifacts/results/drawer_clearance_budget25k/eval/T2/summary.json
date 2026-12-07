@@ -1,0 +1,23 @@
+{
+  "task": "T2",
+  "instruction": "Pick the akita black bowl on the cookies box and place it on the plate.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 16,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 528,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 21.3,
+  "videos": {
+    "success": "T2_success_seed100000.mp4",
+    "failure": "T2_failure_seed100001.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 203,
+  "select_action_wall_seconds": 65.529936
+}

@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "full_config_comparison": {
+    "status": "PASS",
+    "reference_train_config_sha256": "1d9092f2c582ca2a6c24922191ebe93339e7f6335c249f98e4be8ac18e1664dd",
+    "reference_run": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205",
+    "differences": [
+      {
+        "path": "dataset.root",
+        "actual": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/datasets/merged/RBY1-T1-T10-DrawerClearanceBalanced",
+        "reference": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/datasets/merged/RBY1-T1-T10-DrawerClearanceBalanced"
+      },
+      {
+        "path": "output_dir",
+        "actual": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train",
+        "reference": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train"
+      },
+      {
+        "path": "policy.scheduler_decay_steps",
+        "actual": 25000,
+        "reference": 100000
+      },
+      {
+        "path": "scheduler.num_decay_steps",
+        "actual": 25000,
+        "reference": 100000
+      },
+      {
+        "path": "steps",
+        "actual": 25000,
+        "reference": 100000
+      }
+    ],
+    "whitelist": [
+      "checkpoint_path",
+      "dataset.repo_id",
+      "dataset.root",
+      "output_dir",
+      "policy.pretrained_path",
+      "policy.scheduler_decay_steps",
+      "resume",
+      "save_freq",
+      "scheduler.num_decay_steps",
+      "steps"
+    ],
+    "factory_action_feature_resolution_pending": false,
+    "interpretation": "25000/default25k decay versus100000/100k decay; not a fixed-schedule step-only effect"
+  },
+  "baseline_train_config_sha256": "44338ba38d0eb12bf33d344dd4a6cb83ff014ab3b53ffac394a601d648777b09",
+  "changes": [
+    "same complete500 clearance demonstrations and normalization as100k",
+    "25000 updates and default25000 cosine decay; warmup1000 unchanged",
+    "same balanced stream first400000 samples",
+    "output paths",
+    "keep latest checkpoint only"
+  ],
+  "action_representation": "absolute_joint_targets_v1",
+  "original_forward_loss_unchanged": true,
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "training_steps": 25000,
+  "training_seed": 1000,
+  "batch_size": 16,
+  "sampler": {
+    "schema": "task-balanced-frame-stream-v1",
+    "seed": 1000,
+    "rng": "numpy.PCG64(SeedSequence([seed, global_block_index]))",
+    "numpy_version": "1.26.0",
+    "task_block_size": 10,
+    "within_task": "uniform eligible frames with replacement",
+    "total_samples": 400000,
+    "eligible_frame_counts": {
+      "0": 13145,
+      "1": 12715,
+      "2": 20830,
+      "3": 22400,
+      "4": 20300,
+      "5": 10700,
+      "6": 41327,
+      "7": 14123,
+      "8": 25352,
+      "9": 45655
+    },
+    "eligible_pool_sha256": "f04f890f3e96efa16fc3b316b207ecc80cc082fe152ae3725356ea822ffa60bc",
+    "drop_n_first_frames": 0,
+    "drop_n_last_frames": 0,
+    "resume": "start at checkpoint completed_updates * batch_size; prefetch does not advance consumed cursor"
+  }
+}

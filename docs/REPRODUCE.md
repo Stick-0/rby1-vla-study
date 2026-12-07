@@ -168,3 +168,16 @@ python vla/train_joint_delta.py --run "$VLA_RUNS/joint_delta_20261203" \
 사용한 수집기·오라클·감독·학습·평가·분석 코드의 동결 복사본은 [실험 source](../artifacts/results/strategy_replacement/source/)에 있다. 기존 `overlay`를 소급 수정하지 않았다. 소스는 원래 작업공간 상대 구조와 경로·해시 검사를 보존한다. 새 환경에서는 필요한 외부 의존성·원본 데이터·모델을 준비하고 새 run ID와 그에 맞는 출처 manifest를 생성해야 한다. 완료된 run의 재개 스크립트를 그대로 실행하는 것으로 새 실험을 시작하지 않는다.
 
 `python3 scripts/verify_archive.py`는 공개된 episode 결과에서 전체·태스크별·교체/유지 그룹의 짝 비교를 재계산하고, 500개 데이터 검증 기록·학습 설정·평가 모델 식별자·복사 해시를 확인한다. 데이터·가중치·원시 궤적은 공개하지 않아 물리 시뮬레이션을 다시 실행하거나 모든 수집 접촉을 재판정하는 검사는 아니다.
+
+## T4·T7 접촉 회피와 25k·100k 학습 예산 비교
+
+완료 실행은 `drawer_clearance_balanced_20261205`와 `drawer_clearance_budget25k_20261206`이다. [상세 비교](DRAWER_CLEARANCE_BUDGET.md), [100k 프로토콜](../artifacts/results/drawer_clearance_balanced/experiment_protocol.json), [25k 프로토콜](../artifacts/results/drawer_clearance_budget25k/experiment_protocol.json)에 실제 조건을 보존했다.
+
+1. 100k 실행은 T4·T7의 서랍 접근·삽입·당김·철수 경로를 수정하고, 의도하지 않은 로봇–캐비닛 양의 충격량 접촉이 없는 성공 시범을 각 50개 채택했다. 의도한 손잡이 접촉은 별도 허용 기준을 적용했다. v3의 나머지 8개 과제 400개를 유지해 500개·226,547프레임을 구성했다.
+2. 공개 base에서 RGB 3개·상태 16차원·언어 입력과 절대 행동 50×16, 원래 forward/loss를 유지해 새로 학습했다. 태스크별 동일 표본 수를 보장하는 추출기를 사용했고, 100k·batch16·seed1000·warmup1000·cosine decay100k였다.
+3. 대조 실험은 동일 데이터·정규화 통계·초기 모델·태스크 균등 추출을 그대로 사용하고, 기본 예산 25k와 cosine decay25k로 새로 학습했다. 100k 모델을 이어 학습하거나 잘라 쓴 모델이 아니다. 실제 소비한 처음 400,000개 표본의 인덱스와 태스크 해시가 일치하는지 확인했다.
+4. 각 최종 모델에서 실행 길이 50, T1~T10 각 25회, seed 100000–100024로 평가했다. 100k의 213/250과 25k의 138/250을 같은 task/seed로 짝 비교했다.
+
+사용 소스는 [100k source](../artifacts/results/drawer_clearance_balanced/source/)와 [25k source](../artifacts/results/drawer_clearance_budget25k/source/)에 기록했다. `run_drawer_clearance_balanced_pipeline.py`와 `run_drawer_budget25k_pipeline.py`가 감독 실행을, 각 `train_*.py`가 학습을 담당한다. 스냅샷은 실험 당시의 경로·해시 검사를 보존하므로 새 환경에는 외부 의존성·데이터·모델과 새 run ID에 맞는 manifest가 필요하다. 완료된 run에 덮어쓰는 재개 명령으로 재현하지 않는다.
+
+공개 검증기는 양쪽 250회 집계·짝 비교·seed·모델 식별자와 학습 기록을 확인한다. 학습 스텝과 LR 궤적을 함께 바꾼 비교이며, 같은 LR 스케줄의 25k 체크포인트 평가나 여러 학습 seed 재현은 아직 수행하지 않았다.

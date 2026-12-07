@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "stage": "cpu_dataset_check",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/vla/train_drawer_budget25k.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206",
+    "--cpu-check"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/logs/cpu_dataset_check_attempt01.log",
+  "log_sha256": "f28cd93696deeaf5e33c58a85e82fc4b7f239609ed19294fd03a2e0d83f0ce8c",
+  "finished_at": "2026-12-06T12:48:37+09:00",
+  "elapsed_seconds": 23.065295368956868,
+  "peak_gpu_mib": 0
+}

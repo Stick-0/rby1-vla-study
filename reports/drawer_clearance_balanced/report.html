@@ -1,0 +1,21 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>서랍 접촉 회피·태스크 균등100k 평가</title>
+<style>body{max-width:1100px;margin:36px auto;font-family:system-ui;line-height:1.65;padding:0 20px}table{border-collapse:collapse;width:100%;margin:18px 0}th,td{border:1px solid #ccc;padding:7px;text-align:left}th{background:#eef2f5}</style>
+<h1>서랍 접촉 회피 시연·태스크 균등100k 학습</h1><p>작성: 2026-12-06T10:53:48.672123+09:00</p>
+<p>T4·T7만 새 시연 각50개로 교체하고 이전 v3의 나머지8태스크400개를 그대로 유지했다. 총500개, 226,547프레임이다.
+공개 smolvla_base에서 새로100,000업데이트, 배치16, 학습 seed1000, cosine decay100,000/warmup1,000으로 학습했다.
+각10표본 구간에10태스크가 한 번씩 나오고, 선택 태스크 안에서는 프레임을 균등 복원추출했다. 최종 실제표본은 태스크당160,000개다.</p>
+<p>입력 RGB3개·현재 관절16D·언어와 출력 절대 팔 목표14개+그리퍼2개를 유지했다. 예측50/실행50, 원본 forward/loss·optimizer·시뮬레이터·horizon·success_original을 유지했다.
+GT·관측기·증분 행동·추가 slew 제한은 없다. 새 데이터 전체의 정규화 통계를 사용했다.</p>
+<p><strong>이전 v3 147/250 → 이번 213/250, +26.4%p.</strong>
+실패→성공 79쌍, 성공→실패 13쌍; 양측 exact McNemar p=1.07337e-12.</p>
+<p>T1~T10 각25회, 같은 공개 layout seed100000~100024를 대응시켰다. 아래의 원래 기준 모델은 별도 역사적 참고이며 주 비교는 직전 v3 모델이다.</p>
+<ul><li>replaced2: 14/50 → 34/50, +40.0%p</li><li>retained8: 133/200 → 179/200, +23.0%p</li></ul><table><thead><tr><th>태스크</th><th>시연</th><th>이전 v3</th><th>이번</th><th>차이</th><th>개선/악화 쌍</th><th>exact p</th><th>원래 기준 참고</th></tr></thead><tbody><tr><td>T1</td><td>v3 유지50</td><td>16/25</td><td>22/25</td><td>+24.0%p</td><td>8/2</td><td>0.10938</td><td>18/25</td></tr><tr><td>T2</td><td>v3 유지50</td><td>14/25</td><td>23/25</td><td>+36.0%p</td><td>9/0</td><td>0.0039062</td><td>10/25</td></tr><tr><td>T3</td><td>v3 유지50</td><td>19/25</td><td>23/25</td><td>+16.0%p</td><td>5/1</td><td>0.21875</td><td>5/25</td></tr><tr><td>T4</td><td>신규50</td><td>6/25</td><td>21/25</td><td>+60.0%p</td><td>16/1</td><td>0.00027466</td><td>10/25</td></tr><tr><td>T5</td><td>v3 유지50</td><td>17/25</td><td>23/25</td><td>+24.0%p</td><td>8/2</td><td>0.10938</td><td>17/25</td></tr><tr><td>T6</td><td>v3 유지50</td><td>25/25</td><td>25/25</td><td>+0.0%p</td><td>0/0</td><td>1</td><td>24/25</td></tr><tr><td>T7</td><td>신규50</td><td>8/25</td><td>13/25</td><td>+20.0%p</td><td>7/2</td><td>0.17969</td><td>5/25</td></tr><tr><td>T8</td><td>v3 유지50</td><td>13/25</td><td>25/25</td><td>+48.0%p</td><td>12/0</td><td>0.00048828</td><td>21/25</td></tr><tr><td>T9</td><td>v3 유지50</td><td>9/25</td><td>15/25</td><td>+24.0%p</td><td>11/5</td><td>0.21011</td><td>12/25</td></tr><tr><td>T10</td><td>v3 유지50</td><td>20/25</td><td>23/25</td><td>+12.0%p</td><td>3/0</td><td>0.25</td><td>4/25</td></tr></tbody></table>
+<h2>수집 검증</h2><p>원래 성공·손가락 삽입 방법·자기충돌 검사·새 clearance gate를 모두 통과한 시연만 채택했다.
+허용된 손가락-손잡이 접촉은 구분하고, 계측 범위의 불필요 접촉 프레임은0이어야 한다. 자세·경로·접촉 범위는 JSON의 accepted_method_evidence에 기록했다.
+이 조건은 계측 범위 바깥 모든 접촉이 없다는 증명이 아니다. 거절·중단 시도는 채택률 분모에 남긴다.</p>
+<table><tr><th>단계</th><th>태스크</th><th>채택/시도</th><th>거절</th></tr><tr><td>pilot</td><td>T4</td><td>3/3</td><td>0</td></tr><tr><td>pilot</td><td>T7</td><td>3/6</td><td>3</td></tr><tr><td>official</td><td>T4</td><td>50/50</td><td>0</td></tr><tr><td>official</td><td>T7</td><td>50/62</td><td>12</td></tr></table>
+<h2>실패 분포</h2><table><tr><th>기존 진단 분류</th><th>이전 v3</th><th>이번</th></tr><tr><td>approach</td><td>6</td><td>1</td></tr><tr><td>grasp</td><td>50</td><td>10</td></tr><tr><td>place</td><td>25</td><td>18</td></tr><tr><td>timeout</td><td>8</td><td>1</td></tr><tr><td>transport</td><td>14</td><td>7</td></tr></table>
+<p>동일한 사후 trace 분류기를 사용했다. 복합 T7/T9는 선행 서랍 실패가 그릇 파지 실패처럼 분류될 수 있으므로 이 표만으로 인과 순서를 확정하지 않는다.
+관절 추종 원인이나 실제 파지 여부를 단일 진단 라벨에서 단정하지 않는다.</p>
+<h2>해석 한계</h2><ul><li>T4/T7 시연 교체·태스크 균등 표본추출·100k 학습량의 세 요인이 동시에 바뀌었다. 개별 요인의 효과를 분리할 수 없다.</li><li>단일 학습 seed와 seed당 한 rollout이다. 반복 사용한 공개 평가 seed는 가설 도출에 사용된 진단 집합이며 독립 holdout이 아니다.</li><li>같은 layout seed라도 렌더링·물리·정책 잡음 소비가 완전히 동일하다는 보장은 없다.</li><li>유지8태스크도 공유 모델과 재계산된 정규화·학습분포 변화의 영향을 받으므로 독립 대조군이 아니다.</li><li>표본 cursor·optimizer·scheduler·RNG는 재개 시 보존하지만 GPU 부동소수점 결과의 비트 동일성을 주장하지 않는다.</li><li>태스크별·그룹별 p값은 탐색적이며 다중비교 보정하지 않았다. 사후 실패 분류는 공식 성공 판정을 대체하지 않는다.</li></ul>
+<p><a href="../../artifacts/results/drawer_clearance_balanced/analysis/comparison.json">전체 수치·에피소드 진단·검증 SHA JSON</a></p></html>

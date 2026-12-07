@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "25k": {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/metrics.jsonl",
+      "sha256": "6c1cecfff2679b5a0532f4c51e62318552723053b23f9f8c0bfb8334bd87e069"
+    },
+    "100k": {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/metrics.jsonl",
+      "sha256": "b33e4ea24fddbcd072d204faf25fbeeea08e049f58f0443d8b8365be0470de56"
+    }
+  },
+  "smoothing": "Trailing arithmetic mean of 10 logged points, approximately 1000 updates",
+  "25k": {
+    "steps": 25000,
+    "logged_points": 251,
+    "final_batch_loss": 0.0046126702800393105,
+    "last10_logged_loss_mean": 0.0055246378760784864,
+    "last10_logged_loss_median": 0.005667314864695072,
+    "final_learning_rate": 2.5e-06,
+    "elapsed_seconds_to_final_update": 5468.441998394963
+  },
+  "100k": {
+    "steps": 100000,
+    "logged_points": 1001,
+    "final_batch_loss": 0.0032909975852817297,
+    "last10_logged_loss_mean": 0.003491870989091694,
+    "last10_logged_loss_median": 0.0023673196556046605,
+    "final_learning_rate": 2.5e-06,
+    "elapsed_seconds_to_final_update": 21962.440670867043
+  },
+  "same_first400000_sample_order": true,
+  "100k_at_step25000": {
+    "step": 25000,
+    "loss": 0.00914526917040348,
+    "learning_rate": 8.572145558284418e-05
+  }
+}

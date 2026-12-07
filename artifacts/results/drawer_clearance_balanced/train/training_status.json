@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "step": 100000,
+  "last_checkpoint": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/100000",
+  "steps": 100000,
+  "attempt": 0,
+  "training_mode": "official",
+  "updated_at": "2026-12-06T05:54:16.673981+09:00",
+  "task_sampling": {
+    "schema": "task-balanced-frame-stream-v1",
+    "sampler": {
+      "schema": "task-balanced-frame-stream-v1",
+      "seed": 1000,
+      "rng": "numpy.PCG64(SeedSequence([seed, global_block_index]))",
+      "numpy_version": "1.26.0",
+      "task_block_size": 10,
+      "within_task": "uniform eligible frames with replacement",
+      "total_samples": 1600000,
+      "eligible_frame_counts": {
+        "0": 13145,
+        "1": 12715,
+        "2": 20830,
+        "3": 22400,
+        "4": 20300,
+        "5": 10700,
+        "6": 41327,
+        "7": 14123,
+        "8": 25352,
+        "9": 45655
+      },
+      "eligible_pool_sha256": "f04f890f3e96efa16fc3b316b207ecc80cc082fe152ae3725356ea822ffa60bc",
+      "drop_n_first_frames": 0,
+      "drop_n_last_frames": 0,
+      "resume": "start at checkpoint completed_updates * batch_size; prefetch does not advance consumed cursor"
+    },
+    "batch_size": 16,
+    "consumed_samples": 1600000,
+    "task_sample_counts": [
+      160000,
+      160000,
+      160000,
+      160000,
+      160000,
+      160000,
+      160000,
+      160000,
+      160000,
+      160000
+    ],
+    "actual_index_chain_sha256": "23023775bdf768a22ea732bd9fa48c3c5ea16004cbe25eccf6760e09755d7d46"
+  },
+  "finished_at": "2026-12-06T05:54:16.672662+09:00",
+  "elapsed_seconds": 21965.797070792993,
+  "max_torch_reserved_gib": 6.1171875
+}

@@ -1,0 +1,10 @@
+test_actual_training_curve_evidence (__main__.Checks.test_actual_training_curve_evidence) ... ok
+test_incomplete_guard (__main__.Checks.test_incomplete_guard) ... ok
+test_paired_exact_and_negative (__main__.Checks.test_paired_exact_and_negative) ... ok
+test_render_publish_idempotence_and_preservation (__main__.Checks.test_render_publish_idempotence_and_preservation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.061s
+
+OK
+{"status": "PASS", "checks": 4, "preview": "/tmp/training-budget-TEST-FIXTURE-6l20uhs0/analysis/report_with_interpretation.html", "scope": "CPU-only; synthetic evaluation outcomes; real read-only training curves"}

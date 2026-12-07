@@ -1,0 +1,45 @@
+{
+  "policy": "retain latest complete checkpoint only",
+  "retired": [
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/005000",
+      "completed_steps": 5000,
+      "model_sha256": "17a9be731d744a727ceed96d1a6ea6ea303038dee5d6b0329b8e458dfa245e8c",
+      "checkpoint_manifest_sha256": "2d46fbe45de3b932fa8019259afe469b4fcc170db9b86c8a5fe04737d71bb126",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/010000",
+      "status": "retired",
+      "replacement_model_sha256": "0a4397370fa1bfb549f9801f0c61f87399d599766d15e7f734f4b8e3c9e668dd",
+      "replacement_manifest_sha256": "49327d9800342b1b8754a6bd1c33cc191a1272d80dcf4982ec5733d8ec3ec50d"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/010000",
+      "completed_steps": 10000,
+      "model_sha256": "0a4397370fa1bfb549f9801f0c61f87399d599766d15e7f734f4b8e3c9e668dd",
+      "checkpoint_manifest_sha256": "49327d9800342b1b8754a6bd1c33cc191a1272d80dcf4982ec5733d8ec3ec50d",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/015000",
+      "status": "retired",
+      "replacement_model_sha256": "f392844a60738855d9f95f6e76c08a3fc60082f582988bddbc275957e9b74d6c",
+      "replacement_manifest_sha256": "cd3ab36d7c141d82522e0513f93bbc984b0af117cd83283b9b5d3c931e3dd488"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/015000",
+      "completed_steps": 15000,
+      "model_sha256": "f392844a60738855d9f95f6e76c08a3fc60082f582988bddbc275957e9b74d6c",
+      "checkpoint_manifest_sha256": "cd3ab36d7c141d82522e0513f93bbc984b0af117cd83283b9b5d3c931e3dd488",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/020000",
+      "status": "retired",
+      "replacement_model_sha256": "62d083e31a294edfd7c4cfeb7267e8710e231b34015e392a5fa08e7073f822ca",
+      "replacement_manifest_sha256": "c34a79c0a6d69f42d36aab776ecb296e30ba2bd39eae536dca59214b31061a11"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/020000",
+      "completed_steps": 20000,
+      "model_sha256": "62d083e31a294edfd7c4cfeb7267e8710e231b34015e392a5fa08e7073f822ca",
+      "checkpoint_manifest_sha256": "c34a79c0a6d69f42d36aab776ecb296e30ba2bd39eae536dca59214b31061a11",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/025000",
+      "status": "retired",
+      "replacement_model_sha256": "aee0b9fd2a487c0289f47a88d956b93d53d9d8a1429a7cca2cfc273a226a3146",
+      "replacement_manifest_sha256": "83854b706de16471db7e0a539166d0ecaf2cc45a3fcddf47f527effcd500b6f0"
+    }
+  ]
+}

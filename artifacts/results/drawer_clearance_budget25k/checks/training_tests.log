@@ -1,0 +1,23 @@
+test_25k_resume_retains_reference_prefix_after_prefetch (__main__.Budget25kTests.test_25k_resume_retains_reference_prefix_after_prefetch) ... ok
+test_complete_config_difference_whitelist (__main__.Budget25kTests.test_complete_config_difference_whitelist) ... WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+ok
+test_factory_public6_to_dataset16_only (__main__.Budget25kTests.test_factory_public6_to_dataset16_only) ... WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+ok
+test_full400k_prefix_matches_actual100k_metrics_and_idempotence (__main__.Budget25kTests.test_full400k_prefix_matches_actual100k_metrics_and_idempotence) ... ok
+test_hidden_policy_optimizer_and_data_changes_rejected (__main__.Budget25kTests.test_hidden_policy_optimizer_and_data_changes_rejected) ... WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+ok
+test_resume_and_smoke_metadata_only_paths (__main__.Budget25kTests.test_resume_and_smoke_metadata_only_paths) ... WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 13.529s
+
+OK

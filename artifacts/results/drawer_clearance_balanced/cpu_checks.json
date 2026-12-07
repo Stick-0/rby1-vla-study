@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "created_at": "2026-12-05T12:08:31.571040+00:00",
+  "test_count": 38,
+  "suites": {
+    "training": {
+      "tests": 14,
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/checks/training_tests.log",
+      "sha256": "db3e4fbea8992444773934436a52978df887559d203042d5b112940700e819fb",
+      "status": "PASS"
+    },
+    "contact": {
+      "tests": 13,
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/checks/contact_tests.log",
+      "sha256": "8c6036ba8044f2ab5873e8264ac32baa39c048b299d95eb1ec0d84e9414347ee",
+      "status": "PASS"
+    },
+    "pipeline": {
+      "tests": 11,
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/checks/pipeline_tests.log",
+      "sha256": "61d98a7f3c197b1acc2cec656250c9a9d323d25a201b1c07bae437a2e3f4c695",
+      "status": "PASS"
+    }
+  },
+  "source_sha256": {
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/collect_drawer_clearance.py": "6c84971ba34cd485801dbcacc3048f153acfe671b932ee2bca69644ad514bdaf",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_clearance.py": "27df2e9bdae0e7530a6643885df84bc1dd34bf1d9568fc40851dc9aa68a44fb9",
+    "/home/jm/robot_sim/vla/analyze_drawer_clearance_balanced.py": "254e170eae40a5ff5966c333b2c7f4b721d647ba8ddff1248f3796d81879da58",
+    "/home/jm/robot_sim/vla/prepare_drawer_clearance_balanced.py": "6175932e5cf24617ad8342ac56fab0b05e8ad0d6e25acb3a6fac8a69a872f9ac",
+    "/home/jm/robot_sim/vla/resume_drawer_clearance_balanced.sh": "da36337d01aa42789d9b9390a2f2d912dde3311e543908ba6e27d16ac24f6989",
+    "/home/jm/robot_sim/vla/run_drawer_clearance_balanced_pipeline.py": "1392feea3f4746f9636fe6a7cadea1a0d1adf9bfebd4387e71cd6fd15ca49b1a",
+    "/home/jm/robot_sim/vla/task_balanced_sampler.py": "675e176d91d54328084c4c21518d9fdd45ac79a431f0026fdf42243ccd610fd8",
+    "/home/jm/robot_sim/vla/test_drawer_clearance.py": "07a4153d62f8ff8328a9926c64c3f9d75e073df8641ed6ae2e29f7290cfaff8d",
+    "/home/jm/robot_sim/vla/test_drawer_clearance_balanced.py": "8355f7e69b79ef0a83a5aec4571c5f79fe3b0fa5894997a394a46d0a86d0e084",
+    "/home/jm/robot_sim/vla/test_task_balanced_sampler.py": "8b9edf6869963f5cf61ba8cd21b12ee1e8d4c6e6dceed5d8bac03b41c6e6bcfd",
+    "/home/jm/robot_sim/vla/train_drawer_clearance_balanced.py": "7e4ffaadf3fa08c917842c405e1d46680e686a052c1784221e3170f4149b747d"
+  },
+  "route_probes": {
+    "T4": {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_debug_20261205/T4_probe02/attempt.json",
+      "sha256": "57ac3e2e064fdd4fbb96f4d54e449795d98617e7af9d344299e1f1fbed1e53e1",
+      "frames": 448,
+      "success_original": true,
+      "unexpected_contact_frames": 0,
+      "self_contacts": {},
+      "probe_only": true,
+      "source_sha256": {
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/rby1_format.py": "bf295ad7331d33a0e8b47e67ee8a2466c6e6bca3dc00a9f0e05968addc514161",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/success_original.py": "88434a504a945370cb6d76b79a2c4de277b470c8da3839049274e5ac35b9aaf3",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/vendor/original_predicates.py": "d7b9a2bb58b678b9e3d05b1b7388929ab6ff40fb16adba55e5904a2fad3a0e37",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/eval_horizons.json": "e2d3851979dceeba6ecac08c9aac8c6009bd350363a0515d799d9c01e6f62c6e",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle.py": "9f38b67162fbe5d91fc2d34cb901a09b9b04b88f7ae3be095ee07cff8be839f5",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer.py": "dfc20c687184d2e5f987e2c46773753b1a276449f0a4f349aa02ec76aebaae84",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_clearance.py": "b52db76dc2be687b41bf5e66a93c8214b2c7e48cf75e9c22567e04ec9679b1da",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v2.py": "e19590509574923a34794934ea3b3435c589a2bb97128340fd76c5657b1ca81c",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v3.py": "da101108a2ddb26944914d4a8566b8c5926385343ca3c70a113abe8d07ea4302",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/sim_env.py": "c47064ddd249b7d26bf7e7d8acb9253f5b21112bccde2527b584a85a154d875f",
+        "/home/jm/robot_sim/vla/probe_strategy_drawer_candidate.py": "413a014ab92d6e7b80ae5d99a923683347d3e0fcbdbb82eaa9141c930f578541",
+        "/home/jm/robot_sim/vla/strategy_replacement_io.py": "b61745060c1d44e60a678e98634828c2f206e8c96a73e914a282088f53c7a22b"
+      },
+      "note": "T4 previous route revision; unchanged T4 branch. Final frozen source is tested again by official pilots."
+    },
+    "T7": {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_debug_20261205/T7_probe02/attempt.json",
+      "sha256": "0c7b7d24c48efc97cf658bbbbec90a4dee7449f8398ebb80a043cc55ae187558",
+      "frames": 825,
+      "success_original": true,
+      "unexpected_contact_frames": 0,
+      "self_contacts": {},
+      "probe_only": true,
+      "source_sha256": {
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/rby1_format.py": "bf295ad7331d33a0e8b47e67ee8a2466c6e6bca3dc00a9f0e05968addc514161",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/success_original.py": "88434a504a945370cb6d76b79a2c4de277b470c8da3839049274e5ac35b9aaf3",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/scripts/vendor/original_predicates.py": "d7b9a2bb58b678b9e3d05b1b7388929ab6ff40fb16adba55e5904a2fad3a0e37",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/eval_horizons.json": "e2d3851979dceeba6ecac08c9aac8c6009bd350363a0515d799d9c01e6f62c6e",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle.py": "9f38b67162fbe5d91fc2d34cb901a09b9b04b88f7ae3be095ee07cff8be839f5",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer.py": "dfc20c687184d2e5f987e2c46773753b1a276449f0a4f349aa02ec76aebaae84",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_clearance.py": "27df2e9bdae0e7530a6643885df84bc1dd34bf1d9568fc40851dc9aa68a44fb9",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v2.py": "e19590509574923a34794934ea3b3435c589a2bb97128340fd76c5657b1ca81c",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/oracle_strategy_drawer_v3.py": "da101108a2ddb26944914d4a8566b8c5926385343ca3c70a113abe8d07ea4302",
+        "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/sim_env.py": "c47064ddd249b7d26bf7e7d8acb9253f5b21112bccde2527b584a85a154d875f",
+        "/home/jm/robot_sim/vla/probe_strategy_drawer_candidate.py": "413a014ab92d6e7b80ae5d99a923683347d3e0fcbdbb82eaa9141c930f578541",
+        "/home/jm/robot_sim/vla/strategy_replacement_io.py": "b61745060c1d44e60a678e98634828c2f206e8c96a73e914a282088f53c7a22b"
+      },
+      "note": "Current route revision; official pilots additionally validate exporter/replay."
+    }
+  },
+  "official_pilots_and_dataset_check": "pending; mandatory stages before training",
+  "gpu_training_started": false
+}

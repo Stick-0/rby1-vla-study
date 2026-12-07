@@ -1,0 +1,23 @@
+{
+  "task": "T6",
+  "instruction": "Turn on the stove.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 25,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 428,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 5.4,
+  "videos": {
+    "success": "T6_success_seed100000.mp4",
+    "failure": null
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 125,
+  "select_action_wall_seconds": 39.837292000000005
+}

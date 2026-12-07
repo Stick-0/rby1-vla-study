@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "suite": "14 unittest CPU tests including original upstream train/update on toy policy and pending-retirement recovery",
+  "command": "/home/jm/miniforge3/envs/lerobot-vla/bin/python -B vla/test_task_balanced_sampler.py",
+  "gpu_used": false,
+  "source_sha256": {
+    "/home/jm/robot_sim/vla/train_drawer_clearance_balanced.py": "7e4ffaadf3fa08c917842c405e1d46680e686a052c1784221e3170f4149b747d",
+    "/home/jm/robot_sim/vla/task_balanced_sampler.py": "675e176d91d54328084c4c21518d9fdd45ac79a431f0026fdf42243ccd610fd8",
+    "/home/jm/robot_sim/vla/test_task_balanced_sampler.py": "8b9edf6869963f5cf61ba8cd21b12ee1e8d4c6e6dceed5d8bac03b41c6e6bcfd"
+  },
+  "existing_v3_readonly_pool_validation": {
+    "schema": "task-balanced-frame-stream-v1",
+    "seed": 1000,
+    "rng": "numpy.PCG64(SeedSequence([seed, global_block_index]))",
+    "numpy_version": "1.26.0",
+    "task_block_size": 10,
+    "within_task": "uniform eligible frames with replacement",
+    "total_samples": 1600000,
+    "eligible_frame_counts": {
+      "0": 13145,
+      "1": 12715,
+      "2": 20830,
+      "3": 15900,
+      "4": 20300,
+      "5": 10700,
+      "6": 36921,
+      "7": 14123,
+      "8": 25352,
+      "9": 45655
+    },
+    "eligible_pool_sha256": "a9fa47f5cfd0888260e4cbdcf9d33f4f516886b87c0c6d311a875d05b71a700d",
+    "drop_n_first_frames": 0,
+    "drop_n_last_frames": 0,
+    "resume": "start at checkpoint completed_updates * batch_size; prefetch does not advance consumed cursor"
+  },
+  "new_collected_dataset_cpu_check": "pending until new dataset assembled; trainer --cpu-check implements actual balanced batch + processor check",
+  "test_count": 14,
+  "log": {
+    "path": "/tmp/drawer_clearance_balanced_cpu_tests.log",
+    "sha256": "db3e4fbea8992444773934436a52978df887559d203042d5b112940700e819fb"
+  }
+}

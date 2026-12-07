@@ -1,0 +1,23 @@
+{
+  "task": "T5",
+  "instruction": "Open the microwave.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/100000/pretrained_model",
+  "episodes": 25,
+  "successes": 23,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 812,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 53.6,
+  "videos": {
+    "success": "T5_success_seed100000.mp4",
+    "failure": "T5_failure_seed100010.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 241,
+  "select_action_wall_seconds": 77.19121100000001
+}

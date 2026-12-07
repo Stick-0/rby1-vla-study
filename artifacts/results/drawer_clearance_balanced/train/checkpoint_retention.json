@@ -1,0 +1,195 @@
+{
+  "policy": "retain latest complete checkpoint only",
+  "retired": [
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/005000",
+      "completed_steps": 5000,
+      "model_sha256": "624095d0cd3e8103c8d469f42187efab2a7a0c1d7fcb449e1d8f2b82691bf5ed",
+      "checkpoint_manifest_sha256": "6d5d145a4d782f5ac01e15718587129183fa20a3f2ac4a5d3f5fff53a2f1ddb1",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/010000",
+      "status": "retired",
+      "replacement_model_sha256": "de16cce85aecb07c17b24e22349525494adfdc1bf42c333208830b40fa112fb6",
+      "replacement_manifest_sha256": "413306692b928a3e5789e9eb79b37f9707b36cc5fe407b66013d065443e11204"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/010000",
+      "completed_steps": 10000,
+      "model_sha256": "de16cce85aecb07c17b24e22349525494adfdc1bf42c333208830b40fa112fb6",
+      "checkpoint_manifest_sha256": "413306692b928a3e5789e9eb79b37f9707b36cc5fe407b66013d065443e11204",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/015000",
+      "status": "retired",
+      "replacement_model_sha256": "2663effc6e4566571e252c32a5576a347e109220a737e602e57f680da097d9c3",
+      "replacement_manifest_sha256": "25856eec77388a3f7ef3d63f2c78618e6ccdb883955d68db12d5964c119dccbd"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/015000",
+      "completed_steps": 15000,
+      "model_sha256": "2663effc6e4566571e252c32a5576a347e109220a737e602e57f680da097d9c3",
+      "checkpoint_manifest_sha256": "25856eec77388a3f7ef3d63f2c78618e6ccdb883955d68db12d5964c119dccbd",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/020000",
+      "status": "retired",
+      "replacement_model_sha256": "b17ecb84be108650ce6e468939d8730a3c053ae898cbe58b5ce5d9242b46c59a",
+      "replacement_manifest_sha256": "2ec4e7a1fecc29889ec46ec0a009061d6193307bbcf7787ea5aac78ed28d3b46"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/020000",
+      "completed_steps": 20000,
+      "model_sha256": "b17ecb84be108650ce6e468939d8730a3c053ae898cbe58b5ce5d9242b46c59a",
+      "checkpoint_manifest_sha256": "2ec4e7a1fecc29889ec46ec0a009061d6193307bbcf7787ea5aac78ed28d3b46",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/025000",
+      "status": "retired",
+      "replacement_model_sha256": "4691f3ea4ff581e00b766421d5431538f961174512017ae2c5db84ca408cd807",
+      "replacement_manifest_sha256": "75bf49b902a6b84e07d7703da59a83be37bffab519e074f898024bc8f14294c5"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/025000",
+      "completed_steps": 25000,
+      "model_sha256": "4691f3ea4ff581e00b766421d5431538f961174512017ae2c5db84ca408cd807",
+      "checkpoint_manifest_sha256": "75bf49b902a6b84e07d7703da59a83be37bffab519e074f898024bc8f14294c5",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/030000",
+      "status": "retired",
+      "replacement_model_sha256": "e97767a486a03347250362fd57641e81db4eadb5b426c2349002d73873ef2810",
+      "replacement_manifest_sha256": "053ec188090edc71e96c2ceac86770f17d84950bb45b186eb2bc2b0e0cc28273"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/030000",
+      "completed_steps": 30000,
+      "model_sha256": "e97767a486a03347250362fd57641e81db4eadb5b426c2349002d73873ef2810",
+      "checkpoint_manifest_sha256": "053ec188090edc71e96c2ceac86770f17d84950bb45b186eb2bc2b0e0cc28273",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/035000",
+      "status": "retired",
+      "replacement_model_sha256": "d3f38c1a907a077147573e3f7f437d0e29bac8b5cc12fbacc088cfc1879ea102",
+      "replacement_manifest_sha256": "264a7cb5e43c2971e09cef6b64d51104c5a3d63286df2ceac558e2db8df59c83"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/035000",
+      "completed_steps": 35000,
+      "model_sha256": "d3f38c1a907a077147573e3f7f437d0e29bac8b5cc12fbacc088cfc1879ea102",
+      "checkpoint_manifest_sha256": "264a7cb5e43c2971e09cef6b64d51104c5a3d63286df2ceac558e2db8df59c83",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/040000",
+      "status": "retired",
+      "replacement_model_sha256": "ec30ce979439456e34e3867d32c9c73707a5bc67d88ccb31adfb88e91f3083ac",
+      "replacement_manifest_sha256": "77135d441d3c03c4d38bd1434a97a97368376d07a910194aabe94d25ba4f3826"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/040000",
+      "completed_steps": 40000,
+      "model_sha256": "ec30ce979439456e34e3867d32c9c73707a5bc67d88ccb31adfb88e91f3083ac",
+      "checkpoint_manifest_sha256": "77135d441d3c03c4d38bd1434a97a97368376d07a910194aabe94d25ba4f3826",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/045000",
+      "status": "retired",
+      "replacement_model_sha256": "a61cc23493f2d5cba4eef9ef4ed948a4fdafc3579ba25dc844cd65a8a33304f0",
+      "replacement_manifest_sha256": "fd4d6a86431becc57b78f1e040ece3030c32172ed9644463378dd50c164bdb69"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/045000",
+      "completed_steps": 45000,
+      "model_sha256": "a61cc23493f2d5cba4eef9ef4ed948a4fdafc3579ba25dc844cd65a8a33304f0",
+      "checkpoint_manifest_sha256": "fd4d6a86431becc57b78f1e040ece3030c32172ed9644463378dd50c164bdb69",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/050000",
+      "status": "retired",
+      "replacement_model_sha256": "a3647729cd1f682986671288d63ab4a9b33d8bb0b19ebe23e4e05f7277f0cb98",
+      "replacement_manifest_sha256": "0a6265ec9f6b0588a49aa0116e88236f209d74bad458240b4b7f6416e8e4403d"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/050000",
+      "completed_steps": 50000,
+      "model_sha256": "a3647729cd1f682986671288d63ab4a9b33d8bb0b19ebe23e4e05f7277f0cb98",
+      "checkpoint_manifest_sha256": "0a6265ec9f6b0588a49aa0116e88236f209d74bad458240b4b7f6416e8e4403d",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/055000",
+      "status": "retired",
+      "replacement_model_sha256": "0cfa0ffd0ad5954747f63a31ffa6382229dade341a0a826e5a79862d1458f9b8",
+      "replacement_manifest_sha256": "b829e497085fc771097ec596c0d4c29429ce2b07e0ceab6e43e18c6119710020"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/055000",
+      "completed_steps": 55000,
+      "model_sha256": "0cfa0ffd0ad5954747f63a31ffa6382229dade341a0a826e5a79862d1458f9b8",
+      "checkpoint_manifest_sha256": "b829e497085fc771097ec596c0d4c29429ce2b07e0ceab6e43e18c6119710020",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/060000",
+      "status": "retired",
+      "replacement_model_sha256": "6b4cab98268c8def18e143bcd9cff7f45ef85f7f80255f9a92eda1301a5ab03b",
+      "replacement_manifest_sha256": "135dff6b826e62317646cf7644b4eb6b8a9f8faa758d8dc660eb68e5226eb972"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/060000",
+      "completed_steps": 60000,
+      "model_sha256": "6b4cab98268c8def18e143bcd9cff7f45ef85f7f80255f9a92eda1301a5ab03b",
+      "checkpoint_manifest_sha256": "135dff6b826e62317646cf7644b4eb6b8a9f8faa758d8dc660eb68e5226eb972",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/065000",
+      "status": "retired",
+      "replacement_model_sha256": "ed661e18ed14e102528d0fcc47045ed9cb2a12b853256b3c1fff4def5947521b",
+      "replacement_manifest_sha256": "1548ac63411124284c2f32e0c3570e9a80969ef3e807bf6a2a18df5b18efa005"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/065000",
+      "completed_steps": 65000,
+      "model_sha256": "ed661e18ed14e102528d0fcc47045ed9cb2a12b853256b3c1fff4def5947521b",
+      "checkpoint_manifest_sha256": "1548ac63411124284c2f32e0c3570e9a80969ef3e807bf6a2a18df5b18efa005",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/070000",
+      "status": "retired",
+      "replacement_model_sha256": "237db6f143ee855c14b97f90569e7fcb2c49beac5b2b6b5533dd1b7ebcee2dcc",
+      "replacement_manifest_sha256": "ac155f40857752174a2dd7b3f6500536113f6c6545437ed9dcc55a7b869158da"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/070000",
+      "completed_steps": 70000,
+      "model_sha256": "237db6f143ee855c14b97f90569e7fcb2c49beac5b2b6b5533dd1b7ebcee2dcc",
+      "checkpoint_manifest_sha256": "ac155f40857752174a2dd7b3f6500536113f6c6545437ed9dcc55a7b869158da",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/075000",
+      "status": "retired",
+      "replacement_model_sha256": "b34bf8fefd9b00bedb598f50c4d458d977b75a6beaea6035a24a7e444a6685a3",
+      "replacement_manifest_sha256": "5bee6bb28bc633ed7dbc33b39c73ae4024a30533ba47aea3d0b39de9f89dfb7e"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/075000",
+      "completed_steps": 75000,
+      "model_sha256": "b34bf8fefd9b00bedb598f50c4d458d977b75a6beaea6035a24a7e444a6685a3",
+      "checkpoint_manifest_sha256": "5bee6bb28bc633ed7dbc33b39c73ae4024a30533ba47aea3d0b39de9f89dfb7e",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/080000",
+      "status": "retired",
+      "replacement_model_sha256": "fcb8fcfb76a2e7b5fb0e82966f91ef090ff011299e6575944880f7b6f01fd6f2",
+      "replacement_manifest_sha256": "b7879e2344ded0804ba8a437fd4000c0ab7f9ab71c9e39d55e8dc85037a84a3a"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/080000",
+      "completed_steps": 80000,
+      "model_sha256": "fcb8fcfb76a2e7b5fb0e82966f91ef090ff011299e6575944880f7b6f01fd6f2",
+      "checkpoint_manifest_sha256": "b7879e2344ded0804ba8a437fd4000c0ab7f9ab71c9e39d55e8dc85037a84a3a",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/085000",
+      "status": "retired",
+      "replacement_model_sha256": "4e6271815ee864f4fef737b3e5561dae36b6c026035c2900ff0d4df12c778d43",
+      "replacement_manifest_sha256": "14370c31a5ff7ac716719be1d489307c87af73357ad8d60185d8ef75e7242655"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/085000",
+      "completed_steps": 85000,
+      "model_sha256": "4e6271815ee864f4fef737b3e5561dae36b6c026035c2900ff0d4df12c778d43",
+      "checkpoint_manifest_sha256": "14370c31a5ff7ac716719be1d489307c87af73357ad8d60185d8ef75e7242655",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/090000",
+      "status": "retired",
+      "replacement_model_sha256": "6843943cc0b29b36474accca4c87861a6cd4db495485d223a45b8d199e6392cc",
+      "replacement_manifest_sha256": "053899be0c037ca2ff3778823587194094fb1a343d2d1c8637d930b4617ea5c9"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/090000",
+      "completed_steps": 90000,
+      "model_sha256": "6843943cc0b29b36474accca4c87861a6cd4db495485d223a45b8d199e6392cc",
+      "checkpoint_manifest_sha256": "053899be0c037ca2ff3778823587194094fb1a343d2d1c8637d930b4617ea5c9",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/095000",
+      "status": "retired",
+      "replacement_model_sha256": "fc765f230a173694fdbdca723d963b087483fa21b7652db56d4a506db60fc625",
+      "replacement_manifest_sha256": "9a41e0ac28af77484fc18580cc853353382ba53bba5b15320b0870103f77b725"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/095000",
+      "completed_steps": 95000,
+      "model_sha256": "fc765f230a173694fdbdca723d963b087483fa21b7652db56d4a506db60fc625",
+      "checkpoint_manifest_sha256": "9a41e0ac28af77484fc18580cc853353382ba53bba5b15320b0870103f77b725",
+      "replacement": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/100000",
+      "status": "retired",
+      "replacement_model_sha256": "60b257d9c083793c8bf89e326c88c9659a4419b605e0d38d8bd985bc2d9a4055",
+      "replacement_manifest_sha256": "78c50f3ec8220fd04f8e487971f76fb178f1c48c22d05e473bd1890c57a4fc48"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+test_callback_accepts_both_actor_orders (__main__.ContactClassificationTests.test_callback_accepts_both_actor_orders) ... ok
+test_callback_decode_error_rejects_instead_of_silent_pass (__main__.ContactClassificationTests.test_callback_decode_error_rejects_instead_of_silent_pass) ... ok
+test_fixed_cabinet_and_other_drawer_are_monitored (__main__.ContactClassificationTests.test_fixed_cabinet_and_other_drawer_are_monitored) ... ok
+test_hook_release_is_only_allowed_within_measured_corridor (__main__.ContactClassificationTests.test_hook_release_is_only_allowed_within_measured_corridor) ... ok
+test_hook_release_missing_measured_start_fails_closed (__main__.ContactClassificationTests.test_hook_release_missing_measured_start_fails_closed) ... ok
+test_initial_approach_and_post_pull_contacts_cannot_escape_gate (__main__.ContactClassificationTests.test_initial_approach_and_post_pull_contacts_cannot_escape_gate) ... ok
+test_later_clean_frames_cannot_clear_prior_collision (__main__.ContactClassificationTests.test_later_clean_frames_cannot_clear_prior_collision) ... ok
+test_method_not_accepted_until_finished_and_observed (__main__.ContactClassificationTests.test_method_not_accepted_until_finished_and_observed) ... ok
+test_mixed_intended_and_palm_contact_rejects (__main__.ContactClassificationTests.test_mixed_intended_and_palm_contact_rejects) ... ok
+test_nonfinite_contact_data_rejects (__main__.ContactClassificationTests.test_nonfinite_contact_data_rejects) ... ok
+test_only_precise_hook_identity_and_phase_allowed (__main__.ContactClassificationTests.test_only_precise_hook_identity_and_phase_allowed) ... ok
+test_same_finger_on_wrong_collider_rejected (__main__.ContactClassificationTests.test_same_finger_on_wrong_collider_rejected) ... ok
+test_zero_impulse_and_other_fixture_do_not_count_as_cabinet_hit (__main__.ContactClassificationTests.test_zero_impulse_and_other_fixture_do_not_count_as_cabinet_hit) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.010s
+
+OK

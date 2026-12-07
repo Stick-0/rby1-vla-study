@@ -1,0 +1,144 @@
+{
+  "status": "complete",
+  "stage": "complete",
+  "updated_at": "2026-12-06T21:11:34+09:00",
+  "supervisor_pid": 3584643,
+  "supervisor_identity": {
+    "pid": 3584643,
+    "pgrp": 3584643,
+    "session": 3584643,
+    "start_ticks": 33754445
+  },
+  "parent_run": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205",
+  "training": {
+    "status": "complete",
+    "step": 25000,
+    "last_checkpoint": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/025000",
+    "steps": 25000,
+    "attempt": 0,
+    "training_mode": "official",
+    "updated_at": "2026-12-06T14:19:58.884296+09:00",
+    "task_sampling": {
+      "schema": "task-balanced-frame-stream-v1",
+      "sampler": {
+        "schema": "task-balanced-frame-stream-v1",
+        "seed": 1000,
+        "rng": "numpy.PCG64(SeedSequence([seed, global_block_index]))",
+        "numpy_version": "1.26.0",
+        "task_block_size": 10,
+        "within_task": "uniform eligible frames with replacement",
+        "total_samples": 400000,
+        "eligible_frame_counts": {
+          "0": 13145,
+          "1": 12715,
+          "2": 20830,
+          "3": 22400,
+          "4": 20300,
+          "5": 10700,
+          "6": 41327,
+          "7": 14123,
+          "8": 25352,
+          "9": 45655
+        },
+        "eligible_pool_sha256": "f04f890f3e96efa16fc3b316b207ecc80cc082fe152ae3725356ea822ffa60bc",
+        "drop_n_first_frames": 0,
+        "drop_n_last_frames": 0,
+        "resume": "start at checkpoint completed_updates * batch_size; prefetch does not advance consumed cursor"
+      },
+      "batch_size": 16,
+      "consumed_samples": 400000,
+      "task_sample_counts": [
+        40000,
+        40000,
+        40000,
+        40000,
+        40000,
+        40000,
+        40000,
+        40000,
+        40000,
+        40000
+      ],
+      "actual_index_chain_sha256": "e778abacd5781e528780cf3ff5cc73e688fbaf7ddecd5f466dadb4e6c765e362"
+    },
+    "finished_at": "2026-12-06T14:19:58.882989+09:00",
+    "elapsed_seconds": 5471.718449275009,
+    "max_torch_reserved_gib": 6.119140625
+  },
+  "evaluation": {
+    "tasks": {
+      "T1": {
+        "evaluated": 25,
+        "successes": 14,
+        "target": 25
+      },
+      "T2": {
+        "evaluated": 25,
+        "successes": 16,
+        "target": 25
+      },
+      "T3": {
+        "evaluated": 25,
+        "successes": 15,
+        "target": 25
+      },
+      "T4": {
+        "evaluated": 25,
+        "successes": 7,
+        "target": 25
+      },
+      "T5": {
+        "evaluated": 25,
+        "successes": 15,
+        "target": 25
+      },
+      "T6": {
+        "evaluated": 25,
+        "successes": 25,
+        "target": 25
+      },
+      "T7": {
+        "evaluated": 25,
+        "successes": 8,
+        "target": 25
+      },
+      "T8": {
+        "evaluated": 25,
+        "successes": 19,
+        "target": 25
+      },
+      "T9": {
+        "evaluated": 25,
+        "successes": 7,
+        "target": 25
+      },
+      "T10": {
+        "evaluated": 25,
+        "successes": 12,
+        "target": 25
+      }
+    },
+    "evaluated": 250,
+    "successes": 138,
+    "target": 250
+  },
+  "completed_stages": [
+    "reference100k_verified",
+    "prepare_dataset",
+    "cpu_dataset_check",
+    "training",
+    "eval_T1",
+    "eval_T2",
+    "eval_T3",
+    "eval_T4",
+    "eval_T5",
+    "eval_T6",
+    "eval_T7",
+    "eval_T8",
+    "eval_T9",
+    "eval_T10",
+    "analysis"
+  ],
+  "finished_at": "2026-12-06T21:11:34+09:00",
+  "report": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/report.html"
+}

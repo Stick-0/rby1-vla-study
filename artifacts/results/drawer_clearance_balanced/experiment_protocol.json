@@ -1,0 +1,119 @@
+{
+  "schema": "drawer-clearance-balanced-experiment-v1",
+  "created_at": "2026-12-05T12:07:55.723207+00:00",
+  "request": "T4/T7 unintended drawer collisions removed by recollection, longer training, evenly sampled tasks, then evaluation",
+  "parent_run": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204",
+  "dataset": {
+    "episodes_per_task": 50,
+    "total_episodes": 500,
+    "replacement_tasks": [
+      "T4",
+      "T7"
+    ],
+    "replacement_episodes": 100,
+    "retained_episodes": 400,
+    "retained_source": "exact completed strategy v3 provenance, including v3 T3 and T10",
+    "pilot_successes_per_task": 3,
+    "pilot_seeds": [
+      9000,
+      9014
+    ],
+    "training_attempt_seeds": [
+      0,
+      149
+    ],
+    "pilots_excluded_from_training": true,
+    "acceptance": "original recorded success and final predicate; original method gates; no self-contact; zero unintended robot/cabinet contact throughout episode; original horizon unchanged",
+    "no_intended_handle_contact_removal": true,
+    "contact_instrumentation": "all robot links versus all cabinet actors and exact colliders; only r2 on handle bar permitted while pulling and bounded vertical extraction",
+    "source_data_preserved": true
+  },
+  "oracle_changes": {
+    "approach": "high front staging and straight vertical insertion into handle opening",
+    "withdrawal": "measured bounded vertical hook release then clearance route; T7 lower forward/lateral exit avoids head",
+    "T7_bowl": "retain near-rim grasp and original rest x/y; commanded release height 55mm above rest; open gripper while rising to avoid front-wall finger sweep",
+    "physics_camera_controller_success_horizons": "unchanged",
+    "robot_cabinet_contact_limit": "zero unintended positive-impulse events; intentional handle extraction allowed only in first20mm rise, <=3mm xy drift, open gripper, <=10deg finger axis, <=0.20Ns"
+  },
+  "training": {
+    "steps": 100000,
+    "previous_steps": 25000,
+    "batch_size": 16,
+    "seed": 1000,
+    "model": "baseline absolute-action SmolVLA from pinned public base",
+    "initialization": "fresh public base, not finetuning prior local run",
+    "input": "original three RGB cameras,16D robot state,task text",
+    "output": "50 x16 absolute joint targets",
+    "sampling": "one random eligible frame per task per shuffled block of10; uniform within each task with replacement",
+    "total_consumed_samples": 1600000,
+    "consumed_samples_per_task": 160000,
+    "task_fraction": 0.1,
+    "warmup_steps": 1000,
+    "cosine_decay_steps": 100000,
+    "normalization": "standard global statistics recomputed on composed dataset",
+    "model_forward_loss_optimizer": "unchanged",
+    "save_every_steps": 5000,
+    "checkpoint_retention": "keep latest fully verified checkpoint only within this new run",
+    "resume": "original optimizer scheduler RNG plus exact consumed frame cursor; prefetch cannot advance consumed state",
+    "max_allocated_gpu_gib": 7
+  },
+  "evaluation": {
+    "tasks": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9",
+      "T10"
+    ],
+    "episodes_per_task": 25,
+    "total_episodes": 250,
+    "seeds": [
+      100000,
+      100001,
+      100002,
+      100003,
+      100004,
+      100005,
+      100006,
+      100007,
+      100008,
+      100009,
+      100010,
+      100011,
+      100012,
+      100013,
+      100014,
+      100015,
+      100016,
+      100017,
+      100018,
+      100019,
+      100020,
+      100021,
+      100022,
+      100023,
+      100024
+    ],
+    "n_action_steps": 50,
+    "chunk_size": 50,
+    "horizons": "original course eval_horizons.json unchanged",
+    "paired_comparison": "strategy v3 same250 task-seed pairs; original baseline secondary"
+  },
+  "analysis": {
+    "report": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/analysis/report.html",
+    "causal_limit": "T4/T7 trajectories, training duration, and task sampling change together; this experiment cannot identify each isolated contribution"
+  },
+  "operational": {
+    "restart": "/home/jm/robot_sim/vla/resume_drawer_clearance_balanced.sh",
+    "disk_free_gib_at_prepare": 19.31,
+    "old_data_and_models_deleted": false,
+    "regenerable_pip_cache_purged_bytes_approx": 12265500000,
+    "max_compute_gpu_gib": 16,
+    "git_publication": false
+  }
+}

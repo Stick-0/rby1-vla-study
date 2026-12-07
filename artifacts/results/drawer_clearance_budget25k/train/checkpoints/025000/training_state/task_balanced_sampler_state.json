@@ -1,0 +1,43 @@
+{
+  "schema": "task-balanced-frame-stream-v1",
+  "sampler": {
+    "schema": "task-balanced-frame-stream-v1",
+    "seed": 1000,
+    "rng": "numpy.PCG64(SeedSequence([seed, global_block_index]))",
+    "numpy_version": "1.26.0",
+    "task_block_size": 10,
+    "within_task": "uniform eligible frames with replacement",
+    "total_samples": 400000,
+    "eligible_frame_counts": {
+      "0": 13145,
+      "1": 12715,
+      "2": 20830,
+      "3": 22400,
+      "4": 20300,
+      "5": 10700,
+      "6": 41327,
+      "7": 14123,
+      "8": 25352,
+      "9": 45655
+    },
+    "eligible_pool_sha256": "f04f890f3e96efa16fc3b316b207ecc80cc082fe152ae3725356ea822ffa60bc",
+    "drop_n_first_frames": 0,
+    "drop_n_last_frames": 0,
+    "resume": "start at checkpoint completed_updates * batch_size; prefetch does not advance consumed cursor"
+  },
+  "batch_size": 16,
+  "consumed_samples": 400000,
+  "task_sample_counts": [
+    40000,
+    40000,
+    40000,
+    40000,
+    40000,
+    40000,
+    40000,
+    40000,
+    40000,
+    40000
+  ],
+  "actual_index_chain_sha256": "e778abacd5781e528780cf3ff5cc73e688fbaf7ddecd5f466dadb4e6c765e362"
+}

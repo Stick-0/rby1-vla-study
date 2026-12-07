@@ -1,0 +1,3331 @@
+{
+  "schema": "training-budget-interpretation-v1",
+  "status": "complete",
+  "created_at": "2026-12-06T21:11:28.957495+09:00",
+  "run": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206",
+  "reference": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205",
+  "combined": {
+    "episodes": 250,
+    "baseline_successes": 213,
+    "candidate_successes": 138,
+    "baseline_rate": 0.852,
+    "candidate_rate": 0.552,
+    "difference_pp": -30.0,
+    "failure_to_success": 8,
+    "success_to_failure": 83,
+    "mcnemar_exact_two_sided_p": 7.57684143871343e-17
+  },
+  "paired_outcomes": {
+    "both_success": 130,
+    "100k_only_success": 83,
+    "25k_only_success": 8,
+    "both_failure": 29
+  },
+  "tasks": {
+    "T1": {
+      "outcomes": {
+        "both_success": 14,
+        "100k_only_success": 8,
+        "25k_only_success": 0,
+        "both_failure": 3
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 22,
+        "candidate_successes": 14,
+        "baseline_rate": 0.88,
+        "candidate_rate": 0.56,
+        "difference_pp": -32.0,
+        "failure_to_success": 0,
+        "success_to_failure": 8,
+        "mcnemar_exact_two_sided_p": 0.0078125
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100001,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.017 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100002,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.018 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100003,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100004,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100004,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.105 m from the goal"
+          }
+        },
+        {
+          "seed": 100005,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100006,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100007,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.018 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100008,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100008,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.274 m from the goal"
+          }
+        },
+        {
+          "seed": 100009,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100009,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.511 m from the goal (fell off the table)"
+          }
+        },
+        {
+          "seed": 100010,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T1",
+            "seed": 100010,
+            "stage": "place",
+            "reason": "bowl: 0.097 m from the goal (needs < 0.065)"
+          },
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.017 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100012,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100013,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T1",
+            "seed": 100013,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.275 m from the goal"
+          },
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.015 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100014,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100015,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100015,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.011 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100016,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100017,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100018,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100019,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100020,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T1",
+            "seed": 100020,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.267 m from the goal"
+          },
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100020,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.016 m, pushed 0.03 m)"
+          }
+        },
+        {
+          "seed": 100021,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T1",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.015 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100022,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100023,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100024,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {
+          "place": 1,
+          "transport": 2
+        },
+        "control25k": {
+          "grasp": 8,
+          "transport": 3
+        }
+      }
+    },
+    "T2": {
+      "outcomes": {
+        "both_success": 16,
+        "100k_only_success": 7,
+        "25k_only_success": 0,
+        "both_failure": 2
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 23,
+        "candidate_successes": 16,
+        "baseline_rate": 0.92,
+        "candidate_rate": 0.64,
+        "difference_pp": -28.0,
+        "failure_to_success": 0,
+        "success_to_failure": 7,
+        "mcnemar_exact_two_sided_p": 0.015625
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100001,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T2",
+            "seed": 100001,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.256 m from the goal"
+          },
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m, pushed 0.03 m)"
+          }
+        },
+        {
+          "seed": 100002,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100003,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100004,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100005,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100006,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100007,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100007,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.255 m from the goal"
+          }
+        },
+        {
+          "seed": 100008,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100009,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100010,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.018 m, pushed 0.08 m)"
+          }
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100012,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100012,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.197 m from the goal"
+          }
+        },
+        {
+          "seed": 100013,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100014,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100015,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100016,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.021 m, pushed 0.12 m)"
+          }
+        },
+        {
+          "seed": 100017,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100018,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T2",
+            "seed": 100018,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.292 m from the goal"
+          },
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100018,
+            "stage": "timeout",
+            "reason": "bowl placed at the end; success did not latch in time"
+          }
+        },
+        {
+          "seed": 100019,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100020,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100021,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.025 m, pushed 0.10 m)"
+          }
+        },
+        {
+          "seed": 100022,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100023,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100024,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T2",
+            "seed": 100024,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m)"
+          }
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {
+          "transport": 2
+        },
+        "control25k": {
+          "grasp": 6,
+          "transport": 2,
+          "timeout": 1
+        }
+      }
+    },
+    "T3": {
+      "outcomes": {
+        "both_success": 15,
+        "100k_only_success": 8,
+        "25k_only_success": 0,
+        "both_failure": 2
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 23,
+        "candidate_successes": 15,
+        "baseline_rate": 0.92,
+        "candidate_rate": 0.6,
+        "difference_pp": -32.0,
+        "failure_to_success": 0,
+        "success_to_failure": 8,
+        "mcnemar_exact_two_sided_p": 0.0078125
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100001,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.004 m, pushed 0.11 m)"
+          }
+        },
+        {
+          "seed": 100002,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.11 m)"
+          }
+        },
+        {
+          "seed": 100003,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100004,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100005,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100006,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100007,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.004 m, pushed 0.11 m)"
+          }
+        },
+        {
+          "seed": 100008,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100009,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100010,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.07 m)"
+          }
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100012,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T3",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.11 m)"
+          },
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.005 m, pushed 0.12 m)"
+          }
+        },
+        {
+          "seed": 100013,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.12 m)"
+          }
+        },
+        {
+          "seed": 100014,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100015,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100016,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T3",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.006 m, pushed 0.12 m)"
+          },
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.003 m, pushed 0.11 m)"
+          }
+        },
+        {
+          "seed": 100017,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100018,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100018,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.007 m, pushed 0.14 m)"
+          }
+        },
+        {
+          "seed": 100019,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100020,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100021,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.008 m, pushed 0.13 m)"
+          }
+        },
+        {
+          "seed": 100022,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T3",
+            "seed": 100022,
+            "stage": "grasp",
+            "reason": "ketchup: never lifted (max lift 0.004 m, pushed 0.11 m)"
+          }
+        },
+        {
+          "seed": 100023,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100024,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {
+          "grasp": 2
+        },
+        "control25k": {
+          "grasp": 10
+        }
+      }
+    },
+    "T4": {
+      "outcomes": {
+        "both_success": 7,
+        "100k_only_success": 14,
+        "25k_only_success": 0,
+        "both_failure": 4
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 21,
+        "candidate_successes": 7,
+        "baseline_rate": 0.84,
+        "candidate_rate": 0.28,
+        "difference_pp": -56.0,
+        "failure_to_success": 0,
+        "success_to_failure": 14,
+        "mcnemar_exact_two_sided_p": 0.0001220703125
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100000,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.104 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100001,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100001,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.084 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100002,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100002,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.082 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100003,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100004,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100004,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.082 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100005,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100005,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.014 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100006,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100007,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100007,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.086 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100008,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T4",
+            "seed": 100008,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.035 (needs >= 0.115)"
+          },
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100008,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.102 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100009,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100010,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100010,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.066 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100011,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100011,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.074 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100012,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100012,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.114 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100013,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100013,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.096 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100014,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100015,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100015,
+            "stage": "timeout",
+            "reason": "StorageFurniture136_Drawer001_joint reached the goal; gripper not withdrawn / not latched"
+          }
+        },
+        {
+          "seed": 100016,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T4",
+            "seed": 100016,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.103 (needs >= 0.115)"
+          },
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100016,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.069 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100017,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T4",
+            "seed": 100017,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.090 (needs >= 0.115)"
+          },
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100017,
+            "stage": "timeout",
+            "reason": "StorageFurniture136_Drawer001_joint reached the goal; gripper not withdrawn / not latched"
+          }
+        },
+        {
+          "seed": 100018,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T4",
+            "seed": 100018,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.081 (needs >= 0.115)"
+          },
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100018,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.060 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100019,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100020,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100020,
+            "stage": "timeout",
+            "reason": "StorageFurniture136_Drawer001_joint reached the goal; gripper not withdrawn / not latched"
+          }
+        },
+        {
+          "seed": 100021,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100022,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100023,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100023,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.068 (needs >= 0.115)"
+          }
+        },
+        {
+          "seed": 100024,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T4",
+            "seed": 100024,
+            "stage": "place",
+            "reason": "StorageFurniture136_Drawer001_joint ends at 0.051 (needs >= 0.115)"
+          }
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {
+          "place": 4
+        },
+        "control25k": {
+          "place": 15,
+          "timeout": 3
+        }
+      }
+    },
+    "T5": {
+      "outcomes": {
+        "both_success": 14,
+        "100k_only_success": 9,
+        "25k_only_success": 1,
+        "both_failure": 1
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 23,
+        "candidate_successes": 15,
+        "baseline_rate": 0.92,
+        "candidate_rate": 0.6,
+        "difference_pp": -32.0,
+        "failure_to_success": 1,
+        "success_to_failure": 9,
+        "mcnemar_exact_two_sided_p": 0.021484375
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100001,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100001,
+            "stage": "place",
+            "reason": "microjoint ends at 0.866 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100002,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100003,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100003,
+            "stage": "place",
+            "reason": "microjoint ends at 0.125 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100004,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100004,
+            "stage": "place",
+            "reason": "microjoint ends at 0.335 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100005,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100006,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100006,
+            "stage": "place",
+            "reason": "microjoint ends at 0.757 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100007,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100008,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100008,
+            "stage": "place",
+            "reason": "microjoint ends at 0.757 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100009,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100010,
+          "outcome": "25k_only_success",
+          "reference100k_success": false,
+          "control25k_success": true,
+          "reference100k_failure": {
+            "task": "T5",
+            "seed": 100010,
+            "stage": "place",
+            "reason": "microjoint ends at 0.765 (needs >= 0.942)"
+          },
+          "control25k_failure": null
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T5",
+            "seed": 100011,
+            "stage": "place",
+            "reason": "microjoint ends at 0.885 (needs >= 0.942)"
+          },
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100011,
+            "stage": "place",
+            "reason": "microjoint ends at 0.773 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100012,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100013,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100014,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100015,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100015,
+            "stage": "place",
+            "reason": "microjoint ends at 0.884 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100016,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100017,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100018,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100019,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100020,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100020,
+            "stage": "place",
+            "reason": "microjoint ends at 0.807 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100021,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100022,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100023,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100023,
+            "stage": "place",
+            "reason": "microjoint ends at 0.018 (needs >= 0.942)"
+          }
+        },
+        {
+          "seed": 100024,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T5",
+            "seed": 100024,
+            "stage": "place",
+            "reason": "microjoint ends at 0.352 (needs >= 0.942)"
+          }
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {
+          "place": 2
+        },
+        "control25k": {
+          "place": 10
+        }
+      }
+    },
+    "T6": {
+      "outcomes": {
+        "both_success": 25,
+        "100k_only_success": 0,
+        "25k_only_success": 0,
+        "both_failure": 0
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 25,
+        "candidate_successes": 25,
+        "baseline_rate": 1.0,
+        "candidate_rate": 1.0,
+        "difference_pp": 0.0,
+        "failure_to_success": 0,
+        "success_to_failure": 0,
+        "mcnemar_exact_two_sided_p": 1.0
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100001,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100002,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100003,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100004,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100005,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100006,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100007,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100008,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100009,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100010,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100012,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100013,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100014,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100015,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100016,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100017,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100018,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100019,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100020,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100021,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100022,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100023,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100024,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {},
+        "control25k": {}
+      }
+    },
+    "T7": {
+      "outcomes": {
+        "both_success": 5,
+        "100k_only_success": 8,
+        "25k_only_success": 3,
+        "both_failure": 9
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 13,
+        "candidate_successes": 8,
+        "baseline_rate": 0.52,
+        "candidate_rate": 0.32,
+        "difference_pp": -20.0,
+        "failure_to_success": 3,
+        "success_to_failure": 8,
+        "mcnemar_exact_two_sided_p": 0.2265625
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "25k_only_success",
+          "reference100k_success": false,
+          "control25k_success": true,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m)"
+          },
+          "control25k_failure": null
+        },
+        {
+          "seed": 100001,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100002,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100002,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.350 m from the goal"
+          }
+        },
+        {
+          "seed": 100003,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100003,
+            "stage": "approach",
+            "reason": "bowl: never reached (TCP > 0.08 m, object untouched)"
+          }
+        },
+        {
+          "seed": 100004,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.019 m, pushed 0.06 m)"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m)"
+          }
+        },
+        {
+          "seed": 100005,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100005,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.015 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100006,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100007,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m, pushed 0.03 m)"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.03 m)"
+          }
+        },
+        {
+          "seed": 100008,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100008,
+            "stage": "timeout",
+            "reason": "bowl placed at the end; success did not latch in time"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100008,
+            "stage": "approach",
+            "reason": "bowl: never reached (TCP > 0.08 m, object untouched)"
+          }
+        },
+        {
+          "seed": 100009,
+          "outcome": "25k_only_success",
+          "reference100k_success": false,
+          "control25k_success": true,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100009,
+            "stage": "place",
+            "reason": "drawer: StorageFurniture136_Drawer001_joint ends at 0.039 (needs >= 0.069)"
+          },
+          "control25k_failure": null
+        },
+        {
+          "seed": 100010,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.03 m)"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100012,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100012,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.344 m from the goal"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100012,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.019 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100013,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100013,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m, pushed 0.03 m)"
+          }
+        },
+        {
+          "seed": 100014,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100015,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100015,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.343 m from the goal"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100015,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100016,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100016,
+            "stage": "approach",
+            "reason": "bowl: never reached (TCP > 0.08 m, object untouched)"
+          }
+        },
+        {
+          "seed": 100017,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100017,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.016 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100018,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100018,
+            "stage": "approach",
+            "reason": "bowl: never reached (TCP > 0.08 m, object untouched)"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100018,
+            "stage": "timeout",
+            "reason": "bowl placed at the end; success did not latch in time"
+          }
+        },
+        {
+          "seed": 100019,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100020,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100020,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.568 m from the goal (fell off the table)"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100020,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.016 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100021,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100021,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.129 m from the goal"
+          }
+        },
+        {
+          "seed": 100022,
+          "outcome": "25k_only_success",
+          "reference100k_success": false,
+          "control25k_success": true,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100022,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+          },
+          "control25k_failure": null
+        },
+        {
+          "seed": 100023,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T7",
+            "seed": 100023,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.013 m)"
+          },
+          "control25k_failure": {
+            "task": "T7",
+            "seed": 100023,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m)"
+          }
+        },
+        {
+          "seed": 100024,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {
+          "grasp": 6,
+          "timeout": 1,
+          "place": 1,
+          "transport": 3,
+          "approach": 1
+        },
+        "control25k": {
+          "transport": 2,
+          "approach": 3,
+          "grasp": 11,
+          "timeout": 1
+        }
+      }
+    },
+    "T8": {
+      "outcomes": {
+        "both_success": 19,
+        "100k_only_success": 6,
+        "25k_only_success": 0,
+        "both_failure": 0
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 25,
+        "candidate_successes": 19,
+        "baseline_rate": 1.0,
+        "candidate_rate": 0.76,
+        "difference_pp": -24.0,
+        "failure_to_success": 0,
+        "success_to_failure": 6,
+        "mcnemar_exact_two_sided_p": 0.03125
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100001,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100002,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T8",
+            "seed": 100002,
+            "stage": "timeout",
+            "reason": "middle_bowl placed; gripper not withdrawn"
+          }
+        },
+        {
+          "seed": 100003,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100004,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100005,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100006,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100007,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100008,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100009,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100010,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T8",
+            "seed": 100010,
+            "stage": "transport",
+            "reason": "middle_bowl: lifted but ends 0.320 m from the goal"
+          }
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100012,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100013,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100014,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100015,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100016,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100017,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100018,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100019,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T8",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.013 m)"
+          }
+        },
+        {
+          "seed": 100020,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T8",
+            "seed": 100020,
+            "stage": "timeout",
+            "reason": "middle_bowl placed at the end; success did not latch in time"
+          }
+        },
+        {
+          "seed": 100021,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T8",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.012 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100022,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100023,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100024,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T8",
+            "seed": 100024,
+            "stage": "grasp",
+            "reason": "middle_bowl: never lifted (max lift 0.013 m, pushed 0.04 m)"
+          }
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {},
+        "control25k": {
+          "timeout": 2,
+          "transport": 1,
+          "grasp": 3
+        }
+      }
+    },
+    "T9": {
+      "outcomes": {
+        "both_success": 3,
+        "100k_only_success": 12,
+        "25k_only_success": 4,
+        "both_failure": 6
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 15,
+        "candidate_successes": 7,
+        "baseline_rate": 0.6,
+        "candidate_rate": 0.28,
+        "difference_pp": -32.0,
+        "failure_to_success": 4,
+        "success_to_failure": 12,
+        "mcnemar_exact_two_sided_p": 0.076812744140625
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.015 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100001,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100001,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m, pushed 0.03 m)"
+          }
+        },
+        {
+          "seed": 100002,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.015 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100003,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100003,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.011 m)"
+          }
+        },
+        {
+          "seed": 100004,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100005,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100005,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.007 (needs <= 0.001)"
+          },
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100005,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.336 m from the goal"
+          }
+        },
+        {
+          "seed": 100006,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100006,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.308 m from the goal"
+          }
+        },
+        {
+          "seed": 100007,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100007,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.023 (needs <= 0.001)"
+          },
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100007,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.234 m from the goal"
+          }
+        },
+        {
+          "seed": 100008,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100008,
+            "stage": "place",
+            "reason": "bowl: 0.121 m from the goal (needs < 0.12)"
+          },
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100008,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.014 m, pushed 0.03 m)"
+          }
+        },
+        {
+          "seed": 100009,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100009,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.010 m)"
+          }
+        },
+        {
+          "seed": 100010,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100010,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.019 (needs <= 0.001)"
+          },
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100010,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.017 m, pushed 0.04 m)"
+          }
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100011,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.008 (needs <= 0.001)"
+          },
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100011,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.009 m)"
+          }
+        },
+        {
+          "seed": 100012,
+          "outcome": "25k_only_success",
+          "reference100k_success": false,
+          "control25k_success": true,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100012,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.013 (needs <= 0.001)"
+          },
+          "control25k_failure": null
+        },
+        {
+          "seed": 100013,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100013,
+            "stage": "transport",
+            "reason": "bowl: lifted but ends 0.288 m from the goal"
+          }
+        },
+        {
+          "seed": 100014,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100014,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.011 m)"
+          }
+        },
+        {
+          "seed": 100015,
+          "outcome": "25k_only_success",
+          "reference100k_success": false,
+          "control25k_success": true,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100015,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.009 (needs <= 0.001)"
+          },
+          "control25k_failure": null
+        },
+        {
+          "seed": 100016,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100016,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m, pushed 0.07 m)"
+          }
+        },
+        {
+          "seed": 100017,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100017,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.022 (needs <= 0.001)"
+          }
+        },
+        {
+          "seed": 100018,
+          "outcome": "25k_only_success",
+          "reference100k_success": false,
+          "control25k_success": true,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100018,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.115 (needs <= 0.001)"
+          },
+          "control25k_failure": null
+        },
+        {
+          "seed": 100019,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.016 m, pushed 0.05 m)"
+          }
+        },
+        {
+          "seed": 100020,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100021,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.012 m, pushed 0.03 m)"
+          }
+        },
+        {
+          "seed": 100022,
+          "outcome": "25k_only_success",
+          "reference100k_success": false,
+          "control25k_success": true,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100022,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.019 (needs <= 0.001)"
+          },
+          "control25k_failure": null
+        },
+        {
+          "seed": 100023,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T9",
+            "seed": 100023,
+            "stage": "place",
+            "reason": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.002 (needs <= 0.001)"
+          },
+          "control25k_failure": {
+            "task": "T9",
+            "seed": 100023,
+            "stage": "grasp",
+            "reason": "bowl: never lifted (max lift 0.011 m)"
+          }
+        },
+        {
+          "seed": 100024,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {
+          "place": 10
+        },
+        "control25k": {
+          "grasp": 13,
+          "transport": 4,
+          "place": 1
+        }
+      }
+    },
+    "T10": {
+      "outcomes": {
+        "both_success": 12,
+        "100k_only_success": 11,
+        "25k_only_success": 0,
+        "both_failure": 2
+      },
+      "paired": {
+        "episodes": 25,
+        "baseline_successes": 23,
+        "candidate_successes": 12,
+        "baseline_rate": 0.92,
+        "candidate_rate": 0.48,
+        "difference_pp": -44.0,
+        "failure_to_success": 0,
+        "success_to_failure": 11,
+        "mcnemar_exact_two_sided_p": 0.0009765625
+      },
+      "cases": [
+        {
+          "seed": 100000,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T10",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.007 m, pushed 0.06 m)"
+          },
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100000,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.007 m, pushed 0.08 m)"
+          }
+        },
+        {
+          "seed": 100001,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100002,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100002,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.010 m, pushed 0.10 m)"
+          }
+        },
+        {
+          "seed": 100003,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100003,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.009 m, pushed 0.09 m)"
+          }
+        },
+        {
+          "seed": 100004,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100004,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.012 m, pushed 0.06 m)"
+          }
+        },
+        {
+          "seed": 100005,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100006,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100006,
+            "stage": "transport",
+            "reason": "alphabet_soup: lifted but ends 0.248 m from the goal"
+          }
+        },
+        {
+          "seed": 100007,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100007,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.012 m, pushed 0.06 m)"
+          }
+        },
+        {
+          "seed": 100008,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100008,
+            "stage": "approach",
+            "reason": "alphabet_soup: never reached (TCP > 0.08 m, object untouched)"
+          }
+        },
+        {
+          "seed": 100009,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100010,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100011,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100012,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100013,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100014,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100014,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.009 m, pushed 0.08 m)"
+          }
+        },
+        {
+          "seed": 100015,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100016,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100017,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100017,
+            "stage": "grasp",
+            "reason": "alphabet_soup: never lifted (max lift 0.013 m, pushed 0.07 m)"
+          }
+        },
+        {
+          "seed": 100018,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100019,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100019,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.006 m, pushed 0.03 m)"
+          }
+        },
+        {
+          "seed": 100020,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100021,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100021,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.002 m)"
+          }
+        },
+        {
+          "seed": 100022,
+          "outcome": "100k_only_success",
+          "reference100k_success": true,
+          "control25k_success": false,
+          "reference100k_failure": null,
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100022,
+            "stage": "transport",
+            "reason": "tomato_sauce: lifted but ends 0.265 m from the goal"
+          }
+        },
+        {
+          "seed": 100023,
+          "outcome": "both_success",
+          "reference100k_success": true,
+          "control25k_success": true,
+          "reference100k_failure": null,
+          "control25k_failure": null
+        },
+        {
+          "seed": 100024,
+          "outcome": "both_failure",
+          "reference100k_success": false,
+          "control25k_success": false,
+          "reference100k_failure": {
+            "task": "T10",
+            "seed": 100024,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.003 m, pushed 0.05 m)"
+          },
+          "control25k_failure": {
+            "task": "T10",
+            "seed": 100024,
+            "stage": "grasp",
+            "reason": "tomato_sauce: never lifted (max lift 0.005 m, pushed 0.04 m)"
+          }
+        }
+      ],
+      "failure_stages": {
+        "reference100k": {
+          "grasp": 2
+        },
+        "control25k": {
+          "grasp": 10,
+          "transport": 2,
+          "approach": 1
+        }
+      }
+    }
+  },
+  "training": {
+    "update_counts": {
+      "25k": 25000,
+      "100k": 100000
+    },
+    "consumed_samples": {
+      "25k": 400000,
+      "100k": 1600000
+    },
+    "consumed_samples_per_task": {
+      "25k": 40000,
+      "100k": 160000
+    },
+    "sample_exposure_ratio": 4.0,
+    "learning_rate_at_step25000": {
+      "25k": 2.5e-06,
+      "100k": 8.572145558284418e-05,
+      "ratio100k_to25k": 34.28858223313767
+    },
+    "batch_loss_at_step25000": {
+      "25k": 0.0046126702800393105,
+      "100k": 0.00914526917040348
+    },
+    "last10_logged_batch_loss_mean": {
+      "25k": 0.0055246378760784864,
+      "100k": 0.003491870989091694
+    },
+    "loss_scope": "One current minibatch loss recorded approximately every100 updates; not validation loss or full-update average"
+  },
+  "anchor_coverage": {
+    "total_eligible_frames": 226547,
+    "unique25k": 174772,
+    "unique100k": 224224,
+    "tasks": {
+      "T1": {
+        "eligible_frames": 13145,
+        "unique25k": 12492,
+        "unique100k": 13145,
+        "fraction25k": 0.9503233168505135,
+        "fraction100k": 1.0
+      },
+      "T2": {
+        "eligible_frames": 12715,
+        "unique25k": 12165,
+        "unique100k": 12715,
+        "fraction25k": 0.9567440031458907,
+        "fraction100k": 1.0
+      },
+      "T3": {
+        "eligible_frames": 20830,
+        "unique25k": 17767,
+        "unique100k": 20818,
+        "fraction25k": 0.8529524723955832,
+        "fraction100k": 0.999423907825252
+      },
+      "T4": {
+        "eligible_frames": 22400,
+        "unique25k": 18620,
+        "unique100k": 22381,
+        "fraction25k": 0.83125,
+        "fraction100k": 0.9991517857142858
+      },
+      "T5": {
+        "eligible_frames": 20300,
+        "unique25k": 17573,
+        "unique100k": 20293,
+        "fraction25k": 0.8656650246305418,
+        "fraction100k": 0.9996551724137931
+      },
+      "T6": {
+        "eligible_frames": 10700,
+        "unique25k": 10440,
+        "unique100k": 10700,
+        "fraction25k": 0.9757009345794393,
+        "fraction100k": 1.0
+      },
+      "T7": {
+        "eligible_frames": 41327,
+        "unique25k": 25581,
+        "unique100k": 40480,
+        "fraction25k": 0.6189900065332591,
+        "fraction100k": 0.9795049241416024
+      },
+      "T8": {
+        "eligible_frames": 14123,
+        "unique25k": 13292,
+        "unique100k": 14123,
+        "fraction25k": 0.9411598102386178,
+        "fraction100k": 1.0
+      },
+      "T9": {
+        "eligible_frames": 25352,
+        "unique25k": 20163,
+        "unique100k": 25295,
+        "fraction25k": 0.7953218680971915,
+        "fraction100k": 0.9977516566740297
+      },
+      "T10": {
+        "eligible_frames": 45655,
+        "unique25k": 26679,
+        "unique100k": 44274,
+        "fraction25k": 0.5843609681305443,
+        "fraction100k": 0.9697513963421313
+      }
+    },
+    "eligible_pool_sha256": "f04f890f3e96efa16fc3b316b207ecc80cc082fe152ae3725356ea822ffa60bc",
+    "scope": "Distinct sampled anchor frame indices; not unique future50 action labels or complete visual-state coverage"
+  },
+  "initial_policy_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+  "statistics_sha256": "c3cfa560ac17ef873ec59ec81d9ab4fbd1ec6d68f0229890169b3bfba7359c43",
+  "sample_prefix_chain_sha256": "e778abacd5781e528780cf3ff5cc73e688fbaf7ddecd5f466dadb4e6c765e362",
+  "failure_stages": {
+    "reference100k": {
+      "place": 18,
+      "transport": 7,
+      "grasp": 10,
+      "timeout": 1,
+      "approach": 1
+    },
+    "control25k": {
+      "grasp": 61,
+      "transport": 14,
+      "timeout": 7,
+      "place": 26,
+      "approach": 4
+    }
+  },
+  "graph": "training_curves/training_25k_vs_100k.png",
+  "base_report_sha256": "d30f24cf5ce36ba7e22211a27ddae7604c73b5ab3107c9be3f47faee54eadfc1",
+  "sources_sha256": {
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/status.json": "618ef89b4a600390dc66b626d52917c7e38602ff39502854813bf16528a7e9b2",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/stages/analysis.json": "d26a529c707ae419db0f915e78fadea6272ba430c1617b3b118b8b444ae9340e",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/comparison.json": "f2bb0689c575d37dda24538f4e471bb8e98c440f7aede889163fdee5cc764753",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/analysis/comparison.json": "c28c409580a15b5654883b4ecd188b4d6defb275ee5df8a429dc19077ece5946",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/status.json": "1686ad3a4cc4530db296e9e72d2fbe1b4458497ca641788d62d1ac0867dff7a1",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/report.html": "d30f24cf5ce36ba7e22211a27ddae7604c73b5ab3107c9be3f47faee54eadfc1",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/dataset_manifest.json": "f5bba44931257527194bd9a7cca2e22034e8bbe399c3b742c3c1fd63c1f9a372",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/dataset_manifest.json": "2b64d635ac5071903b09f882c8c8127a88b6b5bcdc698526163eff77ea075b8c",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/025000/pretrained_model/drawer_budget25k_manifest.json": "83854b706de16471db7e0a539166d0ecaf2cc45a3fcddf47f527effcd500b6f0",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/025000/pretrained_model/train_config.json": "2972eeefc9b5b049a76d139cc3348df341be97ea6c6bb81fd7c10c093c12905c",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/training_status.json": "7fd208041e916c860f8f84aea94a6d2178ba1670e0a13efdea2f4eb50a69d38a",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/100000/pretrained_model/drawer_clearance_balanced_manifest.json": "78c50f3ec8220fd04f8e487971f76fb178f1c48c22d05e473bd1890c57a4fc48",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/100000/pretrained_model/train_config.json": "1d9092f2c582ca2a6c24922191ebe93339e7f6335c249f98e4be8ac18e1664dd",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/training_status.json": "b8d764a62f0f01eee3af32cfc1ddd8e22a7983b87afe4f8b7c0b2db655c5e037",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/sampling_prefix_check.json": "3830e4c35a7cca269ab5deba5d95748de7fab6c1ad85440bd2f369b71928f86c",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/training_curves/summary.json": "4b2642a3306b7e0e0b4f0a5b877fa11b046f64b1c38b6c770252a686ad024e43",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/metrics.jsonl": "6c1cecfff2679b5a0532f4c51e62318552723053b23f9f8c0bfb8334bd87e069",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/metrics.jsonl": "b33e4ea24fddbcd072d204faf25fbeeea08e049f58f0443d8b8365be0470de56",
+    "/home/jm/robot_sim/vla/task_balanced_sampler.py": "675e176d91d54328084c4c21518d9fdd45ac79a431f0026fdf42243ccd610fd8",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/training_curves/training_25k_vs_100k.png": "148b7be070f4fc7c5b2eada8dbbdb521ce8cb86753ba24f5bb4c46574972263a",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T1/validation.json": "9af2878a81fc20a74250a289415a4aba93994bade334b0d400a3df37961b4e3c",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T1/episodes.json": "16dc794ab5c8282af7c8ad67456f14f182ea49e90a72fd4a60ea07fddd0dbbc9",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T1/summary.json": "d8ad5d5e5da7fec577d78a12b861510d400e269e8a86eda5c0b658462b891038",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T1/evaluation_manifest.json": "d8831cb1e0efb9900a00e622be069c5fbb5ce514592b3181c6587215a820d183",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T1/validation.json": "6da581583cd943c134e545173b52b89dcab0e6af3352abdddb3e56930c3a0d69",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T1/episodes.json": "9cc834faa98f7108129e09631e9b434c00cbf4665739d21efa44f1cc2fc859a9",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T1/summary.json": "ae43e144194d8a0883e45741f9e100f6ab1dfec9b539663de932568131567fd1",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T1/evaluation_manifest.json": "cd7be99b9b8401f03fd65b0d19c8e99084c0f1edf43882d6519eda5f4998207b",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T2/validation.json": "59167d7edc964ad209f662b1d9e3279dc93b400354fbb81bee31addbca48aaf8",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T2/episodes.json": "4ae640fbcc885803b92549f9d08c32426e731cd46dc8f8a0232c3c83483fe39a",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T2/summary.json": "f7a5812a7d041371a2e30fb2d1a53471af935991c200240646d03e0f36bfc1d6",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T2/evaluation_manifest.json": "54e6097eff788a2ff5d0570c816fa8bebb90abb6ae2705bc1d179bb9886d3d8e",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T2/validation.json": "1adfb4bfe07b150a6b5595d317f49ff39512da9358ae381346b8892e8e33215a",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T2/episodes.json": "0a88350add25acaff5ad858cc6860fad10e1a6dcfa4366d546dca1522d4cbb59",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T2/summary.json": "b294b62c4210ab4edea41d3ed79a4cf6e9f6b371b1caf89ab3f7a83b8aa165fe",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T2/evaluation_manifest.json": "84f499730c20952151cd3e218be458314aaf79b34e157fa7619b49deaca2e20b",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T3/validation.json": "bd21e5bd38c640b48cd5a2dbbb1d7a8bb36d6d3ce983d136ae248452a6e47d17",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T3/episodes.json": "a502511a2ea011717ad0fc05c12e00e1b09d742159831ff5247235e4f3c79798",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T3/summary.json": "96e396c8b975e94a5ac8500db12ba0ff927977e935591fc3e73a309f507b36d0",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T3/evaluation_manifest.json": "071621be7675740aa76554ab2701ad07a109082c00cda2f76e8a5f7524870e83",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T3/validation.json": "79f57d2032212b78522762d2dc28f98bb3f47529ac13fc2255d71ef472f1237c",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T3/episodes.json": "a423d0e934b9e1b3e944d6a5f9e3c04a544b30d5b691d805d815109c83cc8ce0",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T3/summary.json": "ea79ee02d105a0963d7e9cc561fcead9a30778807c5c00fdb381f2007ca058ee",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T3/evaluation_manifest.json": "5c68f043038653718a05bdf0a623d48b5d1b885ba151b1e39df3c235dbb7acf7",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T4/validation.json": "e682e48d484abae7f6656f570ae35c6bff8c2aa6e11abac802b0464015b2342b",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T4/episodes.json": "6dabe755f8f79f6286c1632cde8792219eb9cef5c9d3ee4817f4c02b000d8458",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T4/summary.json": "19c0fb8089b8b0bde78edfb8ee2513d3c3aaf9734a007cdfa3b17a35d6cd9547",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T4/evaluation_manifest.json": "fe1b909387bb699fea79ebd92eda9002791950037c336fe6717ef79e2dad78fe",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T4/validation.json": "ca15f3947a68b7f11437556a40190fa9c8499c922ed7e2d9c77d36c8397bfb9b",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T4/episodes.json": "d41a7224440eb67343ca3caae4fb43e6368733ece4aa5b52dc124f439bd7d1af",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T4/summary.json": "2ebea0ee0956a5d264f0187f94f6e0c6e2ce6f64c76ba9d4bf7249e200aa429d",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T4/evaluation_manifest.json": "749cb4b4edf743a915aef63c5dde40b4917d035794431e60c2733ca8b61c289f",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T5/validation.json": "e5eab1d626aacf9844abb5b5c97bf5f5068e35063a1f5254af64631ce0952e8c",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T5/episodes.json": "1dae0d615a62911e19c978c9e943ceb98f3bf424b937866635bcf3c66242afc6",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T5/summary.json": "4a489c27c0422816bb2db60e85b56ffe776e44a671c25d32d48ae0a680206b33",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T5/evaluation_manifest.json": "0a3f24d7456fa01fe890b519552c762923d7fb03f44c8f54308c70a3076e0887",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T5/validation.json": "73108825ce48e38c90fc9c09d19a8daa0b56abe4a3899eb14d388cf7f7dd6e90",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T5/episodes.json": "2c583fc4aafa7db14b4c99a1d7080cead7b46d3b9a68b45394750eaaf30a285f",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T5/summary.json": "864a648ff4b289406186e812f7bfd93ba1cb088c7867959c925e97271d05198e",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T5/evaluation_manifest.json": "068bb7a5bf321f92b57d492c53cfff997322b68a7ca56784fd084a65dbe67b57",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T6/validation.json": "63b59bc74383c0c04924395d1588f9191a8722847c4246c2c89edfb04f19ead7",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T6/episodes.json": "622dccb8c83559df0750f0ea6d6be09bd2d8a5273396b660b3eb0a8df65fa2eb",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T6/summary.json": "cffde6cf4607386450a3f9d6804a2da3d5ceee2870c90897e6b47b4bac08d1eb",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T6/evaluation_manifest.json": "70007b07781e942518420d231c003ed73b6c49d2c6f7dce1b0b75e6c3897bc78",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T6/validation.json": "950a01ec6607675ff1269aedd61c493625d2eb62107ab6ef60898f80201b73ad",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T6/episodes.json": "059edef95bae6f92d955867da61a5e2f5d22261f472af14131e99be6a4df350f",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T6/summary.json": "5f4509a5c1157b9e44b908bb09a43448cbe6771b54c161ea7dc7344fdad85148",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T6/evaluation_manifest.json": "33bb56cff5289d0f5b3b02663309a1753199539f9a50733d0f4e3e59b9e5e022",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T7/validation.json": "607e6ef4ee2ee5f88a8c6f37cad5e3c1af546f846c20dbd904893829321d20d4",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T7/episodes.json": "6533feb935f38fa62d98db5a53bdc66c13ed44ea208474ae06cadb1da72e230f",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T7/summary.json": "368003459d254164b01935c43aefcc78019d5b487c3cf3a114ab760fe51100e0",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T7/evaluation_manifest.json": "b437bef141e0f3a04e9e067a93d51a98234749b84046fa9bc3a37e09f00fd141",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T7/validation.json": "68ab632b2a1b508ee9f57d081a32bdc0bc7a30baadc88c22f02c8dd4525f3bd8",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T7/episodes.json": "5eccc8608b0e512c90d97c6ddd47276373be5db79dcba0a8ca5e7f669c335d38",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T7/summary.json": "0e552a80348ac9e8d51ce91a2de2b21476329594807eeebea9a9dbf7c3d767ea",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T7/evaluation_manifest.json": "f468ace9042e52124e261bb9f4cb77dde34757fb563c0c6babc49b361cee4a81",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T8/validation.json": "27ad8e1e6909f5947602a9387d717fa6277d31a0d564960e6a914879037e2d5a",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T8/episodes.json": "4cf95f0a6bcb2e8ca1b2d23b3686ba8dbc5f3e9d98d78fe1324478249b6beb8c",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T8/summary.json": "f9a54c7fbb13243fccf12c99ff31cd1e70e382a055f18c08d8febc2c248fd6cc",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T8/evaluation_manifest.json": "713ec8d0aa184b7413e19aebb44413a53f7eccf86c37d66811534107687c047a",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T8/validation.json": "fe33baace160777cf152c7603f2291aa402458b3c9d90a892e7d894c6700d2c7",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T8/episodes.json": "020e1708cdfbfa4dab4f4effa8b51f1b1ca5ecc62df4d4234e0cee5aeb5afb7f",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T8/summary.json": "0c187f2b59d233c8cad0430bb8420756cf7cbc0134b9322496a903314df2be0f",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T8/evaluation_manifest.json": "019668b6165fb79c7a580b9b4ec7334683c4dba854995957570bb79572a34c8a",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T9/validation.json": "83766f1f6b111f00844494530d5cc79010a31f4402411d2817d342047dd56b20",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T9/episodes.json": "2c4cd5c7c74703817dd5feb1de59220a621d6c112a60b7318c5e849ba784a672",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T9/summary.json": "ec387af36a7fe3cf1d00e46889a06faa69a6b77ee09fb7d0909cc3aa17ba2146",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T9/evaluation_manifest.json": "e49a892ab676afb199c73f4d5ae66a8da6766ecfad8cc7dcda67e4dcd8c47cd4",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T9/validation.json": "27ca185feae5ff08545cf078a8e670b90273ccde29c57dd13fa99ea9495dafc1",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T9/episodes.json": "95c5c5321abb48a515524da76eb7336a82ec8700e528998a4b35a273adbf92e5",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T9/summary.json": "aa56ffcbf4a555949ec2ba0064c3c606e83852ad618a843d16edb77ee83086f3",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T9/evaluation_manifest.json": "0ee89b12c1b605de6a666859fde97d0228e078e77f33327e9b05fba86f422559",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T10/validation.json": "e29f9cd1517de5ad48741d2d71d5bd917db4cbd0bd31c6de063b6a05b6e70f35",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T10/episodes.json": "db436b78551a9c86937c900589252452b9b33270d7e428444559f4be36f34cae",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T10/summary.json": "12a41f15c498c216547c356a07e676e9a300ba0e3c5fe0b95e9576512e8f4358",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/eval/T10/evaluation_manifest.json": "558810795080f546260342f72d7618394bae420a6903b0ad820e1a58ae5fc642",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T10/validation.json": "c8983acf5e49f99d2bae8aa07ac17258e680069aa347d1341085d6dd90e3528b",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T10/episodes.json": "9f4bf06c02a3941a7929fa45ab3d724acade1c27b9398a9a30f6805f57af17f0",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T10/summary.json": "3c98d72c556ab71946e72f7a1ba67d93491c25ec1f82b50de1deb4d83481576b",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/eval/T10/evaluation_manifest.json": "1b18f5769959e771cad23be759bb66d4858d89a8b8ff35fbebfd04fee42d2f0c",
+    "/home/jm/robot_sim/vla/postprocess_training_budget.py": "8c10d2829deaf169f9977070f5b9233026b66f74cb342143d260748658f75baf",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/experiment_protocol.json": "84c42d43319dd006975cb5814a13d37cb350733ec19b238b0a26d1947de34d60"
+  },
+  "verification_scope": "Revalidated immutable JSON receipts, paired outcomes and full training metrics; reused prior NPZ validation without rereading all trajectories",
+  "facts": [
+    "500개 시연·226,547프레임·정규화 통계·초기 모델과 seed 1000·batch 16을 동일하게 고정했다.",
+    "처음 400,000개 실제 소비 표본 순서는 같고, 100k는 총 1,600,000개 표본을 소비했다. 이는 재추출을 포함한 4배의 표본 노출이다. 고유 데이터가 4배 늘었거나 정확히 4 epoch를 학습했다는 뜻은 아니다.",
+    "최종 태스크별 학습 표본 수는 25k 40,000개, 100k 160,000개다. 두 군 모두 태스크 균등 추출을 사용했다.",
+    "학습 업데이트 수와 cosine decay 기간이 함께 다르며, warmup 1,000은 같다.",
+    "손실은 약 100스텝마다 기록한 그 시점의 학습 minibatch 값이다. 마지막 10개 기록의 평균은 전체 update 평균·검증 손실·성공률이 아니다."
+  ],
+  "hypotheses": [
+    "동일한 데이터 분포에서 더 많은 표본을 반복 최적화한 결과, 관측에서 행동을 예측하는 정확도가 개선됐을 수 있다. 저장된 최종 결과만으로 정책 내부 표현이 어떻게 달라졌는지는 확인하지 못했다.",
+    "100k 설정이 더 오래 높은 학습률을 유지한 점도 최적화 경로를 바꿨을 수 있다. 추가 업데이트와 학습률 궤적의 복합 효과와 일치하는 설명이며, 각 요인의 효과 크기는 분리되지 않는다.",
+    "작은 행동 차이가 접촉·파지·운반에서 다음 관측을 바꾸고 누적되어 closed-loop 성공 차이로 확대될 수 있다. 실패 단계 통계는 차이가 나타나는 위치를 보여주지만, 관절 추종 오차나 특정 접촉 원인을 증명하지 않는다."
+  ],
+  "limits": [
+    "25k가 단순히 미수렴했다거나 100k가 일반적으로 최적이라고 확정할 수 없다. 같은 schedule의 25k/100k checkpoint 평가와 복수 학습 seed 비교가 없다.",
+    "단일 학습 seed, 공개 layout당 한 rollout이며, 이 seed들은 반복 진단에 쓰였다. 독립 holdout에 대한 일반화 증거가 아니다.",
+    "McNemar는 두 고정 모델의 동일 layout 짝 결과를 비교한다. 학습 seed 분산·물리/렌더링 비결정성·정책 잡음의 반복성을 평가하지 않으며 태스크별 다중비교 보정도 없다.",
+    "미니배치 학습 손실은 실제 성공률의 대용 지표가 아니다. 각 최종 시점의 배치·잡음·모델도 달라 손실값만으로 성능 원인을 분해할 수 없다.",
+    "기존 자동 분류는 T7/T9의 선행 서랍 실패를 그릇 파지 문제로 표현할 수 있다. grasp 라벨을 실제 물체 파지 실패의 확정 진단으로 해석하지 않는다."
+  ],
+  "proposed_discriminators": [
+    "같은 100k 학습률 schedule에서 25k와 100k checkpoint를 평가하면, schedule 형태를 고정한 추가 업데이트 효과를 더 직접 비교할 수 있다. 이번 실험에서는 중간 checkpoint를 보존하지 않아 이미 수행한 검증은 아니다.",
+    "복수 학습 seed와 가설 도출에 쓰지 않은 새 layout을 사전에 정해 평가하면, 학습 분산과 새 상황에서의 재현성을 분리해볼 수 있다."
+  ],
+  "report_with_interpretation_sha256": "94765b9fb33bf67caf3e231288cfb2b5908d4299b7220fb4b85d6ee2a82732e6"
+}

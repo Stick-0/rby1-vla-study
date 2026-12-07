@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-06T03:49:29.637173+00:00",
+  "training_running": true,
+  "completed_stages": [
+    "reference100k_verified",
+    "prepare_dataset",
+    "cpu_dataset_check"
+  ],
+  "verified_actual_metric_steps": [
+    1,
+    100
+  ],
+  "latest_recorded_step": 100,
+  "sample_order_matches100k": true,
+  "gpu_compute_mib": 6744,
+  "supervisor_pid": 3584643
+}

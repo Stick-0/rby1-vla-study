@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "scope": "CPU actual-stream helper check only; not final evaluation analysis",
+  "result": {
+    "total_eligible_frames": 226547,
+    "unique25k": 174772,
+    "unique100k": 224224,
+    "tasks": {
+      "T1": {
+        "eligible_frames": 13145,
+        "unique25k": 12492,
+        "unique100k": 13145,
+        "fraction25k": 0.9503233168505135,
+        "fraction100k": 1.0
+      },
+      "T2": {
+        "eligible_frames": 12715,
+        "unique25k": 12165,
+        "unique100k": 12715,
+        "fraction25k": 0.9567440031458907,
+        "fraction100k": 1.0
+      },
+      "T3": {
+        "eligible_frames": 20830,
+        "unique25k": 17767,
+        "unique100k": 20818,
+        "fraction25k": 0.8529524723955832,
+        "fraction100k": 0.999423907825252
+      },
+      "T4": {
+        "eligible_frames": 22400,
+        "unique25k": 18620,
+        "unique100k": 22381,
+        "fraction25k": 0.83125,
+        "fraction100k": 0.9991517857142858
+      },
+      "T5": {
+        "eligible_frames": 20300,
+        "unique25k": 17573,
+        "unique100k": 20293,
+        "fraction25k": 0.8656650246305418,
+        "fraction100k": 0.9996551724137931
+      },
+      "T6": {
+        "eligible_frames": 10700,
+        "unique25k": 10440,
+        "unique100k": 10700,
+        "fraction25k": 0.9757009345794393,
+        "fraction100k": 1.0
+      },
+      "T7": {
+        "eligible_frames": 41327,
+        "unique25k": 25581,
+        "unique100k": 40480,
+        "fraction25k": 0.6189900065332591,
+        "fraction100k": 0.9795049241416024
+      },
+      "T8": {
+        "eligible_frames": 14123,
+        "unique25k": 13292,
+        "unique100k": 14123,
+        "fraction25k": 0.9411598102386178,
+        "fraction100k": 1.0
+      },
+      "T9": {
+        "eligible_frames": 25352,
+        "unique25k": 20163,
+        "unique100k": 25295,
+        "fraction25k": 0.7953218680971915,
+        "fraction100k": 0.9977516566740297
+      },
+      "T10": {
+        "eligible_frames": 45655,
+        "unique25k": 26679,
+        "unique100k": 44274,
+        "fraction25k": 0.5843609681305443,
+        "fraction100k": 0.9697513963421313
+      }
+    },
+    "eligible_pool_sha256": "f04f890f3e96efa16fc3b316b207ecc80cc082fe152ae3725356ea822ffa60bc",
+    "scope": "Distinct sampled anchor frame indices; not unique future50 action labels or complete visual-state coverage"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "created_at": "2026-12-06T03:47:25.280582+00:00",
+  "test_count": 14,
+  "suites": {
+    "pipeline": {
+      "status": "PASS",
+      "tests": 8,
+      "command": [
+        "/home/jm/miniforge3/envs/lerobot-vla/bin/python",
+        "vla/test_drawer_budget25k.py"
+      ],
+      "returncode": 0,
+      "log": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/checks/pipeline_tests.log",
+      "log_sha256": "6ff8cb6673e52248481ba0fa0eca3657ce430b443dbc93e93c7a3e25938b7877",
+      "cpu_only": true
+    },
+    "training": {
+      "tests": 6,
+      "status": "PASS",
+      "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/checks/training_tests.log",
+      "sha256": "e31161b8c53debeaeeeb3832c4abce5902943067b2280c19d7674d513356ee84",
+      "command": "/home/jm/miniforge3/envs/lerobot-vla/bin/python -B vla/test_train_drawer_budget25k.py"
+    }
+  },
+  "source_sha256": {
+    "/home/jm/robot_sim/vla/analyze_drawer_budget25k.py": "0272ed13c39f6c6269d644d76865acebf36ab8144df2437aa5d2537969e22340",
+    "/home/jm/robot_sim/vla/prepare_drawer_budget25k.py": "d5e1f2e8b2de629b3935b7d0baa59da9a730022ddd59b9b8c37e19ed00c30333",
+    "/home/jm/robot_sim/vla/resume_drawer_budget25k.sh": "6f3bf7ad8cac110b21713b0c75662efaa6ac46acb777f5d310900658d9863561",
+    "/home/jm/robot_sim/vla/run_drawer_budget25k_pipeline.py": "4f62fe7d9fdec6ef449a2a8a389af8ffbc67f7629766d4ff82dc393b643c3500",
+    "/home/jm/robot_sim/vla/task_balanced_sampler.py": "675e176d91d54328084c4c21518d9fdd45ac79a431f0026fdf42243ccd610fd8",
+    "/home/jm/robot_sim/vla/test_drawer_budget25k.py": "f67e0039da0f5a4dd9c44e576070dfda3f36034bff5b499794e417677962c0c2",
+    "/home/jm/robot_sim/vla/test_train_drawer_budget25k.py": "56e33090c813378315093d426f4f0c3a4a670371ba6e50eb447b42c0f601f2fe",
+    "/home/jm/robot_sim/vla/train_drawer_budget25k.py": "c96492c1e4a2268d3dc3ebce9cfb69e8ef8411f8296f48ce08e51528009ad85f"
+  },
+  "reference_full_dataset_check": {
+    "status": "PASS",
+    "episodes": 500,
+    "frames": 226547,
+    "files": 1506
+  },
+  "independent_actual_cli_audit": {
+    "status": "PASS",
+    "method": "Actual fresh CLI parser, cfg.validate, config_check, make_policy feature resolution using empty model class and mocked CUDA availability; no model load or GPU initialized",
+    "differences": [
+      "dataset.root",
+      "output_dir",
+      "steps",
+      "policy.scheduler_decay_steps",
+      "scheduler.num_decay_steps"
+    ]
+  },
+  "resume_shell_syntax": "PASS",
+  "real_factory_dataset_check": "mandatory pipeline stage before training",
+  "gpu_training_started": false
+}

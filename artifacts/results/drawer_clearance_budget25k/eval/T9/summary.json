@@ -1,0 +1,23 @@
+{
+  "task": "T9",
+  "instruction": "Put the black bowl in the bottom drawer of the cabinet and close it.",
+  "policy_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/checkpoints/025000/pretrained_model",
+  "episodes": 25,
+  "successes": 7,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 1044,
+  "seeds": [
+    100000,
+    100024
+  ],
+  "wall_minutes": 139.8,
+  "videos": {
+    "success": "T9_success_seed100004.mp4",
+    "failure": "T9_failure_seed100000.mp4"
+  },
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "diagnostic_schema": "success-snapshot-v1",
+  "inference_count": 454,
+  "select_action_wall_seconds": 157.60974
+}

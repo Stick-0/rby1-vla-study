@@ -1,0 +1,1425 @@
+{
+  "status": "complete",
+  "created_at": "2026-12-05T23:46:21+09:00",
+  "pilot": false,
+  "tasks": {
+    "T4": {
+      "status": "complete",
+      "task": "T4",
+      "target": 50,
+      "saved": 50,
+      "episodes": [
+        {
+          "seed": 0,
+          "raw_episode_id": "f9e2b504893149ef93f2ab65c0e2bbdf",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000000/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000000/raw/episode-f9e2b504893149ef93f2ab65c0e2bbdf",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000000/validation.json",
+            "sha256": "f5427ad03e2248a983419eba9c760d13bf9d410d613ec21e5d995a604b1f0348"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000000/commit.json",
+          "commit_sha256": "cf00a937a4737ec75e0239522f34a29360e4972c656dab0358aa48c92d69348b"
+        },
+        {
+          "seed": 1,
+          "raw_episode_id": "42f4dcb26fa84384b995a3e855badad4",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000001/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000001/raw/episode-42f4dcb26fa84384b995a3e855badad4",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000001/validation.json",
+            "sha256": "f74ab79454ec9612af40492eb77d1739523f3200bc845d942a1d9ab262a070ff"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000001/commit.json",
+          "commit_sha256": "bc208f4461b25aa8195212f8e9273eff4234041261960f9b569cc6cbf6dbcf7b"
+        },
+        {
+          "seed": 2,
+          "raw_episode_id": "f6109f3cd1c74171af3c4e9e6839c5e6",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000002/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000002/raw/episode-f6109f3cd1c74171af3c4e9e6839c5e6",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000002/validation.json",
+            "sha256": "04e1000a7b86a5c5500fbf4f26f1cff48c5157f4e5337d41971667d5b02c6530"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000002/commit.json",
+          "commit_sha256": "0a81ce95a778febb933564c96f65b688a1474d2444f5679b9a0316e8d256e9a1"
+        },
+        {
+          "seed": 3,
+          "raw_episode_id": "3b138c891f5447d0ac7409f8e3a32518",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000003/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000003/raw/episode-3b138c891f5447d0ac7409f8e3a32518",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000003/validation.json",
+            "sha256": "f60f2ca08eb082c6fdbaaf6176d4d7877bd784aba8a14db1161729cc238a79e4"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000003/commit.json",
+          "commit_sha256": "556e2275ae45c9d172dad8f3d1728dad2dc6be301bd5ca4332917b82ccae8608"
+        },
+        {
+          "seed": 4,
+          "raw_episode_id": "ff199146e7a34b658a75f1370ab795e3",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000004/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000004/raw/episode-ff199146e7a34b658a75f1370ab795e3",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000004/validation.json",
+            "sha256": "c5228d78042563d352a2aae9feba291d8b271a864216ec3461303034cc5bd694"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000004/commit.json",
+          "commit_sha256": "c3b3d9a55220963df11bf40827a6ad0db7eccc5d2476994f69cfd5f0c30e4e99"
+        },
+        {
+          "seed": 5,
+          "raw_episode_id": "ba9c228714524c499af8816a216b1db6",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000005/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000005/raw/episode-ba9c228714524c499af8816a216b1db6",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000005/validation.json",
+            "sha256": "1862968494bfdded7391935254bef947cd990ecb9bd41816b51a0e4d8d763709"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000005/commit.json",
+          "commit_sha256": "c99157a17c7c5cc2fb40355e472e433fed48309edd1f202fb12b6df5662ae087"
+        },
+        {
+          "seed": 6,
+          "raw_episode_id": "5a518ede2efc49988f1bc6ee652e4c4b",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000006/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000006/raw/episode-5a518ede2efc49988f1bc6ee652e4c4b",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000006/validation.json",
+            "sha256": "d947d89f2a31cf46dd37a92a5748b4c10e4904e0938902ba220e4455dd7169f6"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000006/commit.json",
+          "commit_sha256": "05b11b5a42f760a01886887391bebd28bbcbac558b6961f8b9b085976fb2ad4e"
+        },
+        {
+          "seed": 7,
+          "raw_episode_id": "c359795f30be43f292fe7e9b0a68c673",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000007/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000007/raw/episode-c359795f30be43f292fe7e9b0a68c673",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000007/validation.json",
+            "sha256": "e24d97b46ffef278490288e3d904eecafc0e9cc0622358ae558aeb0e541467e0"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000007/commit.json",
+          "commit_sha256": "da24087ee049af874e9da59bf704f20b18c24162c6da92c1f55a9acd3a849c3d"
+        },
+        {
+          "seed": 8,
+          "raw_episode_id": "4d70126709924ea78821f60f75e2dd68",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000008/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000008/raw/episode-4d70126709924ea78821f60f75e2dd68",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000008/validation.json",
+            "sha256": "4ba9d20c5908e71207957481fd90d9475a95c5460989fd13f7d2161f96173309"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000008/commit.json",
+          "commit_sha256": "4d7ddd1f1a1cf9c3764092fbe9d63e0ba37bf96002a065a6a2a7d2eaa3ed7ce4"
+        },
+        {
+          "seed": 9,
+          "raw_episode_id": "ae23e27a5a65418bac1e0ead4aaae257",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000009/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000009/raw/episode-ae23e27a5a65418bac1e0ead4aaae257",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000009/validation.json",
+            "sha256": "f5fec1e92672b7af7bbcfb62ea804c91812772d44b702d85940883f32d5a557f"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000009/commit.json",
+          "commit_sha256": "1fc21d9ecaa50564af1d55fa7b4acefe891d8b06e623b1a426d819468347f9cb"
+        },
+        {
+          "seed": 10,
+          "raw_episode_id": "03734f9d9d5b461ca4752d06cc7c1f3b",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000010/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000010/raw/episode-03734f9d9d5b461ca4752d06cc7c1f3b",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000010/validation.json",
+            "sha256": "777e8f3bab96e9b7b6378fbaf5e5c1999a0c99777bbda8dc8514ab551a03dd2d"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000010/commit.json",
+          "commit_sha256": "3f5f060146150bf183a4e8559a6466c5f2610e533a80622dec79386e05712ee8"
+        },
+        {
+          "seed": 11,
+          "raw_episode_id": "3b264414d5e640e0ba5d75682cba93d4",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000011/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000011/raw/episode-3b264414d5e640e0ba5d75682cba93d4",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000011/validation.json",
+            "sha256": "ee2564a61be1960f54a37a57bd06691d492ddeb57f845de4d80e54d1d96f3a82"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000011/commit.json",
+          "commit_sha256": "6cc3d68dd81f0742ed11c4720a8049b128d77427c8cb17a340da36da462bc39f"
+        },
+        {
+          "seed": 12,
+          "raw_episode_id": "2172cd6b3d0649d7aa054720233a532e",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000012/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000012/raw/episode-2172cd6b3d0649d7aa054720233a532e",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000012/validation.json",
+            "sha256": "f212969bbd87fd1d8b4a0c0084984545e61c6533e26246631aa56ce764034876"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000012/commit.json",
+          "commit_sha256": "43ff7b6919c4467ecbb570bec31763da6f1e26cdad5a071560124e685a34b248"
+        },
+        {
+          "seed": 13,
+          "raw_episode_id": "cbe68780c1f74936bb0b03e15a2a9ff9",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000013/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000013/raw/episode-cbe68780c1f74936bb0b03e15a2a9ff9",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000013/validation.json",
+            "sha256": "eddc0d3109298c0c97f5782d2a9d78c01551285f91c0dbbe631548cf28ba3d11"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000013/commit.json",
+          "commit_sha256": "6d68b26dd14fd350085c91c5cc1caa7851af1775acb2204252cf2955d8530241"
+        },
+        {
+          "seed": 14,
+          "raw_episode_id": "ecc3beb3df274058b4268474d853181f",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000014/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000014/raw/episode-ecc3beb3df274058b4268474d853181f",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000014/validation.json",
+            "sha256": "3ca98c0b6e2a71185b515b5073651a735c22c0329d5711a755009b18ccb10a14"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000014/commit.json",
+          "commit_sha256": "3e81eb9584573ebe2ce64dbef6d96c34595ad8e16746d30477409632e6e5789d"
+        },
+        {
+          "seed": 15,
+          "raw_episode_id": "ed55d34e0394489e815ef03beca39ec4",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000015/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000015/raw/episode-ed55d34e0394489e815ef03beca39ec4",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000015/validation.json",
+            "sha256": "93bea6ffef5bf6b85ab93c4087e413e44e79c7b003da7948508491ad71104bbb"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000015/commit.json",
+          "commit_sha256": "eb833d999d40450b91aecfc92dbe354e6a3b095cd5bb60a1428589e9b64ba3dc"
+        },
+        {
+          "seed": 16,
+          "raw_episode_id": "ac00cc78bf1544a49a13af3148071b90",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000016/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000016/raw/episode-ac00cc78bf1544a49a13af3148071b90",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000016/validation.json",
+            "sha256": "17baec75936db1fcaac1509127b08b953ff6a5f92ca11c050f71d55bdaf092a1"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000016/commit.json",
+          "commit_sha256": "6dbb9086115f6bf3920ab25b783e3769124f057a50fa9ef9004a953499a10107"
+        },
+        {
+          "seed": 17,
+          "raw_episode_id": "680c12922bfa48ddb827d4298d31f2be",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000017/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000017/raw/episode-680c12922bfa48ddb827d4298d31f2be",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000017/validation.json",
+            "sha256": "920ba29b4ade63381ad032015a591b56766bce6f1e92b53f3449747309d1c4ca"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000017/commit.json",
+          "commit_sha256": "ac8897ef07ce5abc7a30ba3d2fe3ea333264958cc3db4d34894ada68604286a7"
+        },
+        {
+          "seed": 18,
+          "raw_episode_id": "4ff7da71a98646cd946e0fe2f7b82f1c",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000018/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000018/raw/episode-4ff7da71a98646cd946e0fe2f7b82f1c",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000018/validation.json",
+            "sha256": "08dad98dd7af6520d2bba73ff12492622013b0a53c21878e76994560ccaac6a7"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000018/commit.json",
+          "commit_sha256": "53ae47aeaa6de2e2091a5dd1d63d9d981e45a05c22686dd80ad849ee82c5bf61"
+        },
+        {
+          "seed": 19,
+          "raw_episode_id": "92ea7ea3c30f449c9a10d12e08c090b9",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000019/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000019/raw/episode-92ea7ea3c30f449c9a10d12e08c090b9",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000019/validation.json",
+            "sha256": "48b1e977e68c89a32753bb7a3bd52fb721d454552dd68c54ff095a67b8ae319c"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000019/commit.json",
+          "commit_sha256": "1429f74f0e18ee8d9872a68724e86767fa99dd6d9229ad6c54dceaf0a6c9ae0e"
+        },
+        {
+          "seed": 20,
+          "raw_episode_id": "1bcf9e87820e4f249dfa15fbe0f3db9e",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000020/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000020/raw/episode-1bcf9e87820e4f249dfa15fbe0f3db9e",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000020/validation.json",
+            "sha256": "516924cae779629b51440bf19f2ca4332fe0cd87169793580852dcfd933e834c"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000020/commit.json",
+          "commit_sha256": "9c928535e301b037735150c9f3ed8abd699a39eff56500bb3621500f0b1ded10"
+        },
+        {
+          "seed": 21,
+          "raw_episode_id": "74a524e8ea994abfafa9ca2af458c6f6",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000021/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000021/raw/episode-74a524e8ea994abfafa9ca2af458c6f6",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000021/validation.json",
+            "sha256": "6a258e652322ad020c37b1863e22e15e43be7121e55993201cd5042b95a7e965"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000021/commit.json",
+          "commit_sha256": "b3ce1b884f70c7bb2967f60a065435d049f3e11ee1329ad526c1bf3901c03142"
+        },
+        {
+          "seed": 22,
+          "raw_episode_id": "4fa2a5888bed4c0681d72701bd43a548",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000022/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000022/raw/episode-4fa2a5888bed4c0681d72701bd43a548",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000022/validation.json",
+            "sha256": "8f74c561c02d524ab7f8a1cbe9dc436e05c427afbb482a84a4bccba656760f1c"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000022/commit.json",
+          "commit_sha256": "9db359b6df87e184c1f6252fa11a3ab4e2f21af75d6607c31af86a95ac2086ac"
+        },
+        {
+          "seed": 23,
+          "raw_episode_id": "ee824e3dcc574566b982bef9107b5840",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000023/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000023/raw/episode-ee824e3dcc574566b982bef9107b5840",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000023/validation.json",
+            "sha256": "0dd32a4d69279e63c57d5c720142313b07f06d47b9c8d928a4ebb8fb77579440"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000023/commit.json",
+          "commit_sha256": "9abc41c0f23065c8060516d396862334574eb069bbbbd15e423fa059ac085e5a"
+        },
+        {
+          "seed": 24,
+          "raw_episode_id": "cda30e37708a4f98a57ed3102613c275",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000024/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000024/raw/episode-cda30e37708a4f98a57ed3102613c275",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000024/validation.json",
+            "sha256": "a5d05486376da32174ff05a672e030f0356bba9044a1d7a068861da19535af41"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000024/commit.json",
+          "commit_sha256": "ab9d871a8836a18e35829f01131ff0e419eef9a0289028ec44b9a235f1260439"
+        },
+        {
+          "seed": 25,
+          "raw_episode_id": "3052b05641d54193a6f642d53d775ff7",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000025/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000025/raw/episode-3052b05641d54193a6f642d53d775ff7",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000025/validation.json",
+            "sha256": "25afc116c9756758af3737a8a07e19d852b57922a056656cc87ed8dfd0e5fa0e"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000025/commit.json",
+          "commit_sha256": "7514c491807b5de3abb23ae4b07c7a83a5053d0e193025810302313b150c25ea"
+        },
+        {
+          "seed": 26,
+          "raw_episode_id": "7e490d1b09b8485e9441d27b8dc7e590",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000026/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000026/raw/episode-7e490d1b09b8485e9441d27b8dc7e590",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000026/validation.json",
+            "sha256": "f4a657ec46dd78e9200387b9073df6c74fc67b0f153e7e26cc517bed0c30b304"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000026/commit.json",
+          "commit_sha256": "f5816c9dbcc8161290d48b071d633561e2d076a8212fda878bb24a32eb46427b"
+        },
+        {
+          "seed": 27,
+          "raw_episode_id": "5cacbfd443224d84bfab10fc4471a478",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000027/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000027/raw/episode-5cacbfd443224d84bfab10fc4471a478",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000027/validation.json",
+            "sha256": "a56eed98573dd63b25624535ede49637bdd1899f0f72bf8b981f9bd464deb8a4"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000027/commit.json",
+          "commit_sha256": "3cb290266ac61359925c171dcef2c993ee559bd239e09a4ee62bd87f311e742b"
+        },
+        {
+          "seed": 28,
+          "raw_episode_id": "b43779537b77412ab5ce1edf61b55d0b",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000028/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000028/raw/episode-b43779537b77412ab5ce1edf61b55d0b",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000028/validation.json",
+            "sha256": "0a107bddd85f92ba07b47cb98885cf1fc906fc672bb6b0a41edf13354eb1ff26"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000028/commit.json",
+          "commit_sha256": "f599b4d63f9601e45de64efc892cdc6971468dcc6b7aac3ffca724428e68ba36"
+        },
+        {
+          "seed": 29,
+          "raw_episode_id": "1ebc40896ebf416999125edb3a765d01",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000029/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000029/raw/episode-1ebc40896ebf416999125edb3a765d01",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000029/validation.json",
+            "sha256": "51afe500747d07d7e22b8356816cfe57f785a0114790787097412092b0904f7c"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000029/commit.json",
+          "commit_sha256": "3599d32ddb7639ed59eb6857fe77313d587f7473f6900bd6785de28d3388db63"
+        },
+        {
+          "seed": 30,
+          "raw_episode_id": "6c8244bc4513431a9d89044627ad97be",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000030/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000030/raw/episode-6c8244bc4513431a9d89044627ad97be",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000030/validation.json",
+            "sha256": "543103b17946411f052f6467e13a1109fd3190d597f2e83c1771348a92cd14b7"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000030/commit.json",
+          "commit_sha256": "6e5db4cc44864caddad234eb3bd1bee949a1d075a4245bfb05742337a23ea303"
+        },
+        {
+          "seed": 31,
+          "raw_episode_id": "dadb733e4610497fa6e424db6b079cd5",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000031/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000031/raw/episode-dadb733e4610497fa6e424db6b079cd5",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000031/validation.json",
+            "sha256": "dbb4d34d22ce234f8b11e7f5431516172e281a731b161d4cae64842ce606e661"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000031/commit.json",
+          "commit_sha256": "cdb322b8bae89cee393f09adee07a4330a3e402a57fdf03862ac8f883b568e9c"
+        },
+        {
+          "seed": 32,
+          "raw_episode_id": "83221075f5444b0aa96ea01b63648237",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000032/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000032/raw/episode-83221075f5444b0aa96ea01b63648237",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000032/validation.json",
+            "sha256": "10d282d8047a4e8f5819995c721fa95b68c6c026f40b6a7f3be7724a81137d22"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000032/commit.json",
+          "commit_sha256": "06eeef48cb847b310c8c35a1a08c6695b37d69046592f4ca6a9b40dac2bc31c7"
+        },
+        {
+          "seed": 33,
+          "raw_episode_id": "d754b40bae2540b1a0d5e8771eeaf1e8",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000033/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000033/raw/episode-d754b40bae2540b1a0d5e8771eeaf1e8",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000033/validation.json",
+            "sha256": "448cde09f256d1d071d4678d104dddac84d87ef5526e65761c94262a838533ed"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000033/commit.json",
+          "commit_sha256": "a44860b3f8fb24112808362e5d24070f22eebad6b33e94eaead0ebd6ead4a73e"
+        },
+        {
+          "seed": 34,
+          "raw_episode_id": "cd95a1a54c344d32a8aa7c101c44de77",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000034/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000034/raw/episode-cd95a1a54c344d32a8aa7c101c44de77",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000034/validation.json",
+            "sha256": "6b61e01fc7fcbf4da2104a051ea3d49d369e81f5971e19c488e57c7d83ae08b3"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000034/commit.json",
+          "commit_sha256": "b00da8b3df2bdfd7ac25eb69e89c3b1c54128f8dcf6138b29570305987dd6692"
+        },
+        {
+          "seed": 35,
+          "raw_episode_id": "ec46f026b7124e9d9d858ca1e7b8f597",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000035/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000035/raw/episode-ec46f026b7124e9d9d858ca1e7b8f597",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000035/validation.json",
+            "sha256": "9e93cddec1798e70388dbc5203e9c487947676761a2b615fe2b67eaf6d26a387"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000035/commit.json",
+          "commit_sha256": "3c2342405f69c0e8c9beccb0ac1348f020afe8d8b17b678b8280f9732bac5100"
+        },
+        {
+          "seed": 36,
+          "raw_episode_id": "a311c5d533c84617a4bade575dc137f5",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000036/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000036/raw/episode-a311c5d533c84617a4bade575dc137f5",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000036/validation.json",
+            "sha256": "434280d192751ca76529d6916f0a04047c0b760958a0b34e0b42df6fac26d408"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000036/commit.json",
+          "commit_sha256": "ee875011abea2b3359045b75c21c380a6748359e9bedb09114881ce8b4f8bce2"
+        },
+        {
+          "seed": 37,
+          "raw_episode_id": "c580ef17993c4ddc947ce4678f93e602",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000037/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000037/raw/episode-c580ef17993c4ddc947ce4678f93e602",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000037/validation.json",
+            "sha256": "ee667171b28b7dc3cccabc6354cb08392084e11357597012dcecfc7745ab3930"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000037/commit.json",
+          "commit_sha256": "24c09dea108403e244f2d64c8e75b51e870d3e6dff950712122157aa33ecdfb8"
+        },
+        {
+          "seed": 38,
+          "raw_episode_id": "791232936eff4f0f813a2941fb5fe762",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000038/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000038/raw/episode-791232936eff4f0f813a2941fb5fe762",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000038/validation.json",
+            "sha256": "ddfe726faa15641643369ede728a1006d8d81fd18552baeff98f86855dad2d16"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000038/commit.json",
+          "commit_sha256": "e768ead10be55350b14e15e65557ccbc549e096e817c5591aa9f298fac20359f"
+        },
+        {
+          "seed": 39,
+          "raw_episode_id": "902b4a594a51413cb7ec32a4955b7e81",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000039/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000039/raw/episode-902b4a594a51413cb7ec32a4955b7e81",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000039/validation.json",
+            "sha256": "393d2cf5045c01808bd1714fa2d26e4bc1cc776c78a0f9254cada831d3aa1660"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000039/commit.json",
+          "commit_sha256": "d45db3f4074cca793405d4c2e2cdaebee6994b4f531b554589558eedeba2e844"
+        },
+        {
+          "seed": 40,
+          "raw_episode_id": "beae36d6f24c447b9ddee321303a8d83",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000040/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000040/raw/episode-beae36d6f24c447b9ddee321303a8d83",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000040/validation.json",
+            "sha256": "075c62f84ce1f260bc70371ac12abef9476793f85d235d67b6d17228e28b3d83"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000040/commit.json",
+          "commit_sha256": "7baaffb13d96e8af6eab5df88aaa025a728dbbd1a539a0b2fe8bd4c065ad0ad0"
+        },
+        {
+          "seed": 41,
+          "raw_episode_id": "79a54fcedea242f8bcb32de989dfd56e",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000041/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000041/raw/episode-79a54fcedea242f8bcb32de989dfd56e",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000041/validation.json",
+            "sha256": "5f3440803945c3d930a9011771b4ccf79e011b043f4c80beeca05748b4821a96"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000041/commit.json",
+          "commit_sha256": "74daaf40567db1e08036a7d29bd5a0c0e837711c341897b4c2307c1452cf6f36"
+        },
+        {
+          "seed": 42,
+          "raw_episode_id": "3ad2fd04bed945a49082de103b80112c",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000042/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000042/raw/episode-3ad2fd04bed945a49082de103b80112c",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000042/validation.json",
+            "sha256": "180c83e9b8b296b3f648403914c4373f7469abfa15f94b941deb8ac25845106f"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000042/commit.json",
+          "commit_sha256": "ae0c166d20954cde7a3a480baa486c7a2b3d5d8009c9b850d660b4b94abd1e47"
+        },
+        {
+          "seed": 43,
+          "raw_episode_id": "cb411edf03ad4421b1027024127aa693",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000043/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000043/raw/episode-cb411edf03ad4421b1027024127aa693",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000043/validation.json",
+            "sha256": "8dccdb0bf769071e1ab3ad2cfeb3500da98d020dbfc98a243316155adb858c86"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000043/commit.json",
+          "commit_sha256": "8a5a7d0a758d7aa0f83f786b3069f7746a7fd4b4a23d9ff936db1284de6b7558"
+        },
+        {
+          "seed": 44,
+          "raw_episode_id": "f9b483fd79d54614b9098d63c9ce6b43",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000044/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000044/raw/episode-f9b483fd79d54614b9098d63c9ce6b43",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000044/validation.json",
+            "sha256": "c9249afb892bc2268220c7ca5c73a0a1fa53944fc72e68f78dc7fc356dadc308"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000044/commit.json",
+          "commit_sha256": "077321506dd7ea7e94dc4b6618b5fd831fd1b2b1681f13c19fabdf9be2b1b023"
+        },
+        {
+          "seed": 45,
+          "raw_episode_id": "2f0b1b6b4294461d8f58238e99408ddb",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000045/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000045/raw/episode-2f0b1b6b4294461d8f58238e99408ddb",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000045/validation.json",
+            "sha256": "d842be4adb824af1a788e69082aa3bdbaa7ff411f1be0078e8fc2a17f6dea07e"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000045/commit.json",
+          "commit_sha256": "77fb28add939a58f42720d52b7b50fb37935f1093ff139904da679bbe60ca38c"
+        },
+        {
+          "seed": 46,
+          "raw_episode_id": "c84794fa9d92485b8c811dbe255ecfd9",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000046/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000046/raw/episode-c84794fa9d92485b8c811dbe255ecfd9",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000046/validation.json",
+            "sha256": "645c05911fae12768354c50cd97884d0475525aad1453af27c95010cb8dbf8f5"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000046/commit.json",
+          "commit_sha256": "79770be89415c9b413f71f86c913bda8d8fc9fb5931a603597ebf3930ddd1056"
+        },
+        {
+          "seed": 47,
+          "raw_episode_id": "b00aa8aa1e3e41a28a2a324e3b61ae9d",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000047/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000047/raw/episode-b00aa8aa1e3e41a28a2a324e3b61ae9d",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000047/validation.json",
+            "sha256": "a611d3033c30f5632c6f08101258ccba0c5d1113f66da41cdd3127b30842f5bb"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000047/commit.json",
+          "commit_sha256": "a54273bf90e9f21418388332adc9e6844e38fd9d4ade40e95fd56579f7c64c24"
+        },
+        {
+          "seed": 48,
+          "raw_episode_id": "195d2350b586473b9509085e733a47b1",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000048/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000048/raw/episode-195d2350b586473b9509085e733a47b1",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000048/validation.json",
+            "sha256": "188e68b9fff5c330157b81d19e176c64533a40f6e2179f5173cd824a7051fe08"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000048/commit.json",
+          "commit_sha256": "007e72479182b6fca1855fca8092a6a4ea229882017df37a0664e560a8b7bca2"
+        },
+        {
+          "seed": 49,
+          "raw_episode_id": "2f6a03e04acb495388e55962bdcc0f0b",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000049/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000049/raw/episode-2f6a03e04acb495388e55962bdcc0f0b",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000049/validation.json",
+            "sha256": "2daf5469097f02317b702b81bdcaf3144f2f93ff7615d7675840fe62c4bb2021"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000049/commit.json",
+          "commit_sha256": "3a5f24b3c0278ec9dac52f1476b5d36ba5ede469029ee224badfbbb54c76afdc"
+        }
+      ],
+      "updated_at": "2026-12-05T21:59:56+09:00"
+    },
+    "T7": {
+      "status": "complete",
+      "task": "T7",
+      "target": 50,
+      "saved": 50,
+      "episodes": [
+        {
+          "seed": 0,
+          "raw_episode_id": "89f5349fd28b4a79bfc2ec9822c27a89",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000000/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000000/raw/episode-89f5349fd28b4a79bfc2ec9822c27a89",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000000/validation.json",
+            "sha256": "72b96522a62cf8fc3e3c342694b207c7f24bd313d5feed162adc950e0b7f904a"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000000/commit.json",
+          "commit_sha256": "f203f4b8ae57dbb4b51555a96eaa158ad365705f1a291aed846ab97956d28ee3"
+        },
+        {
+          "seed": 1,
+          "raw_episode_id": "12eceacc4ca34435a98e11317a1cb334",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000001/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000001/raw/episode-12eceacc4ca34435a98e11317a1cb334",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000001/validation.json",
+            "sha256": "eaf2b3e2894bd2c2184e78a66c65842974cec16c1ce76d3e16a96d025b65478f"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000001/commit.json",
+          "commit_sha256": "89ec0af524746fa48845f416b250931c2e892e771e472750b93b7aeeffd2f27b"
+        },
+        {
+          "seed": 2,
+          "raw_episode_id": "6f31f7c6c0744b6dbcf501835009c789",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000002/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000002/raw/episode-6f31f7c6c0744b6dbcf501835009c789",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000002/validation.json",
+            "sha256": "b213bc955f9b6b43878038053ba01979b656cb8b070db1809a0abe7772a32db4"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000002/commit.json",
+          "commit_sha256": "67e159c5385f9a99429f41e6e72ae4b4894a6e395f826c899cfa818d78a32d88"
+        },
+        {
+          "seed": 3,
+          "raw_episode_id": "e4b2cbf71d2e4a2b9c876c0e0e28a34f",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000003/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000003/raw/episode-e4b2cbf71d2e4a2b9c876c0e0e28a34f",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000003/validation.json",
+            "sha256": "edb8513af36bbfdf9f39a691f02d9f0c6b249e8b8ae359433d73e65b677eff76"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000003/commit.json",
+          "commit_sha256": "42ce44f5fe475d37e0be7936692811d565e2dc50dc955ff3e0616ee214adaa10"
+        },
+        {
+          "seed": 5,
+          "raw_episode_id": "20f2a705b1f74f33a4709ef9ecb5e9ed",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000005/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000005/raw/episode-20f2a705b1f74f33a4709ef9ecb5e9ed",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000005/validation.json",
+            "sha256": "2371beae559c5574ac26bc6ba72b0d00c902c519b7b8d7e4e08ef9fe87d01d9e"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000005/commit.json",
+          "commit_sha256": "a85f8b10edf3bee301f2fb3080a353cf3a6d7e048972e1368dfd74e15ff1a38a"
+        },
+        {
+          "seed": 6,
+          "raw_episode_id": "57c5e98a63414152985ff4449484d9cb",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000006/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000006/raw/episode-57c5e98a63414152985ff4449484d9cb",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000006/validation.json",
+            "sha256": "ee753eda0d8ac5ef7ad311bd3781cd0f8d9d6a83505affb83f37ac77c6ba4809"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000006/commit.json",
+          "commit_sha256": "abdb46ac8974d8e56ed31fbdde0419de6f0ea3b926329f7dd04bbd0aded08e0c"
+        },
+        {
+          "seed": 7,
+          "raw_episode_id": "91cf052242084c96a1a282094e93ada3",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000007/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000007/raw/episode-91cf052242084c96a1a282094e93ada3",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000007/validation.json",
+            "sha256": "f5305d9eb47dfdcc8b2ddf10b46c7ece4d35c18ab3f2fecaf7348a938515ea40"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000007/commit.json",
+          "commit_sha256": "2de976db777f37d40ac3fb545aa32052fc4f19cfd5f3316bdc2920772dbe09f1"
+        },
+        {
+          "seed": 8,
+          "raw_episode_id": "443666eb41e34385b1faf53ef56d71e9",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000008/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000008/raw/episode-443666eb41e34385b1faf53ef56d71e9",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000008/validation.json",
+            "sha256": "1c788d1ee77e6bd865301b131188db9a707b22462bdc40bb7f68943bc479171a"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000008/commit.json",
+          "commit_sha256": "70be807b22a8bde6af7eb0d29bfb64696a8729c17646c5cb81891cdd47d58ed4"
+        },
+        {
+          "seed": 11,
+          "raw_episode_id": "1e6e896480a84cbf94ea322dd477effe",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000011/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000011/raw/episode-1e6e896480a84cbf94ea322dd477effe",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000011/validation.json",
+            "sha256": "ab5c7182e328b1561e819b41c6e787c45cae0b8ce8606903b2262af6acee9887"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000011/commit.json",
+          "commit_sha256": "fb6928a87dac5fa5bef13d25f73792e6feecfd3ca78b0b7343a76b838d0963cf"
+        },
+        {
+          "seed": 12,
+          "raw_episode_id": "409841cd6df1456191e6a19f2ea8f0b5",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000012/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000012/raw/episode-409841cd6df1456191e6a19f2ea8f0b5",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000012/validation.json",
+            "sha256": "470247d6823ad77b4617fbb8827a756605e41600cc32f1c5aefdc660adb13d36"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000012/commit.json",
+          "commit_sha256": "eeb9b6aad225aac95ef7033c135e27ea1f2856afc818933f7e2b048648c75ca1"
+        },
+        {
+          "seed": 13,
+          "raw_episode_id": "1f24227cc60f456eb7ed5ad4e39228a9",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000013/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000013/raw/episode-1f24227cc60f456eb7ed5ad4e39228a9",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000013/validation.json",
+            "sha256": "8730551d56dbd7e3592ab5fd6d98ad06412a292c9bca7a5a4af33accb782ab05"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000013/commit.json",
+          "commit_sha256": "7a12eb62e4bf8a3f61258fe55c95f6d2a66604e2ba94fb6cc3ed24d39531aa19"
+        },
+        {
+          "seed": 15,
+          "raw_episode_id": "4bd5521f20154f79b89740bc7373010f",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000015/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000015/raw/episode-4bd5521f20154f79b89740bc7373010f",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000015/validation.json",
+            "sha256": "363c1a8b17648b712d44b141a6fe9e805296aad71dce286f1ac750d8af692f2a"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000015/commit.json",
+          "commit_sha256": "c8f5487d074f1595899b79aa59ab8fdf3499618f133b01f06787c6abce053955"
+        },
+        {
+          "seed": 16,
+          "raw_episode_id": "48b17e5115994cba9b1325d5c39b13c4",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000016/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000016/raw/episode-48b17e5115994cba9b1325d5c39b13c4",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000016/validation.json",
+            "sha256": "361ae9bc1ca5fe3a0b5834272eec2d9d0b30767512ebe9267bd016035b2a15c2"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000016/commit.json",
+          "commit_sha256": "adeb697a75b8b17d8ca1c2f2a4fd95bcd8400a8799359b485d7cafdad4d15963"
+        },
+        {
+          "seed": 18,
+          "raw_episode_id": "727c0c91a1484fbda4a6012fca4edf10",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000018/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000018/raw/episode-727c0c91a1484fbda4a6012fca4edf10",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000018/validation.json",
+            "sha256": "df35c543d633bbaad1c17365b86a3e3b9daacbafb3a8747a1ea57d9f6ee636cd"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000018/commit.json",
+          "commit_sha256": "e96e049a7fd77feeaa75e7ad5e674b8daa4379ac2bcf741f9c4ed21f18361e1d"
+        },
+        {
+          "seed": 19,
+          "raw_episode_id": "f112132541654a4b93364ea0f8b7ad65",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000019/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000019/raw/episode-f112132541654a4b93364ea0f8b7ad65",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000019/validation.json",
+            "sha256": "6d47f759d2c72922b162066002ce7235334bc1f9e4a543d62722a7192d7ddc9b"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000019/commit.json",
+          "commit_sha256": "b1c22653445d7ec14f6c7607553a3a8f8e497f4d4b5cacf2ea55f697d064dd0b"
+        },
+        {
+          "seed": 20,
+          "raw_episode_id": "998a7f87f0a845c88bf878f8f5a66708",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000020/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000020/raw/episode-998a7f87f0a845c88bf878f8f5a66708",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000020/validation.json",
+            "sha256": "965de42c8eb704325e7a923663fb21a11c2dee14f87a1a41872b8f55aba55ecd"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000020/commit.json",
+          "commit_sha256": "467a5cce411192e02ce5bbdb07d0b7b9b9ebfbd9271e0851d286e10dcb87bb22"
+        },
+        {
+          "seed": 21,
+          "raw_episode_id": "8e6fa3561e8045bcbc38147625212de3",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000021/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000021/raw/episode-8e6fa3561e8045bcbc38147625212de3",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000021/validation.json",
+            "sha256": "7b57646e588d3bbb41dcc7007ff39bdcda508403bd435eaa3364dc29b1492115"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000021/commit.json",
+          "commit_sha256": "fa3e23bf6aaea06e3b4c04fa015b29f4540064db9cf5157a8d2c7f1fcffe048d"
+        },
+        {
+          "seed": 22,
+          "raw_episode_id": "a6a65f9d2d1f445195085b23940c8b08",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000022/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000022/raw/episode-a6a65f9d2d1f445195085b23940c8b08",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000022/validation.json",
+            "sha256": "da6b3a72ac683d5a7af02edb7a84fc2c9a63a316a78ca0e0623d1967d40fdc6a"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000022/commit.json",
+          "commit_sha256": "2a3b5c4bf9b42a5639ea745fceee37e1865bea49726561a1e5d112952833cec8"
+        },
+        {
+          "seed": 23,
+          "raw_episode_id": "fc1fe2db2a8d4c788e3e31ef29d3f08e",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000023/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000023/raw/episode-fc1fe2db2a8d4c788e3e31ef29d3f08e",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000023/validation.json",
+            "sha256": "1054de7af7454ef4b8bd3dba23948ecb94bbbaff907e840c18201e90f2b2008b"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000023/commit.json",
+          "commit_sha256": "3a7d3c78da5eb2d250ee429be384fcca9a8bf824c19e8cf3428e373eab24e3ce"
+        },
+        {
+          "seed": 24,
+          "raw_episode_id": "4f2d8c5671be4c7e8623fbac84743e72",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000024/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000024/raw/episode-4f2d8c5671be4c7e8623fbac84743e72",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000024/validation.json",
+            "sha256": "aa51632e84b96501e2812ff4e5251ff65414a03cc76d3c8e90818e10fd343062"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000024/commit.json",
+          "commit_sha256": "eaf0fabe37ae23c019c0f9f8a65cdbb428b035602354337763c0a515845b4cfc"
+        },
+        {
+          "seed": 25,
+          "raw_episode_id": "63fc47be3242481080ff0930dcd87a74",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000025/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000025/raw/episode-63fc47be3242481080ff0930dcd87a74",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000025/validation.json",
+            "sha256": "ab84f9cc01debdfd0706e6fcff9aba72af7f416448d7441167058b1ccfd4c020"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000025/commit.json",
+          "commit_sha256": "37614f5aed2e303d4fff2319c2d3b1962c0c4f8ac4036938ee474d4c7871f7ec"
+        },
+        {
+          "seed": 26,
+          "raw_episode_id": "cff853c5801345a7ae7b254e21890b04",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000026/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000026/raw/episode-cff853c5801345a7ae7b254e21890b04",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000026/validation.json",
+            "sha256": "6ef6ca6d08e922e95fef35ffd72fbc7e8c11c53f1fc04b8d4f3df66c24d09a72"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000026/commit.json",
+          "commit_sha256": "ed4b940b4f42ab9b4d94530560ebdb35f66a4b8c1ecedfecc9727e244ec9f274"
+        },
+        {
+          "seed": 28,
+          "raw_episode_id": "c5a8efd6b3554e81a770e366c992fb1d",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000028/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000028/raw/episode-c5a8efd6b3554e81a770e366c992fb1d",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000028/validation.json",
+            "sha256": "0dec64412b13ee104362fcb9afbe8cce79e67da75ac9cc1757d9026894be4547"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000028/commit.json",
+          "commit_sha256": "79971e69f12eb33ecc7af9e956eeea6549b86f0fda3f558c8919955d1552a366"
+        },
+        {
+          "seed": 29,
+          "raw_episode_id": "4164a6374b194313be7f8707fc0d1f0f",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000029/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000029/raw/episode-4164a6374b194313be7f8707fc0d1f0f",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000029/validation.json",
+            "sha256": "6795ece4ad5e975d60ab818d9577be1d6c7694b4f87565bc7a26a241dc41374a"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000029/commit.json",
+          "commit_sha256": "7f81db0be7daa8fe4b8f00acdaab3fb789158ec4d6ff0ab8d58a9dd13d2f6526"
+        },
+        {
+          "seed": 30,
+          "raw_episode_id": "36be156115a94cb8b35871ddcfc7450a",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000030/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000030/raw/episode-36be156115a94cb8b35871ddcfc7450a",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000030/validation.json",
+            "sha256": "2f45f2e481df8f946fddd202b4796637421134dddd68c2adbfc0de07086618f9"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000030/commit.json",
+          "commit_sha256": "ee59eda3ea0aa0aef1eeb774f3c4f861451a294d2f01953c53d9012f66f4d601"
+        },
+        {
+          "seed": 32,
+          "raw_episode_id": "809b46de3f6d414d945b5690ce92a5fb",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000032/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000032/raw/episode-809b46de3f6d414d945b5690ce92a5fb",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000032/validation.json",
+            "sha256": "c7552d2ce15d363cac805cdac3b1d706c2bdc4529a4fe96ce91bc641a9f2b889"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000032/commit.json",
+          "commit_sha256": "9d4b4520daa2e17dc7b699941e984200346cc0aa9830eb81facbad2a1647bc98"
+        },
+        {
+          "seed": 33,
+          "raw_episode_id": "046f4a33a29244dd90f475568059a0ce",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000033/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000033/raw/episode-046f4a33a29244dd90f475568059a0ce",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000033/validation.json",
+            "sha256": "8ecec462f7ce8f8efe21bf03f53dd8584511b85139d61ea0cb287ee755ec1341"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000033/commit.json",
+          "commit_sha256": "fe68903bcbddea7fa4e28cd7c9041c2c9575838c89ee1afd0797306358434925"
+        },
+        {
+          "seed": 34,
+          "raw_episode_id": "65d87be436be4f1882cbf1e4f389821c",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000034/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000034/raw/episode-65d87be436be4f1882cbf1e4f389821c",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000034/validation.json",
+            "sha256": "c654b4240bdd75cf9009c46fb809a6bc859d8925e8c51b3935717325ce0b91a4"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000034/commit.json",
+          "commit_sha256": "0d9f8c747d277418f612302ed82bb5e716246d12ca72cb579e6d222f32b92a01"
+        },
+        {
+          "seed": 35,
+          "raw_episode_id": "7342bcaf5d8a4d64b8b9085586004be9",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000035/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000035/raw/episode-7342bcaf5d8a4d64b8b9085586004be9",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000035/validation.json",
+            "sha256": "9825d593d05ec2f00208b60d1002eda77c21b82811363a8f07cf7511db535677"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000035/commit.json",
+          "commit_sha256": "580cc843e883fb7fc88d8a5c12d744fc5c1eb693e02d7af556c576516e9b4eae"
+        },
+        {
+          "seed": 36,
+          "raw_episode_id": "c74bcacdef0c402bbd29d4330a93e835",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000036/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000036/raw/episode-c74bcacdef0c402bbd29d4330a93e835",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000036/validation.json",
+            "sha256": "fcecd709cd4c67ca97148c6021b26a66f0d968092dec0ead85990b23c08683a6"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000036/commit.json",
+          "commit_sha256": "b718a07ee9db99bc258be13b252143ae322ad2bb0725c9d42f481ac7333a776d"
+        },
+        {
+          "seed": 37,
+          "raw_episode_id": "4cfe37f989504287b3f300f94482a38e",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000037/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000037/raw/episode-4cfe37f989504287b3f300f94482a38e",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000037/validation.json",
+            "sha256": "29f6eb4b19d81e5ae53d79ee984a0c34526565b3dceccefe98dd5520a338f0de"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000037/commit.json",
+          "commit_sha256": "f3a889a993346e33ba45316bdba7d0fc74ceb8bc8e507abc9b654968613e40c7"
+        },
+        {
+          "seed": 38,
+          "raw_episode_id": "6a89c256f85d4e6b87bd3c2e9b1b70b8",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000038/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000038/raw/episode-6a89c256f85d4e6b87bd3c2e9b1b70b8",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000038/validation.json",
+            "sha256": "f044e2a8b9b2b2afdd9552cb678f63b3aa2b9d1dd2999255d6913c243f7078d6"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000038/commit.json",
+          "commit_sha256": "9122a3cf1cbe73e155823643048d52e858d8c3f1f782a4261127df8b99ca9db0"
+        },
+        {
+          "seed": 39,
+          "raw_episode_id": "99f4ea9e9a084ebdb42799b460911a7a",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000039/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000039/raw/episode-99f4ea9e9a084ebdb42799b460911a7a",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000039/validation.json",
+            "sha256": "fa371f81c94a9332dd202dbe4c8f688fa490d5f8e1f9289b4eb0ecad57c8f73f"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000039/commit.json",
+          "commit_sha256": "239db40f26e4deb5ced39ec92ac2c301907bb96c98099a265d83d3ea17372f9e"
+        },
+        {
+          "seed": 40,
+          "raw_episode_id": "4e2ee66ca3344201ace54a065ec7a67c",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000040/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000040/raw/episode-4e2ee66ca3344201ace54a065ec7a67c",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000040/validation.json",
+            "sha256": "cd13b8e44809a361163fad175f34b4c33f6fb3abd3fafa730740c1f952512eb8"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000040/commit.json",
+          "commit_sha256": "a65a88a015052e0d8b2345de6a90cadf77107c1c0b89966096cb75ccd727ebea"
+        },
+        {
+          "seed": 41,
+          "raw_episode_id": "707b5127cf0a4c818bdc9b56eeca4d7c",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000041/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000041/raw/episode-707b5127cf0a4c818bdc9b56eeca4d7c",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000041/validation.json",
+            "sha256": "f077b3c21986a583d7cbb98081364833a06935553c8f5cf3341cce2e74e2e1e8"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000041/commit.json",
+          "commit_sha256": "2bb8252cf4c38fa523d930b8701de74c9d02a5172ceff9bc8706245853a450ad"
+        },
+        {
+          "seed": 44,
+          "raw_episode_id": "545d4966d5d444a4b45cb83f2d984583",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000044/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000044/raw/episode-545d4966d5d444a4b45cb83f2d984583",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000044/validation.json",
+            "sha256": "72e4991a95933a1964d21632d667fbd634cd47a9f52cad43ec9724be54a898cf"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000044/commit.json",
+          "commit_sha256": "98e4697f0036b9ca29ebef99d062dec23d0dcd76ba57fa63dac337b2a4f7f727"
+        },
+        {
+          "seed": 45,
+          "raw_episode_id": "cde0bc468b3f424c9a12731f7f578bde",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000045/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000045/raw/episode-cde0bc468b3f424c9a12731f7f578bde",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000045/validation.json",
+            "sha256": "59440521ec366463701f62a82bec1a5748fa787cd3bc620308ce555d5de30f2d"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000045/commit.json",
+          "commit_sha256": "a0faf0145fc880189fc48fc043d475066147693737eee5ca01f7702ffd22fdc1"
+        },
+        {
+          "seed": 47,
+          "raw_episode_id": "65eeb359483644708110386ff04d66bf",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000047/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000047/raw/episode-65eeb359483644708110386ff04d66bf",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000047/validation.json",
+            "sha256": "41fd58f1e0ce2e0fe927486bc9574133d5c82041f4a96b03e6e7f480129036db"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000047/commit.json",
+          "commit_sha256": "e46da288066484482896487a1b5205453ad1ba3b660570a025c9fc76367cd981"
+        },
+        {
+          "seed": 48,
+          "raw_episode_id": "4fceac791c4b4bcba80f05dc8ff31f2f",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000048/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000048/raw/episode-4fceac791c4b4bcba80f05dc8ff31f2f",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000048/validation.json",
+            "sha256": "52ba308f2e47608892bcc6f43c0f58d0babcdd3cae80094f5ce7d8df8a5f99ef"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000048/commit.json",
+          "commit_sha256": "2bfbed0448d32904a208191c3f898fb13534d8143e3463eb32d3ecd0eb3cdf3e"
+        },
+        {
+          "seed": 49,
+          "raw_episode_id": "0a92c575029547fd878299ca7f911fb0",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000049/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000049/raw/episode-0a92c575029547fd878299ca7f911fb0",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000049/validation.json",
+            "sha256": "17313aebad1dab2c8e2afbce65b86d85bfe85dffdba1f898dd145da409ff36a8"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000049/commit.json",
+          "commit_sha256": "ae073034ae47ccb586831ab5935e2b731e9156474b35249ea86aca555ec79130"
+        },
+        {
+          "seed": 50,
+          "raw_episode_id": "8bd570c15cc64bba84d6daf00a7db0fd",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000050/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000050/raw/episode-8bd570c15cc64bba84d6daf00a7db0fd",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000050/validation.json",
+            "sha256": "27491e88658843af9fb549636400b933d3a393d01de8673c0a31668f922b3a25"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000050/commit.json",
+          "commit_sha256": "36da762ed6f437681cef481275da20d593e986a161f5687e7fb731d5c272324b"
+        },
+        {
+          "seed": 52,
+          "raw_episode_id": "0bcf3dca77b5496d9159289a6ae11f1a",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000052/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000052/raw/episode-0bcf3dca77b5496d9159289a6ae11f1a",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000052/validation.json",
+            "sha256": "34aceca548e5d4a73160b8b69c60f827d089d29c41cad489371c2534aedc9b4a"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000052/commit.json",
+          "commit_sha256": "767b16c575e4861e6483dec85af26909af9b79808509dc91de4914fa97328372"
+        },
+        {
+          "seed": 53,
+          "raw_episode_id": "d53b545004db4c7f8791a51a9158df7f",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000053/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000053/raw/episode-d53b545004db4c7f8791a51a9158df7f",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000053/validation.json",
+            "sha256": "69f3287b8dac16faa6f025306fa6578cc341f3ccbd47caf463d19199d79595f6"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000053/commit.json",
+          "commit_sha256": "1ba39068eb608661158c67a822eb8e714707c98c115be09029e362d5a9eef178"
+        },
+        {
+          "seed": 54,
+          "raw_episode_id": "978681b3be384c20a963eb34abe1718c",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000054/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000054/raw/episode-978681b3be384c20a963eb34abe1718c",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000054/validation.json",
+            "sha256": "5b18e4524fdb0648d5c06d29f249b1dda1cba2bab4c0399741e78fbc3b804ab4"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000054/commit.json",
+          "commit_sha256": "193b96ab451517a9380f8f593891d2668e843b8f40f8294bb7a31cc81bc8293c"
+        },
+        {
+          "seed": 55,
+          "raw_episode_id": "37709a3989664c8097db1f52438a0b9b",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000055/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000055/raw/episode-37709a3989664c8097db1f52438a0b9b",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000055/validation.json",
+            "sha256": "8d9d663ecf8ecd52aa85ccfadcaac1ab221e8810b043622295eea230dfa6a419"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000055/commit.json",
+          "commit_sha256": "52a53a77f4c5f8bfe13be799122c37e3dac364d5fa34ebb82adb0a2e9f9a4e4b"
+        },
+        {
+          "seed": 57,
+          "raw_episode_id": "40e0f8b9589343e3aeb0febbed065fd1",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000057/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000057/raw/episode-40e0f8b9589343e3aeb0febbed065fd1",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000057/validation.json",
+            "sha256": "136f2fe544a9a637bd2608b3f5548df167d575d3500c9814513e25e70304011a"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000057/commit.json",
+          "commit_sha256": "c787f74c424496549b0f55f5734da03bf10b410d78a5a287376b8328ee792098"
+        },
+        {
+          "seed": 58,
+          "raw_episode_id": "4eb3b55a00ef460091db0736fc5313ee",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000058/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000058/raw/episode-4eb3b55a00ef460091db0736fc5313ee",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000058/validation.json",
+            "sha256": "02bc1f0a166f21f72299760d2110b0a2c94b5f9e4a456a73797ecd6e69db49ec"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000058/commit.json",
+          "commit_sha256": "89ff9ac2618fcb49c8b6e6c1519fb5255e691529cc43153dd7850c4c918fe648"
+        },
+        {
+          "seed": 59,
+          "raw_episode_id": "619e748f362a47faa6771536fe053f2f",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000059/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000059/raw/episode-619e748f362a47faa6771536fe053f2f",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000059/validation.json",
+            "sha256": "0fed1466f0cbcc30fddaa89d9d891412d062bc923a8100d00d993fdbda6fbeb1"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000059/commit.json",
+          "commit_sha256": "6c9bf7316ee92d700abcb2e430a0b4a43f93c12bb0ef688c2e377aa548e7f649"
+        },
+        {
+          "seed": 60,
+          "raw_episode_id": "7526aaa100414ad9afde62a2cfcd1f99",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000060/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000060/raw/episode-7526aaa100414ad9afde62a2cfcd1f99",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000060/validation.json",
+            "sha256": "fba72c8937b6a13d34d840f85de6ab88358ee7a3c5661d50980ecea0f55ba564"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000060/commit.json",
+          "commit_sha256": "958d592c0ce8925ab1d21cf9b035700590afa38dca4b694b11be78407e491009"
+        },
+        {
+          "seed": 61,
+          "raw_episode_id": "d65b8874e6984d208759d7f8b91c060d",
+          "success_original": true,
+          "strategy_valid": true,
+          "dataset_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000061/dataset",
+          "raw_directory": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000061/raw/episode-d65b8874e6984d208759d7f8b91c060d",
+          "validation_receipt": {
+            "path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000061/validation.json",
+            "sha256": "f64d81112e72476500b315d387cb29963533bb7acedda9cf3dc80b6ad2e45ed6"
+          },
+          "commit_path": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000061/commit.json",
+          "commit_sha256": "4710fb4efbb9a50dfa92e97edc0064e3bc31e6b2a8c4aa5d09dea93f96364199"
+        }
+      ],
+      "updated_at": "2026-12-05T23:46:21+09:00"
+    }
+  }
+}

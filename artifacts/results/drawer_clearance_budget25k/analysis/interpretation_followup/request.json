@@ -1,0 +1,46 @@
+{
+  "schema": "training-budget-interpretation-followup-v1",
+  "created_at": "2026-12-06T06:57:43.701498+00:00",
+  "run": "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206",
+  "request": "평가가 모두 끝나면 성능 차이가 생긴 이유를 포함하여 HTML에 정리",
+  "dependency": "original pipeline complete;250 evaluations;10 validated tasks;base analysis PASS",
+  "outputs": [
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/report_with_interpretation.html",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/interpretation.json"
+  ],
+  "scope": [
+    "paired per-task and aggregate outcomes",
+    "training loss and learning-rate graphs",
+    "verified sample exposure and unique anchor coverage",
+    "observed failure details versus causal hypotheses",
+    "step-budget/learning-rate confounding and other limits"
+  ],
+  "source_sha256": {
+    "/home/jm/robot_sim/vla/wait_training_budget_report.py": "74169326203245fa539e84ad9a9402d6279182bb6c6073d69abe85472a89c942",
+    "/home/jm/robot_sim/vla/postprocess_training_budget.py": "8c10d2829deaf169f9977070f5b9233026b66f74cb342143d260748658f75baf",
+    "/home/jm/robot_sim/vla/test_postprocess_training_budget.py": "bb1ce0f3109522d6ecdadda7a29496b1ed9f65646fd8958c8d1aeb974f5c2860",
+    "/home/jm/robot_sim/vla/strategy_replacement_io.py": "b61745060c1d44e60a678e98634828c2f206e8c96a73e914a282088f53c7a22b",
+    "/home/jm/robot_sim/vla/task_balanced_sampler.py": "675e176d91d54328084c4c21518d9fdd45ac79a431f0026fdf42243ccd610fd8",
+    "/home/jm/robot_sim/vla/analyze_strategy_replacement.py": "21fa990857c27092110b4f070d7f388b078c8e7fa91dde62259fd99e01466ef3",
+    "/home/jm/robot_sim/vla/prepare_drawer_budget25k.py": "d5e1f2e8b2de629b3935b7d0baa59da9a730022ddd59b9b8c37e19ed00c30333"
+  },
+  "input_sha256": {
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/immutable_manifest.json": "6696d7f176f053c27d25fc8df7a2a5f60f69f30beb4f2dd430f07ad877686a0e",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/experiment_protocol.json": "84c42d43319dd006975cb5814a13d37cb350733ec19b238b0a26d1947de34d60",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/train/metrics.jsonl": "6c1cecfff2679b5a0532f4c51e62318552723053b23f9f8c0bfb8334bd87e069",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/metrics.jsonl": "b33e4ea24fddbcd072d204faf25fbeeea08e049f58f0443d8b8365be0470de56",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/analysis/comparison.json": "c28c409580a15b5654883b4ecd188b4d6defb275ee5df8a429dc19077ece5946",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/training_curves/summary.json": "4b2642a3306b7e0e0b4f0a5b877fa11b046f64b1c38b6c770252a686ad024e43",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/training_curves/training_25k_vs_100k.png": "148b7be070f4fc7c5b2eada8dbbdb521ce8cb86753ba24f5bb4c46574972263a",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/checks/postprocess_tests.log": "5885c4b882cdd39b8b0f8b206d83f09f117f742d0d34ff2a1d7b3f135c7d4ad3",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/interpretation_followup/watcher_checks.json": "7df12f739dd70eeb8873eba8f39ebd13f03d56c9e94100dabdc1d26e26151efd",
+    "/home/jm/robot_sim/vla/runs/drawer_clearance_budget25k_20261206/analysis/interpretation_followup/anchor_coverage_check.json": "53628a97fd93391a14a611843b1d9bdac34d133b156a69fd6d7c88210e6f7792"
+  },
+  "checks": {
+    "postprocess_tests": 4,
+    "watcher_completion_gates": 4,
+    "actual_sample_chain_and_anchor_helper": "PASS"
+  },
+  "gpu_work": false,
+  "additional_training_or_evaluation": false
+}
