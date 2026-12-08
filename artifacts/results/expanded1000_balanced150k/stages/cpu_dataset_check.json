@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "stage": "cpu_dataset_check",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/vla/train_expanded1000.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207",
+    "--cpu-check"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/logs/cpu_dataset_check_attempt01.log",
+  "log_sha256": "f54adbbaeb20ba427f69a6fe06bc14ecff9bb7d26bd297f6487a69619916ca0f",
+  "finished_at": "2026-12-07T23:01:28+09:00",
+  "elapsed_seconds": 22.552744821994565,
+  "peak_gpu_mib": 0
+}

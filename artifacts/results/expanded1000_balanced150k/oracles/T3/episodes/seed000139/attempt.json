@@ -1,0 +1,274 @@
+{
+  "task": "T3",
+  "seed": 139,
+  "status": "ready_to_export",
+  "success_original": true,
+  "final_raw_predicate": true,
+  "strategy_report": {
+    "schema": "side-grasp-strategy-v1",
+    "task": "T3",
+    "strategy": "horizontal_side_ketchup",
+    "passed": true,
+    "status": "PASS",
+    "success_original": true,
+    "objects": {
+      "ketchup": {
+        "status": "PASS",
+        "side": "left",
+        "approach_pass": true,
+        "grasp_orientation_pass": true,
+        "held_evidence_pass": true,
+        "release_pass": true,
+        "approach_distance_m": 0.09963120722236014,
+        "approach_alignment_cos": 0.9999939902712368,
+        "measured_insertion_pitch_deg": 0.1970058184763321,
+        "requested_pitch_deg": -0.0,
+        "grasp_pitch_median_deg": 0.046438165485372114,
+        "grasp_pitch_max_error_deg": 0.04885468119376662,
+        "grasp_orientation_frames": 18,
+        "max_object_lift_m": 0.30640925971902777,
+        "held_frames": 130,
+        "max_held_consecutive": 130,
+        "geometry": {
+          "task": "T3",
+          "side": "left",
+          "strategy": "horizontal_side_ketchup",
+          "object_initial_center": [
+            0.49334200721841315,
+            0.3262445486385874,
+            0.7995724128228181
+          ],
+          "size": [
+            0.06749686631795493,
+            0.04485656932825788,
+            0.1576692015301473
+          ],
+          "grasp": [
+            0.47834200721841313,
+            0.3262445486385874,
+            0.8095724128228181
+          ],
+          "pregrasp": [
+            0.37834200721841316,
+            0.3262445486385874,
+            0.8095724128228181
+          ],
+          "safe": [
+            0.37834200721841316,
+            0.3262445486385874,
+            0.9295724128228181
+          ],
+          "rotation": [
+            [
+              -0.0,
+              0.0,
+              -1.0
+            ],
+            [
+              -1.0,
+              0.0,
+              -0.0
+            ],
+            [
+              -0.0,
+              1.0,
+              -0.0
+            ]
+          ],
+          "approach": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "closing_axis": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "downward_pitch_deg": -0.0,
+          "approach_distance_m": 0.1,
+          "horizontal_width_bound_m": 0.08104282062369673,
+          "open_gripper_width_m": 0.09,
+          "grasp_front_bias_m": 0.015,
+          "top_down_fallback": false
+        }
+      }
+    },
+    "top_down_grasp_fallback": false,
+    "evidence": "Measured TCP insertion/orientation and sustained object-to-TCP co-lift; command-close alone is not held evidence.",
+    "thresholds": {
+      "minimum_insertion_m": 0.04,
+      "maximum_direction_error_deg": 25.0,
+      "maximum_grasp_pitch_error_deg": 20.0,
+      "minimum_lift_m": 0.045,
+      "maximum_hold_offset_change_m": 0.035,
+      "minimum_consecutive_held_frames": 8
+    }
+  },
+  "self_contacts": {},
+  "scene_contacts": {},
+  "frames": 413,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000139/raw/episode-51132476b1a842a8b1878cd4f8908928",
+  "failure_stage": null,
+  "error": null,
+  "moves": [
+    [
+      "ketchup:approach_high",
+      0.0108,
+      0.079,
+      []
+    ],
+    [
+      "ketchup:align_side",
+      0.0006,
+      0.001,
+      []
+    ],
+    [
+      "ketchup:insert_side",
+      0.0005,
+      0.001,
+      []
+    ],
+    [
+      "ketchup:lift_back",
+      0.0005,
+      0.001,
+      []
+    ],
+    [
+      "ketchup:lift",
+      0.0005,
+      0.001,
+      []
+    ],
+    [
+      "ketchup:carry_ready",
+      0.0002,
+      0.001,
+      []
+    ],
+    [
+      "ketchup:lift_clear",
+      0.0003,
+      0.001,
+      []
+    ],
+    [
+      "ketchup:carry",
+      0.0011,
+      0.002,
+      []
+    ],
+    [
+      "ketchup:place_above_rim",
+      0.0009,
+      0.002,
+      []
+    ],
+    [
+      "ketchup:release_up",
+      0.0012,
+      0.002,
+      []
+    ]
+  ],
+  "notes": {
+    "strategy_schema": "side-grasp-strategy-v1",
+    "strategy": "horizontal_side_ketchup",
+    "top_down_grasp_fallback": false,
+    "grasp_geometry": {
+      "ketchup": {
+        "task": "T3",
+        "side": "left",
+        "strategy": "horizontal_side_ketchup",
+        "object_initial_center": [
+          0.49334200721841315,
+          0.3262445486385874,
+          0.7995724128228181
+        ],
+        "size": [
+          0.06749686631795493,
+          0.04485656932825788,
+          0.1576692015301473
+        ],
+        "grasp": [
+          0.47834200721841313,
+          0.3262445486385874,
+          0.8095724128228181
+        ],
+        "pregrasp": [
+          0.37834200721841316,
+          0.3262445486385874,
+          0.8095724128228181
+        ],
+        "safe": [
+          0.37834200721841316,
+          0.3262445486385874,
+          0.9295724128228181
+        ],
+        "rotation": [
+          [
+            -0.0,
+            0.0,
+            -1.0
+          ],
+          [
+            -1.0,
+            0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            1.0,
+            -0.0
+          ]
+        ],
+        "approach": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "closing_axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "downward_pitch_deg": -0.0,
+        "approach_distance_m": 0.1,
+        "horizontal_width_bound_m": 0.08104282062369673,
+        "open_gripper_width_m": 0.09,
+        "grasp_front_bias_m": 0.015,
+        "top_down_fallback": false
+      }
+    },
+    "release_geometry": {
+      "ketchup": {
+        "lift": [
+          0.366105298185139,
+          0.30282911872917295,
+          1.1237055187520846
+        ],
+        "carry": [
+          0.5714026171380756,
+          0.11839707818571629,
+          1.1237055187520846
+        ],
+        "release": [
+          0.5714026171380756,
+          0.11839707818571629,
+          1.0837055187520845
+        ],
+        "object_goal": [
+          0.5659273365824027,
+          0.11598247540749981,
+          1.0655842931951263
+        ],
+        "object_radius_bound_m": 0.08863903751423366,
+        "rim_top_z": 0.9419452556808927
+      }
+    }
+  },
+  "wall_seconds": 21.75,
+  "finished_at": "2026-12-07T13:25:34+09:00"
+}

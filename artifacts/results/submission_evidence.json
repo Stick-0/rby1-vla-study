@@ -1,5 +1,5 @@
 {
-  "schema": "assignment-submission-evidence-v1",
+  "schema": "assignment-submission-evidence-v2",
   "evidence_purpose": "assignment reporting",
   "generation": {
     "method": "CPU standard-library recalculation from existing published evidence",
@@ -77,11 +77,11 @@
     "total_episodes": 500
   },
   "reported_final_model": {
-    "experiment": "drawer_clearance_balanced",
-    "training_updates": 100000,
-    "reason": "best recorded aggregate success among the four reported runs",
-    "evaluation_requirement_complete": false,
-    "actual_evaluation_episodes": 250,
+    "experiment": "expanded1000_balanced150k",
+    "training_updates": 150000,
+    "reason": "latest completed model with full50/task public validation; observed common25 improvement over parent is small and not statistically conclusive",
+    "evaluation_requirement_complete": true,
+    "actual_evaluation_episodes": 500,
     "required_evaluation_episodes": 500,
     "missing_episodes_not_inferred_or_filled": true
   },
@@ -893,7 +893,7 @@
           }
         },
         "interpretation": "published heuristic/proxy stage labels; not confirmed physical causes; classifier versions may differ across historical experiments",
-        "denominator_warning": "baseline has 500 trials; later runs have 250. Do not compare their raw failure counts as equal exposure."
+        "denominator_warning": "Baseline and expanded150k each have 500 trials; historical intermediate runs have 250. Match task/seed exposure before comparing counts."
       }
     },
     "strategy_replacement": {
@@ -1708,7 +1708,7 @@
           }
         },
         "interpretation": "published heuristic/proxy stage labels; not confirmed physical causes; classifier versions may differ across historical experiments",
-        "denominator_warning": "baseline has 500 trials; later runs have 250. Do not compare their raw failure counts as equal exposure."
+        "denominator_warning": "Baseline and expanded150k each have 500 trials; historical intermediate runs have 250. Match task/seed exposure before comparing counts."
       }
     },
     "drawer_clearance_budget25k": {
@@ -2566,7 +2566,7 @@
           }
         },
         "interpretation": "published heuristic/proxy stage labels; not confirmed physical causes; classifier versions may differ across historical experiments",
-        "denominator_warning": "baseline has 500 trials; later runs have 250. Do not compare their raw failure counts as equal exposure."
+        "denominator_warning": "Baseline and expanded150k each have 500 trials; historical intermediate runs have 250. Match task/seed exposure before comparing counts."
       }
     },
     "drawer_clearance_balanced": {
@@ -3414,12 +3414,852 @@
           }
         },
         "interpretation": "published heuristic/proxy stage labels; not confirmed physical causes; classifier versions may differ across historical experiments",
-        "denominator_warning": "baseline has 500 trials; later runs have 250. Do not compare their raw failure counts as equal exposure."
+        "denominator_warning": "Baseline and expanded150k each have 500 trials; historical intermediate runs have 250. Match task/seed exposure before comparing counts."
+      }
+    },
+    "expanded1000_balanced150k": {
+      "evaluation_status_as_run": "complete",
+      "statistics": {
+        "episodes": 500,
+        "successes": 438,
+        "failures": 62,
+        "micro_success_rate": 0.876,
+        "macro_mean_success_rate": 0.876,
+        "macro_mean_percent": 87.6,
+        "task_population_sd": 0.13410443691392165,
+        "task_population_sd_percentage_points": 13.410443691392166,
+        "dispersion_definition": {
+          "unit": "success rate across the ten task means",
+          "task_count": 10,
+          "ddof": 0,
+          "formula": "sqrt(sum((task_success_rate - macro_mean)^2) / 10)",
+          "interpretation": "between-task dispersion, not repeated-training-seed SD or uncertainty of the mean",
+          "repeated_training_seed_sd": null
+        },
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 50,
+            "successes": 49,
+            "failures": 1,
+            "success_rate": 0.98
+          },
+          {
+            "task": "T2",
+            "episodes": 50,
+            "successes": 47,
+            "failures": 3,
+            "success_rate": 0.94
+          },
+          {
+            "task": "T3",
+            "episodes": 50,
+            "successes": 46,
+            "failures": 4,
+            "success_rate": 0.92
+          },
+          {
+            "task": "T4",
+            "episodes": 50,
+            "successes": 38,
+            "failures": 12,
+            "success_rate": 0.76
+          },
+          {
+            "task": "T5",
+            "episodes": 50,
+            "successes": 48,
+            "failures": 2,
+            "success_rate": 0.96
+          },
+          {
+            "task": "T6",
+            "episodes": 50,
+            "successes": 50,
+            "failures": 0,
+            "success_rate": 1.0
+          },
+          {
+            "task": "T7",
+            "episodes": 50,
+            "successes": 33,
+            "failures": 17,
+            "success_rate": 0.66
+          },
+          {
+            "task": "T8",
+            "episodes": 50,
+            "successes": 49,
+            "failures": 1,
+            "success_rate": 0.98
+          },
+          {
+            "task": "T9",
+            "episodes": 50,
+            "successes": 31,
+            "failures": 19,
+            "success_rate": 0.62
+          },
+          {
+            "task": "T10",
+            "episodes": 50,
+            "successes": 47,
+            "failures": 3,
+            "success_rate": 0.94
+          }
+        ]
+      },
+      "assignment_seed_coverage": {
+        "required_episodes": 500,
+        "actual_episodes": 500,
+        "complete": true,
+        "missing_episodes": 0,
+        "tasks": [
+          {
+            "task": "T1",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T2",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T3",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T4",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T5",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T6",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T7",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T8",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T9",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          },
+          {
+            "task": "T10",
+            "required_episodes": 50,
+            "actual_episodes": 50,
+            "actual_seeds": [
+              100000,
+              100001,
+              100002,
+              100003,
+              100004,
+              100005,
+              100006,
+              100007,
+              100008,
+              100009,
+              100010,
+              100011,
+              100012,
+              100013,
+              100014,
+              100015,
+              100016,
+              100017,
+              100018,
+              100019,
+              100020,
+              100021,
+              100022,
+              100023,
+              100024,
+              100025,
+              100026,
+              100027,
+              100028,
+              100029,
+              100030,
+              100031,
+              100032,
+              100033,
+              100034,
+              100035,
+              100036,
+              100037,
+              100038,
+              100039,
+              100040,
+              100041,
+              100042,
+              100043,
+              100044,
+              100045,
+              100046,
+              100047,
+              100048,
+              100049
+            ],
+            "missing_seeds": [],
+            "unexpected_seeds": [],
+            "complete": true
+          }
+        ]
+      },
+      "training": {
+        "updates": 150000,
+        "batch_size": 16,
+        "training_seed": 1000,
+        "recorded_training_seed_count": 1,
+        "dataset_episodes": 1000,
+        "dataset_frames": 453175,
+        "optimizer": {
+          "type": "adamw",
+          "lr": 0.0001,
+          "weight_decay": 1e-10,
+          "grad_clip_norm": 10.0,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08
+        },
+        "scheduler": {
+          "type": "cosine_decay_with_warmup",
+          "num_warmup_steps": 1000,
+          "num_decay_steps": 150000,
+          "peak_lr": 0.0001,
+          "decay_lr": 2.5e-06
+        },
+        "chunk_size": 50,
+        "n_action_steps": 50,
+        "action_representation": "absolute_joint_targets_v1",
+        "initial_policy": "/home/jm/.cache/huggingface/hub/models--lerobot--smolvla_base/snapshots/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+        "recorded_model_sha256": "7e6b7ff09207f970878b2db2e45237721f9a918d9b4268451ec2b734690ed82b",
+        "sampled_anchor_exposures": 2400000,
+        "exposure_note": "update count times batch size; repeated sampled anchors, not unique demonstrations or exact epochs",
+        "task_balanced_sampling_record": {
+          "schema": "task-balanced-frame-stream-v1",
+          "sampler": {
+            "schema": "task-balanced-frame-stream-v1",
+            "seed": 1000,
+            "rng": "numpy.PCG64(SeedSequence([seed, global_block_index]))",
+            "numpy_version": "1.26.0",
+            "task_block_size": 10,
+            "within_task": "uniform eligible frames with replacement",
+            "total_samples": 2400000,
+            "eligible_frame_counts": {
+              "0": 26314,
+              "1": 25446,
+              "2": 41683,
+              "3": 44800,
+              "4": 40600,
+              "5": 21400,
+              "6": 82632,
+              "7": 28321,
+              "8": 50781,
+              "9": 91198
+            },
+            "eligible_pool_sha256": "becc3edaa7600cf0d6721e789365f287992ce67979ac00148be162621919d39d",
+            "drop_n_first_frames": 0,
+            "drop_n_last_frames": 0,
+            "resume": "start at checkpoint completed_updates * batch_size; prefetch does not advance consumed cursor"
+          },
+          "batch_size": 16,
+          "consumed_samples": 2400000,
+          "task_sample_counts": [
+            240000,
+            240000,
+            240000,
+            240000,
+            240000,
+            240000,
+            240000,
+            240000,
+            240000,
+            240000
+          ],
+          "actual_index_chain_sha256": "c029c50db9df5775649d77b59a36a6422f6a0f418fe67e8bb8ebe2e9bde59d37"
+        },
+        "configuration_source": "artifacts/results/expanded1000_balanced150k/train/checkpoints/150000/pretrained_model/train_config.json"
+      },
+      "evaluation_horizon_steps_by_task": {
+        "T1": 542,
+        "T2": 528,
+        "T3": 760,
+        "T4": 516,
+        "T5": 812,
+        "T6": 428,
+        "T7": 1254,
+        "T8": 594,
+        "T9": 1044,
+        "T10": 1296
+      },
+      "failure_stages": {
+        "source": "artifacts/results/expanded1000_balanced150k/analysis/comparison.json",
+        "selector": "tasks[Tn].failure_details.expanded150k50",
+        "evaluation_episodes": 500,
+        "labelled_failures": 62,
+        "counts": {
+          "grasp": 25,
+          "place": 28,
+          "timeout": 1,
+          "transport": 8
+        },
+        "tasks": {
+          "T1": {
+            "grasp": 1
+          },
+          "T2": {
+            "grasp": 1,
+            "transport": 2
+          },
+          "T3": {
+            "grasp": 4
+          },
+          "T4": {
+            "place": 12
+          },
+          "T5": {
+            "place": 2
+          },
+          "T6": {},
+          "T7": {
+            "grasp": 15,
+            "transport": 2
+          },
+          "T8": {
+            "transport": 1
+          },
+          "T9": {
+            "grasp": 2,
+            "place": 14,
+            "timeout": 1,
+            "transport": 2
+          },
+          "T10": {
+            "grasp": 2,
+            "transport": 1
+          }
+        },
+        "interpretation": "published heuristic/proxy stage labels; not confirmed physical causes; classifier versions may differ across historical experiments",
+        "denominator_warning": "Baseline and expanded150k each have 500 trials; historical intermediate runs have 250. Match task/seed exposure before comparing counts."
       }
     }
   },
   "paired_comparisons": {
-    "baseline_to_final_common25": {
+    "baseline_to_100k_common25": {
       "left": "baseline",
       "right": "drawer_clearance_balanced",
       "common_seeds_per_task": [
@@ -4153,7 +4993,7 @@
       },
       "inference_limit": "fixed trained models on reused evaluation layouts; unadjusted paired test, not repeated-training-seed uncertainty or an independent holdout"
     },
-    "strategy_v3_to_final": {
+    "strategy_v3_to_100k": {
       "left": "strategy_replacement",
       "right": "drawer_clearance_balanced",
       "common_seeds_per_task": [
@@ -4519,6 +5359,765 @@
         ]
       },
       "inference_limit": "fixed trained models on reused evaluation layouts; unadjusted paired test, not repeated-training-seed uncertainty or an independent holdout"
+    },
+    "parent100k_to_expanded150k_common25": {
+      "left": "drawer_clearance_balanced",
+      "right": "expanded1000_balanced150k",
+      "common_seeds_per_task": [
+        100000,
+        100001,
+        100002,
+        100003,
+        100004,
+        100005,
+        100006,
+        100007,
+        100008,
+        100009,
+        100010,
+        100011,
+        100012,
+        100013,
+        100014,
+        100015,
+        100016,
+        100017,
+        100018,
+        100019,
+        100020,
+        100021,
+        100022,
+        100023,
+        100024
+      ],
+      "combined": {
+        "episodes": 250,
+        "left_successes": 213,
+        "right_successes": 219,
+        "left_rate": 0.852,
+        "right_rate": 0.876,
+        "difference_percentage_points": 2.4,
+        "failure_to_success": 24,
+        "success_to_failure": 18,
+        "both_success": 195,
+        "both_failure": 13,
+        "mcnemar_exact_two_sided_p": 0.44079906734259566
+      },
+      "tasks": [
+        {
+          "task": "T1",
+          "episodes": 25,
+          "left_successes": 22,
+          "right_successes": 24,
+          "left_rate": 0.88,
+          "right_rate": 0.96,
+          "difference_percentage_points": 8.0,
+          "failure_to_success": 2,
+          "success_to_failure": 0,
+          "both_success": 22,
+          "both_failure": 1,
+          "mcnemar_exact_two_sided_p": 0.5
+        },
+        {
+          "task": "T2",
+          "episodes": 25,
+          "left_successes": 23,
+          "right_successes": 23,
+          "left_rate": 0.92,
+          "right_rate": 0.92,
+          "difference_percentage_points": 0.0,
+          "failure_to_success": 1,
+          "success_to_failure": 1,
+          "both_success": 22,
+          "both_failure": 1,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        {
+          "task": "T3",
+          "episodes": 25,
+          "left_successes": 23,
+          "right_successes": 23,
+          "left_rate": 0.92,
+          "right_rate": 0.92,
+          "difference_percentage_points": 0.0,
+          "failure_to_success": 2,
+          "success_to_failure": 2,
+          "both_success": 21,
+          "both_failure": 0,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        {
+          "task": "T4",
+          "episodes": 25,
+          "left_successes": 21,
+          "right_successes": 19,
+          "left_rate": 0.84,
+          "right_rate": 0.76,
+          "difference_percentage_points": -8.0,
+          "failure_to_success": 2,
+          "success_to_failure": 4,
+          "both_success": 17,
+          "both_failure": 2,
+          "mcnemar_exact_two_sided_p": 0.6875
+        },
+        {
+          "task": "T5",
+          "episodes": 25,
+          "left_successes": 23,
+          "right_successes": 25,
+          "left_rate": 0.92,
+          "right_rate": 1.0,
+          "difference_percentage_points": 8.0,
+          "failure_to_success": 2,
+          "success_to_failure": 0,
+          "both_success": 23,
+          "both_failure": 0,
+          "mcnemar_exact_two_sided_p": 0.5
+        },
+        {
+          "task": "T6",
+          "episodes": 25,
+          "left_successes": 25,
+          "right_successes": 25,
+          "left_rate": 1.0,
+          "right_rate": 1.0,
+          "difference_percentage_points": 0.0,
+          "failure_to_success": 0,
+          "success_to_failure": 0,
+          "both_success": 25,
+          "both_failure": 0,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        {
+          "task": "T7",
+          "episodes": 25,
+          "left_successes": 13,
+          "right_successes": 19,
+          "left_rate": 0.52,
+          "right_rate": 0.76,
+          "difference_percentage_points": 24.0,
+          "failure_to_success": 10,
+          "success_to_failure": 4,
+          "both_success": 9,
+          "both_failure": 2,
+          "mcnemar_exact_two_sided_p": 0.1795654296875
+        },
+        {
+          "task": "T8",
+          "episodes": 25,
+          "left_successes": 25,
+          "right_successes": 25,
+          "left_rate": 1.0,
+          "right_rate": 1.0,
+          "difference_percentage_points": 0.0,
+          "failure_to_success": 0,
+          "success_to_failure": 0,
+          "both_success": 25,
+          "both_failure": 0,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        {
+          "task": "T9",
+          "episodes": 25,
+          "left_successes": 15,
+          "right_successes": 14,
+          "left_rate": 0.6,
+          "right_rate": 0.56,
+          "difference_percentage_points": -4.0,
+          "failure_to_success": 4,
+          "success_to_failure": 5,
+          "both_success": 10,
+          "both_failure": 6,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        {
+          "task": "T10",
+          "episodes": 25,
+          "left_successes": 23,
+          "right_successes": 22,
+          "left_rate": 0.92,
+          "right_rate": 0.88,
+          "difference_percentage_points": -4.0,
+          "failure_to_success": 1,
+          "success_to_failure": 2,
+          "both_success": 21,
+          "both_failure": 1,
+          "mcnemar_exact_two_sided_p": 1.0
+        }
+      ],
+      "left_common_subset": {
+        "episodes": 250,
+        "successes": 213,
+        "failures": 37,
+        "micro_success_rate": 0.852,
+        "macro_mean_success_rate": 0.852,
+        "macro_mean_percent": 85.2,
+        "task_population_sd": 0.15393505123915086,
+        "task_population_sd_percentage_points": 15.393505123915086,
+        "dispersion_definition": {
+          "unit": "success rate across the ten task means",
+          "task_count": 10,
+          "ddof": 0,
+          "formula": "sqrt(sum((task_success_rate - macro_mean)^2) / 10)",
+          "interpretation": "between-task dispersion, not repeated-training-seed SD or uncertainty of the mean",
+          "repeated_training_seed_sd": null
+        },
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 25,
+            "successes": 22,
+            "failures": 3,
+            "success_rate": 0.88
+          },
+          {
+            "task": "T2",
+            "episodes": 25,
+            "successes": 23,
+            "failures": 2,
+            "success_rate": 0.92
+          },
+          {
+            "task": "T3",
+            "episodes": 25,
+            "successes": 23,
+            "failures": 2,
+            "success_rate": 0.92
+          },
+          {
+            "task": "T4",
+            "episodes": 25,
+            "successes": 21,
+            "failures": 4,
+            "success_rate": 0.84
+          },
+          {
+            "task": "T5",
+            "episodes": 25,
+            "successes": 23,
+            "failures": 2,
+            "success_rate": 0.92
+          },
+          {
+            "task": "T6",
+            "episodes": 25,
+            "successes": 25,
+            "failures": 0,
+            "success_rate": 1.0
+          },
+          {
+            "task": "T7",
+            "episodes": 25,
+            "successes": 13,
+            "failures": 12,
+            "success_rate": 0.52
+          },
+          {
+            "task": "T8",
+            "episodes": 25,
+            "successes": 25,
+            "failures": 0,
+            "success_rate": 1.0
+          },
+          {
+            "task": "T9",
+            "episodes": 25,
+            "successes": 15,
+            "failures": 10,
+            "success_rate": 0.6
+          },
+          {
+            "task": "T10",
+            "episodes": 25,
+            "successes": 23,
+            "failures": 2,
+            "success_rate": 0.92
+          }
+        ]
+      },
+      "right_common_subset": {
+        "episodes": 250,
+        "successes": 219,
+        "failures": 31,
+        "micro_success_rate": 0.876,
+        "macro_mean_success_rate": 0.876,
+        "macro_mean_percent": 87.6,
+        "task_population_sd": 0.13558761005342632,
+        "task_population_sd_percentage_points": 13.558761005342632,
+        "dispersion_definition": {
+          "unit": "success rate across the ten task means",
+          "task_count": 10,
+          "ddof": 0,
+          "formula": "sqrt(sum((task_success_rate - macro_mean)^2) / 10)",
+          "interpretation": "between-task dispersion, not repeated-training-seed SD or uncertainty of the mean",
+          "repeated_training_seed_sd": null
+        },
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 25,
+            "successes": 24,
+            "failures": 1,
+            "success_rate": 0.96
+          },
+          {
+            "task": "T2",
+            "episodes": 25,
+            "successes": 23,
+            "failures": 2,
+            "success_rate": 0.92
+          },
+          {
+            "task": "T3",
+            "episodes": 25,
+            "successes": 23,
+            "failures": 2,
+            "success_rate": 0.92
+          },
+          {
+            "task": "T4",
+            "episodes": 25,
+            "successes": 19,
+            "failures": 6,
+            "success_rate": 0.76
+          },
+          {
+            "task": "T5",
+            "episodes": 25,
+            "successes": 25,
+            "failures": 0,
+            "success_rate": 1.0
+          },
+          {
+            "task": "T6",
+            "episodes": 25,
+            "successes": 25,
+            "failures": 0,
+            "success_rate": 1.0
+          },
+          {
+            "task": "T7",
+            "episodes": 25,
+            "successes": 19,
+            "failures": 6,
+            "success_rate": 0.76
+          },
+          {
+            "task": "T8",
+            "episodes": 25,
+            "successes": 25,
+            "failures": 0,
+            "success_rate": 1.0
+          },
+          {
+            "task": "T9",
+            "episodes": 25,
+            "successes": 14,
+            "failures": 11,
+            "success_rate": 0.56
+          },
+          {
+            "task": "T10",
+            "episodes": 25,
+            "successes": 22,
+            "failures": 3,
+            "success_rate": 0.88
+          }
+        ]
+      },
+      "inference_limit": "fixed trained models on reused evaluation layouts; unadjusted paired test, not repeated-training-seed uncertainty or an independent holdout"
+    },
+    "baseline_to_expanded150k_full50": {
+      "left": "baseline",
+      "right": "expanded1000_balanced150k",
+      "common_seeds_per_task": [
+        100000,
+        100001,
+        100002,
+        100003,
+        100004,
+        100005,
+        100006,
+        100007,
+        100008,
+        100009,
+        100010,
+        100011,
+        100012,
+        100013,
+        100014,
+        100015,
+        100016,
+        100017,
+        100018,
+        100019,
+        100020,
+        100021,
+        100022,
+        100023,
+        100024,
+        100025,
+        100026,
+        100027,
+        100028,
+        100029,
+        100030,
+        100031,
+        100032,
+        100033,
+        100034,
+        100035,
+        100036,
+        100037,
+        100038,
+        100039,
+        100040,
+        100041,
+        100042,
+        100043,
+        100044,
+        100045,
+        100046,
+        100047,
+        100048,
+        100049
+      ],
+      "combined": {
+        "episodes": 500,
+        "left_successes": 274,
+        "right_successes": 438,
+        "left_rate": 0.548,
+        "right_rate": 0.876,
+        "difference_percentage_points": 32.8,
+        "failure_to_success": 184,
+        "success_to_failure": 20,
+        "both_success": 254,
+        "both_failure": 42,
+        "mcnemar_exact_two_sided_p": 2.1315723269334445e-34
+      },
+      "tasks": [
+        {
+          "task": "T1",
+          "episodes": 50,
+          "left_successes": 41,
+          "right_successes": 49,
+          "left_rate": 0.82,
+          "right_rate": 0.98,
+          "difference_percentage_points": 16.0,
+          "failure_to_success": 8,
+          "success_to_failure": 0,
+          "both_success": 41,
+          "both_failure": 1,
+          "mcnemar_exact_two_sided_p": 0.0078125
+        },
+        {
+          "task": "T2",
+          "episodes": 50,
+          "left_successes": 24,
+          "right_successes": 47,
+          "left_rate": 0.48,
+          "right_rate": 0.94,
+          "difference_percentage_points": 46.0,
+          "failure_to_success": 23,
+          "success_to_failure": 0,
+          "both_success": 24,
+          "both_failure": 3,
+          "mcnemar_exact_two_sided_p": 2.384185791015625e-07
+        },
+        {
+          "task": "T3",
+          "episodes": 50,
+          "left_successes": 12,
+          "right_successes": 46,
+          "left_rate": 0.24,
+          "right_rate": 0.92,
+          "difference_percentage_points": 68.0,
+          "failure_to_success": 34,
+          "success_to_failure": 0,
+          "both_success": 12,
+          "both_failure": 4,
+          "mcnemar_exact_two_sided_p": 1.1641532182693481e-10
+        },
+        {
+          "task": "T4",
+          "episodes": 50,
+          "left_successes": 24,
+          "right_successes": 38,
+          "left_rate": 0.48,
+          "right_rate": 0.76,
+          "difference_percentage_points": 28.0,
+          "failure_to_success": 19,
+          "success_to_failure": 5,
+          "both_success": 19,
+          "both_failure": 7,
+          "mcnemar_exact_two_sided_p": 0.006610751152038574
+        },
+        {
+          "task": "T5",
+          "episodes": 50,
+          "left_successes": 40,
+          "right_successes": 48,
+          "left_rate": 0.8,
+          "right_rate": 0.96,
+          "difference_percentage_points": 16.0,
+          "failure_to_success": 10,
+          "success_to_failure": 2,
+          "both_success": 38,
+          "both_failure": 0,
+          "mcnemar_exact_two_sided_p": 0.03857421875
+        },
+        {
+          "task": "T6",
+          "episodes": 50,
+          "left_successes": 49,
+          "right_successes": 50,
+          "left_rate": 0.98,
+          "right_rate": 1.0,
+          "difference_percentage_points": 2.0,
+          "failure_to_success": 1,
+          "success_to_failure": 0,
+          "both_success": 49,
+          "both_failure": 0,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        {
+          "task": "T7",
+          "episodes": 50,
+          "left_successes": 8,
+          "right_successes": 33,
+          "left_rate": 0.16,
+          "right_rate": 0.66,
+          "difference_percentage_points": 50.0,
+          "failure_to_success": 28,
+          "success_to_failure": 3,
+          "both_success": 5,
+          "both_failure": 14,
+          "mcnemar_exact_two_sided_p": 4.649162292480469e-06
+        },
+        {
+          "task": "T8",
+          "episodes": 50,
+          "left_successes": 43,
+          "right_successes": 49,
+          "left_rate": 0.86,
+          "right_rate": 0.98,
+          "difference_percentage_points": 12.0,
+          "failure_to_success": 7,
+          "success_to_failure": 1,
+          "both_success": 42,
+          "both_failure": 0,
+          "mcnemar_exact_two_sided_p": 0.0703125
+        },
+        {
+          "task": "T9",
+          "episodes": 50,
+          "left_successes": 25,
+          "right_successes": 31,
+          "left_rate": 0.5,
+          "right_rate": 0.62,
+          "difference_percentage_points": 12.0,
+          "failure_to_success": 15,
+          "success_to_failure": 9,
+          "both_success": 16,
+          "both_failure": 10,
+          "mcnemar_exact_two_sided_p": 0.30745625495910645
+        },
+        {
+          "task": "T10",
+          "episodes": 50,
+          "left_successes": 8,
+          "right_successes": 47,
+          "left_rate": 0.16,
+          "right_rate": 0.94,
+          "difference_percentage_points": 78.0,
+          "failure_to_success": 39,
+          "success_to_failure": 0,
+          "both_success": 8,
+          "both_failure": 3,
+          "mcnemar_exact_two_sided_p": 3.637978807091713e-12
+        }
+      ],
+      "left_common_subset": {
+        "episodes": 500,
+        "successes": 274,
+        "failures": 226,
+        "micro_success_rate": 0.548,
+        "macro_mean_success_rate": 0.548,
+        "macro_mean_percent": 54.800000000000004,
+        "task_population_sd": 0.28791665460684973,
+        "task_population_sd_percentage_points": 28.791665460684975,
+        "dispersion_definition": {
+          "unit": "success rate across the ten task means",
+          "task_count": 10,
+          "ddof": 0,
+          "formula": "sqrt(sum((task_success_rate - macro_mean)^2) / 10)",
+          "interpretation": "between-task dispersion, not repeated-training-seed SD or uncertainty of the mean",
+          "repeated_training_seed_sd": null
+        },
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 50,
+            "successes": 41,
+            "failures": 9,
+            "success_rate": 0.82
+          },
+          {
+            "task": "T2",
+            "episodes": 50,
+            "successes": 24,
+            "failures": 26,
+            "success_rate": 0.48
+          },
+          {
+            "task": "T3",
+            "episodes": 50,
+            "successes": 12,
+            "failures": 38,
+            "success_rate": 0.24
+          },
+          {
+            "task": "T4",
+            "episodes": 50,
+            "successes": 24,
+            "failures": 26,
+            "success_rate": 0.48
+          },
+          {
+            "task": "T5",
+            "episodes": 50,
+            "successes": 40,
+            "failures": 10,
+            "success_rate": 0.8
+          },
+          {
+            "task": "T6",
+            "episodes": 50,
+            "successes": 49,
+            "failures": 1,
+            "success_rate": 0.98
+          },
+          {
+            "task": "T7",
+            "episodes": 50,
+            "successes": 8,
+            "failures": 42,
+            "success_rate": 0.16
+          },
+          {
+            "task": "T8",
+            "episodes": 50,
+            "successes": 43,
+            "failures": 7,
+            "success_rate": 0.86
+          },
+          {
+            "task": "T9",
+            "episodes": 50,
+            "successes": 25,
+            "failures": 25,
+            "success_rate": 0.5
+          },
+          {
+            "task": "T10",
+            "episodes": 50,
+            "successes": 8,
+            "failures": 42,
+            "success_rate": 0.16
+          }
+        ]
+      },
+      "right_common_subset": {
+        "episodes": 500,
+        "successes": 438,
+        "failures": 62,
+        "micro_success_rate": 0.876,
+        "macro_mean_success_rate": 0.876,
+        "macro_mean_percent": 87.6,
+        "task_population_sd": 0.13410443691392165,
+        "task_population_sd_percentage_points": 13.410443691392166,
+        "dispersion_definition": {
+          "unit": "success rate across the ten task means",
+          "task_count": 10,
+          "ddof": 0,
+          "formula": "sqrt(sum((task_success_rate - macro_mean)^2) / 10)",
+          "interpretation": "between-task dispersion, not repeated-training-seed SD or uncertainty of the mean",
+          "repeated_training_seed_sd": null
+        },
+        "tasks": [
+          {
+            "task": "T1",
+            "episodes": 50,
+            "successes": 49,
+            "failures": 1,
+            "success_rate": 0.98
+          },
+          {
+            "task": "T2",
+            "episodes": 50,
+            "successes": 47,
+            "failures": 3,
+            "success_rate": 0.94
+          },
+          {
+            "task": "T3",
+            "episodes": 50,
+            "successes": 46,
+            "failures": 4,
+            "success_rate": 0.92
+          },
+          {
+            "task": "T4",
+            "episodes": 50,
+            "successes": 38,
+            "failures": 12,
+            "success_rate": 0.76
+          },
+          {
+            "task": "T5",
+            "episodes": 50,
+            "successes": 48,
+            "failures": 2,
+            "success_rate": 0.96
+          },
+          {
+            "task": "T6",
+            "episodes": 50,
+            "successes": 50,
+            "failures": 0,
+            "success_rate": 1.0
+          },
+          {
+            "task": "T7",
+            "episodes": 50,
+            "successes": 33,
+            "failures": 17,
+            "success_rate": 0.66
+          },
+          {
+            "task": "T8",
+            "episodes": 50,
+            "successes": 49,
+            "failures": 1,
+            "success_rate": 0.98
+          },
+          {
+            "task": "T9",
+            "episodes": 50,
+            "successes": 31,
+            "failures": 19,
+            "success_rate": 0.62
+          },
+          {
+            "task": "T10",
+            "episodes": 50,
+            "successes": 47,
+            "failures": 3,
+            "success_rate": 0.94
+          }
+        ]
+      },
+      "inference_limit": "fixed trained models on reused evaluation layouts; unadjusted paired test, not repeated-training-seed uncertainty or an independent holdout"
     }
   },
   "same_data_budget_context": {
@@ -4534,10 +6133,11 @@
     "training_loss_is_validation_loss": false
   },
   "reporting_limits": [
-    "The selected final model completed 100000 optimizer updates.",
+    "The latest submission candidate completed150000 optimizer updates on1000 demonstrations, initialized from the public base.",
     "Baseline all-50 results and the paired first-25 baseline subset have different denominators.",
     "Task population SD (ddof=0) describes task heterogeneity, not repeated-seed reproducibility.",
-    "Final model has only 25 evaluated seeds per task; the remaining required 25 are unmeasured.",
+    "Latest150k model completed all50 public seeds/task; the parent100k model has only25/task and is compared only on their common250 pairs.",
+    "Demonstration count500->1000, normalization and optimizer/LR budget100k->150k change together; these effects cannot be separated.",
     "Repeatedly inspected evaluation seeds are not an untouched test set; exploratory paired p-values have no multiplicity correction.",
     "Source hashes verify published records; this script does not rerun simulator predicates or validate excluded tensors."
   ],
@@ -4903,6 +6503,126 @@
       "bytes": 6984
     },
     {
+      "path": "artifacts/results/expanded1000_balanced150k/analysis/comparison.json",
+      "sha256": "901c9c43f93c5df2fd58de1fc1c914af4d2cf7b3a3c9669474c899dbf14fe2fc",
+      "bytes": 314185
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T1/episodes.json",
+      "sha256": "a4d94c80ba6380b9d82df513ebec07a7e5bc115415a76e63cfa9cd27bb65cb81",
+      "bytes": 19574
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T1/summary.json",
+      "sha256": "7c03e5da549e1fdfd07125ded95f621f7bb6a930f2909e3e4ce193c21454b39f",
+      "bytes": 631
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T10/episodes.json",
+      "sha256": "b3dc7b9174b0a53805de807cac48834e23857078a79bc3c9aa43294d7292e6d2",
+      "bytes": 19684
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T10/summary.json",
+      "sha256": "87cca9b11fe6cc98f6b9916ca861b17df72495f919509dbebd146174490c4399",
+      "bytes": 670
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T2/episodes.json",
+      "sha256": "4bafbc1eb5e38b866838d6f9dfdc25b1ea2c00844e7d25a373d3ba21424d8c38",
+      "bytes": 19574
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T2/summary.json",
+      "sha256": "c91b5b725f1ee38389bdc7bd7c16aa4af2b3cfb7b2ae3a709e2eb8721569f60d",
+      "bytes": 669
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T3/episodes.json",
+      "sha256": "29881cc75a1e9dfe9b6bd99f00ae726db849ec58b275b519297f02927d7e74f4",
+      "bytes": 19586
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T3/summary.json",
+      "sha256": "2365cf30b847d6012b31bba40de8d2aa77def6a820f5bd0aceef8f59ab259896",
+      "bytes": 637
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T4/episodes.json",
+      "sha256": "e59718d9bae3aaefe6a9b912042e494b1d366916797586803194cf86901e9114",
+      "bytes": 19578
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T4/summary.json",
+      "sha256": "67941818471a163e11838f770af3a9f279740e2a63de7e69aaa66fbb39d0b245",
+      "bytes": 626
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T5/episodes.json",
+      "sha256": "8f496b79b92289aab9424fd2944918a7a3873fd3c4028519980c79103d60cd49",
+      "bytes": 19626
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T5/summary.json",
+      "sha256": "672703868b24e6ba0013aa06ad1f230e1cc7c3ffbb5ac9e37fe0d5769c425ec0",
+      "bytes": 611
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T6/episodes.json",
+      "sha256": "7ba78cba91bddaa631e3e2377f9fa6b847a8e182b19d7d33c8327cb78f90f6c3",
+      "bytes": 19578
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T6/summary.json",
+      "sha256": "9d3a9fdc9d4058213404c9f8950d6b04818b54b84943d71cc41461f8d36ec9ef",
+      "bytes": 593
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T7/episodes.json",
+      "sha256": "7c8f5987906dd5c73bcc2c8c268712858759a4b3752f441f0653e4c2ec4727d7",
+      "bytes": 19667
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T7/summary.json",
+      "sha256": "b7080caf8bedf725d0c2c6bbdc22f8d938109441574ae91aa7aeb91a3c14bd8d",
+      "bytes": 658
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T8/episodes.json",
+      "sha256": "cf91f36c0c660d64ca0182cec9fd0ef5034d01d0a3702f59f55c9173c2eb44b5",
+      "bytes": 19573
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T8/summary.json",
+      "sha256": "798d8ded97d85915663c774ba490fc2eb8ba3bf6f70de3a2807bbd538fba0a02",
+      "bytes": 664
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T9/episodes.json",
+      "sha256": "0e9c23d5f669038deb34eccc699bd3cfcc130788d8411714dac9f1523119c37e",
+      "bytes": 19699
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T9/summary.json",
+      "sha256": "50c51e4737370338c46f5bfaaa72f126a8cb15f1fc1c28e58e78f4244d0e0ae4",
+      "bytes": 669
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/status.json",
+      "sha256": "a8f3f8cf9f19f2bd20a92f00dd0733dcd118485670067683ab970691dfbb001a",
+      "bytes": 5759
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/train/checkpoints/150000/pretrained_model/expanded1000_manifest.json",
+      "sha256": "d0422d0cb63f5c900d7be415159edcb4aef72dfb29de95f1d59e36fe10a4faa1",
+      "bytes": 7335
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/train/checkpoints/150000/pretrained_model/train_config.json",
+      "sha256": "386e5703d7d20d55c618b6ae96927a541ce07ecb497e62bca155abc449c07be8",
+      "bytes": 6963
+    },
+    {
       "path": "artifacts/results/failure_analysis/analysis.json",
       "sha256": "78bcd9c8d4a23bd830a7d7d46f58bd70c2f51b6872f3c4552e5d4f3de1221d65",
       "bytes": 214114
@@ -5029,8 +6749,8 @@
     },
     {
       "path": "scripts/summarize_submission_evidence.py",
-      "sha256": "cb3f1d55ea1c9cd689376e25f68b977790bee5d9368cbd951fc2e5d91d2436b2",
-      "bytes": 17534
+      "sha256": "bb02f4cc55a4ebc579e1d40256f1e053722d7b20a50e545c85b7014f6a0ff6e3",
+      "bytes": 18376
     }
   ]
 }

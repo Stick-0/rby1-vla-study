@@ -658,6 +658,8 @@ def main():
         assert hashlib.sha256((ROOT / "artifacts/configs/joint_delta" / name).read_bytes()).hexdigest() == identity[field]
     report["strategy_replacement"] = verify_strategy_replacement(base, summary_entries["strategy_replacement"])
     report.update(verify_drawer_comparisons(base, summary_entries))
+    from verify_expanded1000 import verify_expanded1000
+    report["expanded1000_balanced150k"] = verify_expanded1000(base, summary_entries["expanded1000_balanced150k"])
     # Every evidence file copied to the publication is checked against its manifest.
     copies = read(ROOT / "artifacts/provenance/copied_files.json")["files"]
     for row in copies:

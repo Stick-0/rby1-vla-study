@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "stage": "eval_T10",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/eval_smolvla_instrumented.py",
+    "--policy-path",
+    "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/150000/pretrained_model",
+    "--task",
+    "T10",
+    "--output",
+    "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/eval",
+    "--episodes",
+    "50",
+    "--n-action-steps",
+    "50"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/logs/eval_T10_attempt01.log",
+  "log_sha256": "e1293849f14abd731f3493b1c5feae31bccf11f66c051246cb774f7d6fc66d84",
+  "finished_at": "2026-12-08T17:46:23+09:00",
+  "elapsed_seconds": 4033.3581175909494,
+  "peak_gpu_mib": 5760
+}

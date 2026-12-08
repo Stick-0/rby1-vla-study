@@ -1,6 +1,6 @@
 {
   "schema": "vla-public-experiment-summary-v1",
-  "evidence_cutoff": "Completed drawer-clearance task-balanced 100k and same-data default-budget 25k evaluations, 250 episodes each; results completed 2026-12-06, published 2026-12-07",
+  "evidence_cutoff": "Expanded1000 balanced150k completed2026-12-08 17:48:14 KST; all500 public evaluations and analysis complete.",
   "experiments": [
     {
       "id": "baseline",
@@ -1928,6 +1928,391 @@
       "same_data_budget_comparison": true,
       "comparison_direction": "Source comparison treats 100k as baseline and 25k as candidate; reversing this is a +30.0 percentage-point gain for 100k.",
       "interpretation_evidence": "artifacts/results/drawer_clearance_budget25k/analysis/interpretation.json"
+    },
+    {
+      "id": "expanded1000_balanced150k",
+      "status": "complete",
+      "episodes": 500,
+      "successes": 438,
+      "success_rate": 0.876,
+      "training_steps": 150000,
+      "additional_training_steps": null,
+      "training_episodes": 1000,
+      "training_frames": 453175,
+      "training_seed": 1000,
+      "batch_size": 16,
+      "chunk_size": 50,
+      "n_action_steps": 50,
+      "action_representation": "absolute_joint_targets_v1",
+      "sampling": "task-balanced; one eligible frame per task per shuffled10-sample block; with replacement",
+      "scheduler_decay_steps": 150000,
+      "scheduler_warmup_steps": 1000,
+      "training_samples": 2400000,
+      "training_samples_per_task": 240000,
+      "model_sha256": "7e6b7ff09207f970878b2db2e45237721f9a918d9b4268451ec2b734690ed82b",
+      "dataset_manifest_sha256": "db7641b867bb9f521838a907cee5440598d75e53763a54f124080faceeaeb13a",
+      "stats_sha256": "5d0a06e547b3dec38803b5e5e2bb72f03e6f38b316c6fe7c9fa361770927f8d7",
+      "comparison_baseline": "drawer_clearance_balanced",
+      "parent_paired250": {
+        "episodes": 250,
+        "baseline_successes": 213,
+        "candidate_successes": 219,
+        "baseline_rate": 0.852,
+        "candidate_rate": 0.876,
+        "difference_pp": 2.4,
+        "failure_to_success": 24,
+        "success_to_failure": 18,
+        "mcnemar_exact_two_sided_p": 0.44079906734259566
+      },
+      "baseline_paired500": {
+        "episodes": 500,
+        "baseline_successes": 274,
+        "candidate_successes": 438,
+        "baseline_rate": 0.548,
+        "candidate_rate": 0.876,
+        "difference_pp": 32.8,
+        "failure_to_success": 184,
+        "success_to_failure": 20,
+        "mcnemar_exact_two_sided_p": 2.1315723269334445e-34
+      },
+      "full_evaluation": {
+        "episodes": 500,
+        "successes": 438,
+        "success_rate": 0.876,
+        "task_rate_mean_percent": 87.6,
+        "task_rate_population_sd_pp": 13.410443691392166,
+        "ddof": 0,
+        "dispersion_scope": "Between ten task rates; not repeated-training-seed SD or a confidence interval",
+        "episodes_per_task": 50,
+        "seeds": [
+          100000,
+          100001,
+          100002,
+          100003,
+          100004,
+          100005,
+          100006,
+          100007,
+          100008,
+          100009,
+          100010,
+          100011,
+          100012,
+          100013,
+          100014,
+          100015,
+          100016,
+          100017,
+          100018,
+          100019,
+          100020,
+          100021,
+          100022,
+          100023,
+          100024,
+          100025,
+          100026,
+          100027,
+          100028,
+          100029,
+          100030,
+          100031,
+          100032,
+          100033,
+          100034,
+          100035,
+          100036,
+          100037,
+          100038,
+          100039,
+          100040,
+          100041,
+          100042,
+          100043,
+          100044,
+          100045,
+          100046,
+          100047,
+          100048,
+          100049
+        ],
+        "task_successes": {
+          "T1": 49,
+          "T2": 47,
+          "T3": 46,
+          "T4": 38,
+          "T5": 48,
+          "T6": 50,
+          "T7": 33,
+          "T8": 49,
+          "T9": 31,
+          "T10": 47
+        }
+      },
+      "task_pairs": [
+        {
+          "task": "T1",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 22,
+            "candidate_successes": 24,
+            "baseline_rate": 0.88,
+            "candidate_rate": 0.96,
+            "difference_pp": 8.0,
+            "failure_to_success": 2,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 0.5
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 41,
+            "candidate_successes": 49,
+            "baseline_rate": 0.82,
+            "candidate_rate": 0.98,
+            "difference_pp": 16.0,
+            "failure_to_success": 8,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 0.0078125
+          }
+        },
+        {
+          "task": "T2",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 23,
+            "candidate_successes": 23,
+            "baseline_rate": 0.92,
+            "candidate_rate": 0.92,
+            "difference_pp": 0.0,
+            "failure_to_success": 1,
+            "success_to_failure": 1,
+            "mcnemar_exact_two_sided_p": 1.0
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 24,
+            "candidate_successes": 47,
+            "baseline_rate": 0.48,
+            "candidate_rate": 0.94,
+            "difference_pp": 46.0,
+            "failure_to_success": 23,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 2.384185791015625e-07
+          }
+        },
+        {
+          "task": "T3",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 23,
+            "candidate_successes": 23,
+            "baseline_rate": 0.92,
+            "candidate_rate": 0.92,
+            "difference_pp": 0.0,
+            "failure_to_success": 2,
+            "success_to_failure": 2,
+            "mcnemar_exact_two_sided_p": 1.0
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 12,
+            "candidate_successes": 46,
+            "baseline_rate": 0.24,
+            "candidate_rate": 0.92,
+            "difference_pp": 68.0,
+            "failure_to_success": 34,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 1.1641532182693481e-10
+          }
+        },
+        {
+          "task": "T4",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 21,
+            "candidate_successes": 19,
+            "baseline_rate": 0.84,
+            "candidate_rate": 0.76,
+            "difference_pp": -8.0,
+            "failure_to_success": 2,
+            "success_to_failure": 4,
+            "mcnemar_exact_two_sided_p": 0.6875
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 24,
+            "candidate_successes": 38,
+            "baseline_rate": 0.48,
+            "candidate_rate": 0.76,
+            "difference_pp": 28.0,
+            "failure_to_success": 19,
+            "success_to_failure": 5,
+            "mcnemar_exact_two_sided_p": 0.006610751152038574
+          }
+        },
+        {
+          "task": "T5",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 23,
+            "candidate_successes": 25,
+            "baseline_rate": 0.92,
+            "candidate_rate": 1.0,
+            "difference_pp": 8.0,
+            "failure_to_success": 2,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 0.5
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 40,
+            "candidate_successes": 48,
+            "baseline_rate": 0.8,
+            "candidate_rate": 0.96,
+            "difference_pp": 16.0,
+            "failure_to_success": 10,
+            "success_to_failure": 2,
+            "mcnemar_exact_two_sided_p": 0.03857421875
+          }
+        },
+        {
+          "task": "T6",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 25,
+            "candidate_successes": 25,
+            "baseline_rate": 1.0,
+            "candidate_rate": 1.0,
+            "difference_pp": 0.0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 1.0
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 49,
+            "candidate_successes": 50,
+            "baseline_rate": 0.98,
+            "candidate_rate": 1.0,
+            "difference_pp": 2.0,
+            "failure_to_success": 1,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 1.0
+          }
+        },
+        {
+          "task": "T7",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 13,
+            "candidate_successes": 19,
+            "baseline_rate": 0.52,
+            "candidate_rate": 0.76,
+            "difference_pp": 24.0,
+            "failure_to_success": 10,
+            "success_to_failure": 4,
+            "mcnemar_exact_two_sided_p": 0.1795654296875
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 8,
+            "candidate_successes": 33,
+            "baseline_rate": 0.16,
+            "candidate_rate": 0.66,
+            "difference_pp": 50.0,
+            "failure_to_success": 28,
+            "success_to_failure": 3,
+            "mcnemar_exact_two_sided_p": 4.649162292480469e-06
+          }
+        },
+        {
+          "task": "T8",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 25,
+            "candidate_successes": 25,
+            "baseline_rate": 1.0,
+            "candidate_rate": 1.0,
+            "difference_pp": 0.0,
+            "failure_to_success": 0,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 1.0
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 43,
+            "candidate_successes": 49,
+            "baseline_rate": 0.86,
+            "candidate_rate": 0.98,
+            "difference_pp": 12.0,
+            "failure_to_success": 7,
+            "success_to_failure": 1,
+            "mcnemar_exact_two_sided_p": 0.0703125
+          }
+        },
+        {
+          "task": "T9",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 15,
+            "candidate_successes": 14,
+            "baseline_rate": 0.6,
+            "candidate_rate": 0.56,
+            "difference_pp": -4.0,
+            "failure_to_success": 4,
+            "success_to_failure": 5,
+            "mcnemar_exact_two_sided_p": 1.0
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 25,
+            "candidate_successes": 31,
+            "baseline_rate": 0.5,
+            "candidate_rate": 0.62,
+            "difference_pp": 12.0,
+            "failure_to_success": 15,
+            "success_to_failure": 9,
+            "mcnemar_exact_two_sided_p": 0.30745625495910645
+          }
+        },
+        {
+          "task": "T10",
+          "parent_paired25": {
+            "episodes": 25,
+            "baseline_successes": 23,
+            "candidate_successes": 22,
+            "baseline_rate": 0.92,
+            "candidate_rate": 0.88,
+            "difference_pp": -4.0,
+            "failure_to_success": 1,
+            "success_to_failure": 2,
+            "mcnemar_exact_two_sided_p": 1.0
+          },
+          "baseline_paired50": {
+            "episodes": 50,
+            "baseline_successes": 8,
+            "candidate_successes": 47,
+            "baseline_rate": 0.16,
+            "candidate_rate": 0.94,
+            "difference_pp": 78.0,
+            "failure_to_success": 39,
+            "success_to_failure": 0,
+            "mcnemar_exact_two_sided_p": 3.637978807091713e-12
+          }
+        }
+      ],
+      "paired_evidence": "artifacts/results/expanded1000_balanced150k/analysis/comparison.json",
+      "comparison_sha256": "901c9c43f93c5df2fd58de1fc1c914af4d2cf7b3a3c9669474c899dbf14fe2fc",
+      "report": "reports/expanded1000_balanced150k/report.html",
+      "comparison_limits": [
+        "직전500개/100k에서1000개/150k로 데이터 수와 업데이트 예산이 함께 바뀌었다. 정규화 통계와 LR 감소 기간도 달라 각 요인의 효과를 분리하지 못한다.",
+        "직전100k 모델은 태스크당25회만 있으므로 주 비교는 교집합250쌍이다. 신규 전체500회 성공률과 직전250회 성공률의 차이를 짝 효과로 보고하지 않는다.",
+        "원래 Baseline은500회가 있지만 시연·추출 방식·학습 예산도 다른 역사적 기준이다.",
+        "단일 학습 seed와 layout당 한 rollout이다. 공개 평가 seed를 반복 진단에 사용해 독립 holdout 일반화나 학습 seed 분산을 검증하지 못한다.",
+        "동일 layout에서도 물리·렌더링·정책 난수와 GPU 수치 연산의 완전 동일성은 보장하지 않는다.",
+        "태스크율 표준편차는10개 태스크 간 모집단 SD(ddof=0)다. 반복 학습·평가의 SD나 신뢰구간이 아니다.",
+        "exact McNemar는 두 고정 모델의 동일 layout 짝을 비교하며 태스크별 다중비교 보정은 없다. 실패 분류는 공식 성공 판정이나 물리 원인 판정을 대체하지 않는다."
+      ]
     }
   ],
   "report": {
@@ -1981,6 +2366,10 @@
   ],
   "latest_reports": [
     {
+      "experiment": "expanded1000_balanced150k",
+      "path": "reports/expanded1000_balanced150k/report.html"
+    },
+    {
       "experiment": "drawer_clearance_balanced",
       "path": "reports/drawer_clearance_balanced/report.html"
     },
@@ -2001,18 +2390,19 @@
     "recovery_only_finetune",
     "strategy_replacement",
     "drawer_clearance_budget25k",
-    "drawer_clearance_balanced"
+    "drawer_clearance_balanced",
+    "expanded1000_balanced150k"
   ],
-  "presentation_note": "Editorial order follows diagnosis, hypotheses, controlled tests and judgments; chronology is preserved in source records. The 100k run preceded its same-data 25k follow-up but is presented last as the selected best observed model.",
+  "presentation_note": "Editorial diagnosis/hypothesis/test sequence preserves historical100k and its25k follow-up, then appends the requested1000-demo/150k extension as the latest submission candidate. Chronology remains in source records.",
   "selected_final_model": {
-    "experiment": "drawer_clearance_balanced",
-    "steps": 100000,
+    "experiment": "expanded1000_balanced150k",
+    "steps": 150000,
     "n_action_steps": 50,
-    "model_sha256": "60b257d9c083793c8bf89e326c88c9659a4419b605e0d38d8bd985bc2d9a4055",
-    "selection_rule": "Last completed 100000-step checkpoint from the best observed full-T1-T10 exploratory run; not a search over intermediate checkpoint evaluation scores.",
-    "public_validation_episodes_per_task_completed": 25,
+    "model_sha256": "7e6b7ff09207f970878b2db2e45237721f9a918d9b4268451ec2b734690ed82b",
+    "selection_rule": "Last completed150000-step checkpoint, not selected by intermediate evaluation; latest full50/task public-validation candidate. Common250 comparison is only+2.4pp and inconclusive (p=.4408).",
+    "public_validation_episodes_per_task_completed": 50,
     "public_validation_episodes_per_task_required": 50,
     "weights_published": false,
-    "evaluation_protocol_complete_for_assignment": false
+    "evaluation_protocol_complete_for_assignment": true
   }
 }

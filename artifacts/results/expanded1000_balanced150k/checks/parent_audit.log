@@ -1,0 +1,81 @@
+Read-only full parent_manifest and original source reconstruction
+Parent full SHA/file/hardlink/source check PASS 500 226547
+{
+  "schema": "expanded1000-parent-source-audit-v1",
+  "status": "PASS",
+  "created_at": "2026-12-07T11:37:41.562443+09:00",
+  "read_only": true,
+  "gpu_initialized": false,
+  "parent_run": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205",
+  "parent_manifest_sha256": "2b64d635ac5071903b09f882c8c8127a88b6b5bcdc698526163eff77ea075b8c",
+  "parent_validation_sha256": "2973c9ad8aee379ab2b935558ad77b3cfe72e7345ec7b4af0dce9f56d210a108",
+  "parent_collection_sha256": "d074bbea8838010edf2c7af3e3e53859cf04c903c38a5575e5ad29f95be81eca",
+  "source_identity_map_sha256": "a38a4564d23afc8ed7629a852acbd19acafe3c15df8ff9fecc6e6621f36ab022",
+  "source_identity_file_count": 7936,
+  "dataset_file_count": 1506,
+  "source_dataset_count": 206,
+  "episodes": 500,
+  "frames": 226547,
+  "exact_parent_provenance": true,
+  "full_file_and_source_sha256_verified": true,
+  "all_video_hardlinks_verified": true,
+  "training_seed_min": 0,
+  "training_seed_max": 61,
+  "tasks": {
+    "T1": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 50
+    },
+    "T2": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 49
+    },
+    "T3": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 49
+    },
+    "T4": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 49
+    },
+    "T5": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 49
+    },
+    "T6": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 49
+    },
+    "T7": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 61
+    },
+    "T8": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 50
+    },
+    "T9": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 50
+    },
+    "T10": {
+      "episodes": 50,
+      "seed_min": 0,
+      "seed_max": 54
+    }
+  },
+  "elapsed_seconds": 16.014,
+  "audited_sources": {
+    "/home/jm/robot_sim/vla/prepare_expanded1000.py": "ecdb1dc0782ee5b360f98ffa8a7311c7529c93b5079583eaa80bfcbd8548bb12",
+    "/home/jm/robot_sim/vla/prepare_drawer_clearance_balanced.py": "6175932e5cf24617ad8342ac56fab0b05e8ad0d6e25acb3a6fac8a69a872f9ac"
+  }
+}

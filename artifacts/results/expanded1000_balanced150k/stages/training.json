@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "stage": "training",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/vla/train_expanded1000.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207",
+    "--output",
+    "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train",
+    "--max-vram-gb",
+    "7.0"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/logs/training_attempt01.log",
+  "log_sha256": "6d107af903b5a33eaa2e3a0a18cdef65bf334085a5e162a9b2d8fb00506c8277",
+  "finished_at": "2026-12-08T08:10:12+09:00",
+  "elapsed_seconds": 32921.845255791966,
+  "peak_gpu_mib": 6714
+}

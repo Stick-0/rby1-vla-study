@@ -1,0 +1,3553 @@
+{
+  "status": "PASS",
+  "root": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/datasets/merged/RBY1-T1-T10-Expanded1000",
+  "episodes": 1000,
+  "frames": 453175,
+  "tasks": 10,
+  "fps": 15,
+  "numeric_arrays_exact_to_sources": true,
+  "episode_indices_and_task_mapping_match": true,
+  "video_references_and_durations_valid": true,
+  "sampled_video_images": 6408,
+  "max_sampled_video_mse": 0.0,
+  "sources": [
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T1/oracle",
+      "episodes": 50,
+      "frames": 13145
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 263
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 261
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 267
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 268
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 264
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 260
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 264
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 261
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 265
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 266
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 268
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 256
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 264
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 268
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 262
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 261
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 266
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000119/dataset",
+      "episodes": 1,
+      "frames": 263
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 266
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000121/dataset",
+      "episodes": 1,
+      "frames": 267
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 263
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 263
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 261
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 267
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 268
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 260
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 265
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 267
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 262
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 266
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 259
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 261
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 263
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 263
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 262
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 263
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 263
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 261
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 264
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 266
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 261
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000144/dataset",
+      "episodes": 1,
+      "frames": 268
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 265
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 268
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 262
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 265
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 259
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T2/oracle",
+      "episodes": 50,
+      "frames": 12715
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 255
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 257
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 247
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 250
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 260
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 256
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 254
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 260
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 255
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 248
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 257
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 247
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 256
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 261
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 253
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 256
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 260
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000119/dataset",
+      "episodes": 1,
+      "frames": 255
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000121/dataset",
+      "episodes": 1,
+      "frames": 253
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 254
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 255
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 259
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 251
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 257
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 251
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 252
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 250
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 256
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 258
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 256
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 251
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 253
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 253
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 255
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 253
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 257
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 247
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 254
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000144/dataset",
+      "episodes": 1,
+      "frames": 254
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 254
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 254
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 257
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 254
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T2/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 248
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000000/dataset",
+      "episodes": 1,
+      "frames": 414
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000001/dataset",
+      "episodes": 1,
+      "frames": 424
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000002/dataset",
+      "episodes": 1,
+      "frames": 414
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000003/dataset",
+      "episodes": 1,
+      "frames": 425
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000004/dataset",
+      "episodes": 1,
+      "frames": 404
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000005/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000006/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000007/dataset",
+      "episodes": 1,
+      "frames": 416
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000008/dataset",
+      "episodes": 1,
+      "frames": 419
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000009/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000010/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000011/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000012/dataset",
+      "episodes": 1,
+      "frames": 416
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000013/dataset",
+      "episodes": 1,
+      "frames": 409
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000014/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000015/dataset",
+      "episodes": 1,
+      "frames": 402
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000016/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000017/dataset",
+      "episodes": 1,
+      "frames": 422
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000018/dataset",
+      "episodes": 1,
+      "frames": 413
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000019/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000020/dataset",
+      "episodes": 1,
+      "frames": 424
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000021/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000022/dataset",
+      "episodes": 1,
+      "frames": 425
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000023/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000024/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000025/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000026/dataset",
+      "episodes": 1,
+      "frames": 416
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000027/dataset",
+      "episodes": 1,
+      "frames": 419
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000028/dataset",
+      "episodes": 1,
+      "frames": 419
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000029/dataset",
+      "episodes": 1,
+      "frames": 409
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000030/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000031/dataset",
+      "episodes": 1,
+      "frames": 407
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000032/dataset",
+      "episodes": 1,
+      "frames": 404
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000033/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000034/dataset",
+      "episodes": 1,
+      "frames": 422
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000035/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000036/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000037/dataset",
+      "episodes": 1,
+      "frames": 411
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000038/dataset",
+      "episodes": 1,
+      "frames": 416
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000039/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000040/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000041/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000042/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000043/dataset",
+      "episodes": 1,
+      "frames": 411
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000044/dataset",
+      "episodes": 1,
+      "frames": 430
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000045/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000046/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000047/dataset",
+      "episodes": 1,
+      "frames": 401
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000048/dataset",
+      "episodes": 1,
+      "frames": 424
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T3/episodes/seed000049/dataset",
+      "episodes": 1,
+      "frames": 411
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 412
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 408
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 414
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 420
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 422
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 425
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 411
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 428
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 420
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 408
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 412
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 419
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 414
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000119/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000121/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 414
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 425
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 410
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 414
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 424
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 418
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 422
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 408
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 413
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 426
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 415
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 413
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 403
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 409
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000144/dataset",
+      "episodes": 1,
+      "frames": 405
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 417
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 405
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 424
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 423
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T3/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 421
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000000/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000001/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000002/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000003/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000004/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000005/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000006/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000007/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000008/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000009/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000010/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000011/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000012/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000013/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000014/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000015/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000016/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000017/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000018/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000019/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000020/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000021/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000022/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000023/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000024/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000025/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000026/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000027/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000028/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000029/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000030/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000031/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000032/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000033/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000034/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000035/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000036/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000037/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000038/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000039/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000040/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000041/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000042/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000043/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000044/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000045/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000046/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000047/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000048/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T4/episodes/seed000049/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000119/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000121/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000144/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T4/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 448
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T5/oracle",
+      "episodes": 50,
+      "frames": 20300
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000119/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000121/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000144/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 406
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T6/oracle",
+      "episodes": 50,
+      "frames": 10700
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000119/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000121/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000144/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T6/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 214
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000000/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000001/dataset",
+      "episodes": 1,
+      "frames": 828
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000002/dataset",
+      "episodes": 1,
+      "frames": 821
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000003/dataset",
+      "episodes": 1,
+      "frames": 822
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000005/dataset",
+      "episodes": 1,
+      "frames": 821
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000006/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000007/dataset",
+      "episodes": 1,
+      "frames": 821
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000008/dataset",
+      "episodes": 1,
+      "frames": 826
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000011/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000012/dataset",
+      "episodes": 1,
+      "frames": 826
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000013/dataset",
+      "episodes": 1,
+      "frames": 830
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000015/dataset",
+      "episodes": 1,
+      "frames": 826
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000016/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000018/dataset",
+      "episodes": 1,
+      "frames": 822
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000019/dataset",
+      "episodes": 1,
+      "frames": 828
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000020/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000021/dataset",
+      "episodes": 1,
+      "frames": 828
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000022/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000023/dataset",
+      "episodes": 1,
+      "frames": 830
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000024/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000025/dataset",
+      "episodes": 1,
+      "frames": 822
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000026/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000028/dataset",
+      "episodes": 1,
+      "frames": 831
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000029/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000030/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000032/dataset",
+      "episodes": 1,
+      "frames": 830
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000033/dataset",
+      "episodes": 1,
+      "frames": 822
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000034/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000035/dataset",
+      "episodes": 1,
+      "frames": 823
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000036/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000037/dataset",
+      "episodes": 1,
+      "frames": 826
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000038/dataset",
+      "episodes": 1,
+      "frames": 823
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000039/dataset",
+      "episodes": 1,
+      "frames": 829
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000040/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000041/dataset",
+      "episodes": 1,
+      "frames": 860
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000044/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000045/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000047/dataset",
+      "episodes": 1,
+      "frames": 829
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000048/dataset",
+      "episodes": 1,
+      "frames": 828
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000049/dataset",
+      "episodes": 1,
+      "frames": 828
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000050/dataset",
+      "episodes": 1,
+      "frames": 829
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000052/dataset",
+      "episodes": 1,
+      "frames": 829
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000053/dataset",
+      "episodes": 1,
+      "frames": 826
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000054/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000055/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000057/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000058/dataset",
+      "episodes": 1,
+      "frames": 832
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000059/dataset",
+      "episodes": 1,
+      "frames": 822
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000060/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/oracles/T7/episodes/seed000061/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 832
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 822
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 816
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 838
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 823
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 837
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000119/dataset",
+      "episodes": 1,
+      "frames": 836
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000121/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 819
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 826
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 836
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 831
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 823
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 826
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 821
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 829
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 822
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 819
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 821
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 823
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 822
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 829
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 823
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000150/dataset",
+      "episodes": 1,
+      "frames": 826
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000151/dataset",
+      "episodes": 1,
+      "frames": 829
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000152/dataset",
+      "episodes": 1,
+      "frames": 823
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000154/dataset",
+      "episodes": 1,
+      "frames": 821
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000155/dataset",
+      "episodes": 1,
+      "frames": 827
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000156/dataset",
+      "episodes": 1,
+      "frames": 824
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000157/dataset",
+      "episodes": 1,
+      "frames": 831
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000158/dataset",
+      "episodes": 1,
+      "frames": 835
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000159/dataset",
+      "episodes": 1,
+      "frames": 837
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000160/dataset",
+      "episodes": 1,
+      "frames": 821
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000161/dataset",
+      "episodes": 1,
+      "frames": 821
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000162/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000164/dataset",
+      "episodes": 1,
+      "frames": 825
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000165/dataset",
+      "episodes": 1,
+      "frames": 828
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T7/episodes/seed000167/dataset",
+      "episodes": 1,
+      "frames": 828
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T8/oracle",
+      "episodes": 50,
+      "frames": 14123
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 299
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 278
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 286
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 288
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 290
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 282
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 293
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 283
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 277
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 298
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 292
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 294
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 281
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 287
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 278
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 281
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 288
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 281
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 283
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 280
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 285
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 299
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 285
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 283
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 284
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 282
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 277
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 289
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 290
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 284
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 282
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 282
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 280
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 287
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 276
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 278
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 291
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 285
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 275
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000150/dataset",
+      "episodes": 1,
+      "frames": 279
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000151/dataset",
+      "episodes": 1,
+      "frames": 283
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T8/episodes/seed000152/dataset",
+      "episodes": 1,
+      "frames": 291
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/datasets/vla_lab/T9/oracle",
+      "episodes": 50,
+      "frames": 25352
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 505
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 506
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 509
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 514
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 507
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 512
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 514
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000107/dataset",
+      "episodes": 1,
+      "frames": 505
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 510
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 543
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 505
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 512
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000113/dataset",
+      "episodes": 1,
+      "frames": 508
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 507
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 507
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 510
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 509
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000118/dataset",
+      "episodes": 1,
+      "frames": 517
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000119/dataset",
+      "episodes": 1,
+      "frames": 509
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 509
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000121/dataset",
+      "episodes": 1,
+      "frames": 502
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 506
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 505
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000124/dataset",
+      "episodes": 1,
+      "frames": 513
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 510
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 509
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 505
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 505
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 511
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 497
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 503
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 510
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 511
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 506
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 502
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 509
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 507
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 499
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 510
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 509
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 511
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 513
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 510
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000144/dataset",
+      "episodes": 1,
+      "frames": 505
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 503
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 510
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 511
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 506
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 507
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000150/dataset",
+      "episodes": 1,
+      "frames": 506
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000000/dataset",
+      "episodes": 1,
+      "frames": 884
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000001/dataset",
+      "episodes": 1,
+      "frames": 928
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000002/dataset",
+      "episodes": 1,
+      "frames": 913
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000003/dataset",
+      "episodes": 1,
+      "frames": 922
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000004/dataset",
+      "episodes": 1,
+      "frames": 927
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000005/dataset",
+      "episodes": 1,
+      "frames": 938
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000006/dataset",
+      "episodes": 1,
+      "frames": 961
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000008/dataset",
+      "episodes": 1,
+      "frames": 956
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000009/dataset",
+      "episodes": 1,
+      "frames": 933
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000010/dataset",
+      "episodes": 1,
+      "frames": 925
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000011/dataset",
+      "episodes": 1,
+      "frames": 882
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000012/dataset",
+      "episodes": 1,
+      "frames": 928
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000013/dataset",
+      "episodes": 1,
+      "frames": 897
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000014/dataset",
+      "episodes": 1,
+      "frames": 932
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000015/dataset",
+      "episodes": 1,
+      "frames": 898
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000017/dataset",
+      "episodes": 1,
+      "frames": 903
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000018/dataset",
+      "episodes": 1,
+      "frames": 906
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000019/dataset",
+      "episodes": 1,
+      "frames": 942
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000020/dataset",
+      "episodes": 1,
+      "frames": 881
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000021/dataset",
+      "episodes": 1,
+      "frames": 918
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000022/dataset",
+      "episodes": 1,
+      "frames": 907
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000023/dataset",
+      "episodes": 1,
+      "frames": 888
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000024/dataset",
+      "episodes": 1,
+      "frames": 908
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000025/dataset",
+      "episodes": 1,
+      "frames": 928
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000026/dataset",
+      "episodes": 1,
+      "frames": 914
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000027/dataset",
+      "episodes": 1,
+      "frames": 898
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000028/dataset",
+      "episodes": 1,
+      "frames": 917
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000029/dataset",
+      "episodes": 1,
+      "frames": 886
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000030/dataset",
+      "episodes": 1,
+      "frames": 902
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000031/dataset",
+      "episodes": 1,
+      "frames": 905
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000034/dataset",
+      "episodes": 1,
+      "frames": 921
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000035/dataset",
+      "episodes": 1,
+      "frames": 911
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000036/dataset",
+      "episodes": 1,
+      "frames": 893
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000037/dataset",
+      "episodes": 1,
+      "frames": 894
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000038/dataset",
+      "episodes": 1,
+      "frames": 964
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000039/dataset",
+      "episodes": 1,
+      "frames": 912
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000040/dataset",
+      "episodes": 1,
+      "frames": 895
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000041/dataset",
+      "episodes": 1,
+      "frames": 925
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000043/dataset",
+      "episodes": 1,
+      "frames": 922
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000044/dataset",
+      "episodes": 1,
+      "frames": 907
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000045/dataset",
+      "episodes": 1,
+      "frames": 930
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000046/dataset",
+      "episodes": 1,
+      "frames": 921
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000047/dataset",
+      "episodes": 1,
+      "frames": 891
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000048/dataset",
+      "episodes": 1,
+      "frames": 906
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000049/dataset",
+      "episodes": 1,
+      "frames": 901
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000050/dataset",
+      "episodes": 1,
+      "frames": 909
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000051/dataset",
+      "episodes": 1,
+      "frames": 911
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000052/dataset",
+      "episodes": 1,
+      "frames": 898
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000053/dataset",
+      "episodes": 1,
+      "frames": 919
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/grasp_strategy_replacement_v3_20261204/oracles/T10/episodes/seed000054/dataset",
+      "episodes": 1,
+      "frames": 898
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000100/dataset",
+      "episodes": 1,
+      "frames": 910
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000101/dataset",
+      "episodes": 1,
+      "frames": 913
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000102/dataset",
+      "episodes": 1,
+      "frames": 924
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000103/dataset",
+      "episodes": 1,
+      "frames": 924
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000104/dataset",
+      "episodes": 1,
+      "frames": 947
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000105/dataset",
+      "episodes": 1,
+      "frames": 883
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000106/dataset",
+      "episodes": 1,
+      "frames": 912
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000108/dataset",
+      "episodes": 1,
+      "frames": 895
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000109/dataset",
+      "episodes": 1,
+      "frames": 907
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000110/dataset",
+      "episodes": 1,
+      "frames": 906
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000111/dataset",
+      "episodes": 1,
+      "frames": 908
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000112/dataset",
+      "episodes": 1,
+      "frames": 916
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000114/dataset",
+      "episodes": 1,
+      "frames": 903
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000115/dataset",
+      "episodes": 1,
+      "frames": 903
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000116/dataset",
+      "episodes": 1,
+      "frames": 913
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000117/dataset",
+      "episodes": 1,
+      "frames": 929
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000120/dataset",
+      "episodes": 1,
+      "frames": 917
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000122/dataset",
+      "episodes": 1,
+      "frames": 925
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000123/dataset",
+      "episodes": 1,
+      "frames": 914
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000125/dataset",
+      "episodes": 1,
+      "frames": 905
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000126/dataset",
+      "episodes": 1,
+      "frames": 897
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000127/dataset",
+      "episodes": 1,
+      "frames": 913
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000128/dataset",
+      "episodes": 1,
+      "frames": 919
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000129/dataset",
+      "episodes": 1,
+      "frames": 940
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000130/dataset",
+      "episodes": 1,
+      "frames": 897
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000131/dataset",
+      "episodes": 1,
+      "frames": 920
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000132/dataset",
+      "episodes": 1,
+      "frames": 921
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000133/dataset",
+      "episodes": 1,
+      "frames": 927
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000134/dataset",
+      "episodes": 1,
+      "frames": 923
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000135/dataset",
+      "episodes": 1,
+      "frames": 910
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000136/dataset",
+      "episodes": 1,
+      "frames": 919
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000137/dataset",
+      "episodes": 1,
+      "frames": 928
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000138/dataset",
+      "episodes": 1,
+      "frames": 932
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000139/dataset",
+      "episodes": 1,
+      "frames": 907
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000140/dataset",
+      "episodes": 1,
+      "frames": 919
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000141/dataset",
+      "episodes": 1,
+      "frames": 896
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000142/dataset",
+      "episodes": 1,
+      "frames": 905
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000143/dataset",
+      "episodes": 1,
+      "frames": 899
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000145/dataset",
+      "episodes": 1,
+      "frames": 923
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000146/dataset",
+      "episodes": 1,
+      "frames": 912
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000147/dataset",
+      "episodes": 1,
+      "frames": 914
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000148/dataset",
+      "episodes": 1,
+      "frames": 905
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000149/dataset",
+      "episodes": 1,
+      "frames": 891
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000151/dataset",
+      "episodes": 1,
+      "frames": 909
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000152/dataset",
+      "episodes": 1,
+      "frames": 908
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000153/dataset",
+      "episodes": 1,
+      "frames": 897
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000154/dataset",
+      "episodes": 1,
+      "frames": 900
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000155/dataset",
+      "episodes": 1,
+      "frames": 881
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000156/dataset",
+      "episodes": 1,
+      "frames": 901
+    },
+    {
+      "source": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000157/dataset",
+      "episodes": 1,
+      "frames": 876
+    }
+  ],
+  "retained_episodes": 500,
+  "additional_episodes": 500,
+  "retained_parent_run": "/home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205",
+  "retained_500_exact_provenance": true,
+  "retained_500_numeric_exact_to_parent": true,
+  "retained_frames_checked": 226547,
+  "video_storage": "immutable hardlinks; zero re-encoding/copy",
+  "source_modified": false
+}

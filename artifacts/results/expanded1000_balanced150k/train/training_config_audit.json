@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "full_config_comparison": {
+    "status": "PASS",
+    "baseline_train_config_sha256": "44338ba38d0eb12bf33d344dd4a6cb83ff014ab3b53ffac394a601d648777b09",
+    "differences": [
+      {
+        "path": "dataset.repo_id",
+        "actual": "local/RBY1-T1-T10-Expanded1000",
+        "reference": "local/RBY1-T1-T10-Oracle"
+      },
+      {
+        "path": "dataset.root",
+        "actual": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/datasets/merged/RBY1-T1-T10-Expanded1000",
+        "reference": "/home/jm/robot_sim/vla/datasets/vla_lab/merged/RBY1-T1-T10-Oracle"
+      },
+      {
+        "path": "output_dir",
+        "actual": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train",
+        "reference": "/home/jm/vla_lab_runs/smolvla_t1_t10"
+      },
+      {
+        "path": "policy.pretrained_path",
+        "actual": "/home/jm/.cache/huggingface/hub/models--lerobot--smolvla_base/snapshots/5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+        "reference": "lerobot/smolvla_base"
+      },
+      {
+        "path": "policy.scheduler_decay_steps",
+        "actual": 150000,
+        "reference": 25000
+      },
+      {
+        "path": "scheduler.num_decay_steps",
+        "actual": 150000,
+        "reference": 25000
+      },
+      {
+        "path": "steps",
+        "actual": 150000,
+        "reference": 25000
+      }
+    ],
+    "whitelist": [
+      "checkpoint_path",
+      "dataset.repo_id",
+      "dataset.root",
+      "output_dir",
+      "policy.pretrained_path",
+      "policy.scheduler_decay_steps",
+      "resume",
+      "save_freq",
+      "scheduler.num_decay_steps",
+      "steps"
+    ],
+    "factory_action_feature_resolution_pending": false,
+    "interpretation": "1000 demonstrations, task-balanced sampling and150000 updates/decay; original model/loss unchanged"
+  },
+  "baseline_train_config_sha256": "44338ba38d0eb12bf33d344dd4a6cb83ff014ab3b53ffac394a601d648777b09",
+  "changes": [
+    "retain latest500 plus50 additional successes per task; total1000",
+    "new merged dataset normalization",
+    "task-balanced frame stream",
+    "150000 updates and cosine decay; warmup1000 unchanged",
+    "exact consumed sampler resume",
+    "output paths",
+    "keep latest checkpoint only"
+  ],
+  "action_representation": "absolute_joint_targets_v1",
+  "original_forward_loss_unchanged": true,
+  "chunk_size": 50,
+  "n_action_steps": 50,
+  "training_steps": 150000,
+  "training_seed": 1000,
+  "batch_size": 16,
+  "sampler": {
+    "schema": "task-balanced-frame-stream-v1",
+    "seed": 1000,
+    "rng": "numpy.PCG64(SeedSequence([seed, global_block_index]))",
+    "numpy_version": "1.26.0",
+    "task_block_size": 10,
+    "within_task": "uniform eligible frames with replacement",
+    "total_samples": 2400000,
+    "eligible_frame_counts": {
+      "0": 26314,
+      "1": 25446,
+      "2": 41683,
+      "3": 44800,
+      "4": 40600,
+      "5": 21400,
+      "6": 82632,
+      "7": 28321,
+      "8": 50781,
+      "9": 91198
+    },
+    "eligible_pool_sha256": "becc3edaa7600cf0d6721e789365f287992ce67979ac00148be162621919d39d",
+    "drop_n_first_frames": 0,
+    "drop_n_last_frames": 0,
+    "resume": "start at checkpoint completed_updates * batch_size; prefetch does not advance consumed cursor"
+  }
+}

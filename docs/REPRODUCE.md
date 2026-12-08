@@ -2,7 +2,7 @@
 
 이 문서는 저장소에 보존한 실험의 실제 실행 기록에 근거한다. 설치·실행 순서와 정확한 실험 조건을 구분하며, 각 결과의 변경점과 비교 범위는 [실험 기록](EXPERIMENTS.md)을 따른다.
 
-최종 채택은 **시연 교체·태스크 균등 추출·100,000스텝** 모델이다. README와 실험 문서는 진단·가설·판정을 중심으로 재배열했지만, 이 문서와 동결 소스의 실제 실행 이력은 유지한다. 현재 최종 모델은 태스크당25회 탐색 평가이며 공지의50회 검증과 가중치 배포는 남아 있다. [제출 준비 상태](SUBMISSION.md)와 [로컬 최종 모델의50회 평가 명령](../submission/eval_command.local.txt)을 구분해 확인한다.
+최신 제출 후보는 **기존 개선 시연 500개 + 신규 500개·태스크 균등 추출·150,000스텝** 모델이다. 공개 base에서 새로 학습했으며 100k 모델을 이어 학습한 것이 아니다. 공개 50회/태스크는 완료했고, 가중치 배포와 조교의 미공개 평가는 남아 있다. 이전 100k와 동일 데이터 25k 대조의 실제 실행 이력과 재현 조건은 아래에 그대로 보존한다. [제출 준비 상태](SUBMISSION.md)와 [로컬 최종 모델의50회 평가 명령](../submission/eval_command.local.txt)을 구분해 확인한다.
 
 ## 공개 파일로 바로 확인하기
 
@@ -185,3 +185,29 @@ python vla/train_joint_delta.py --run "$VLA_RUNS/joint_delta_20261203" \
 사용 소스는 [100k source](../artifacts/results/drawer_clearance_balanced/source/)와 [25k source](../artifacts/results/drawer_clearance_budget25k/source/)에 기록했다. `run_drawer_clearance_balanced_pipeline.py`와 `run_drawer_budget25k_pipeline.py`가 감독 실행을, 각 `train_*.py`가 학습을 담당한다. 스냅샷은 실험 당시의 경로·해시 검사를 보존하므로 새 환경에는 외부 의존성·데이터·모델과 새 run ID에 맞는 manifest가 필요하다. 완료된 run에 덮어쓰는 재개 명령으로 재현하지 않는다.
 
 공개 검증기는 양쪽 250회 집계·짝 비교·seed·모델 식별자와 학습 기록을 확인한다. 학습 스텝과 LR 궤적을 함께 바꾼 비교이며, 같은 LR 스케줄의 25k 체크포인트 평가나 여러 학습 seed 재현은 아직 수행하지 않았다.
+
+## 최신 1000개·150k 확장과 공개 500회 평가
+
+완료 실행은 `expanded1000_balanced150k_20261207`이다. [상세 문서](EXPANDED1000_150K.md), [실험 프로토콜](../artifacts/results/expanded1000_balanced150k/experiment_protocol.json), [동결 소스](../artifacts/results/expanded1000_balanced150k/source/)와 [최종 학습 설정](../artifacts/results/expanded1000_balanced150k/train/checkpoints/150000/pretrained_model/train_config.json)을 함께 확인한다.
+
+1. 직전 100k의 검증된 500개 시연을 정확히 유지한다. 같은 oracle 전략으로 각 태스크에서 새 성공 시연 50개를 수집한다. 추가 채택 seed의 실제 범위는 100–167이며 pilot은 학습에서 제외한다. T3/T10 측면 파지, T4/T7 접촉 회피와 나머지 원래 oracle의 동작은 그대로다.
+2. `prepare_expanded1000.py`가 원본 500개 provenance 보존, 신규 500개의 성공·전략·접촉 검증, 배열·영상·태스크 매핑을 확인하고 **1000개·453,175프레임**을 병합한다. 전체 전역 정규화 통계를 다시 계산한다.
+3. `train_expanded1000.py`는 같은 고정 공개 base에서 새로 **150k·batch16·seed1000·warmup1000·cosine150k** 학습한다. 태스크 균등 추출로 실제 240만 표본·각 태스크24만 표본을 소비한다. 마지막 완료 `150000/pretrained_model`을 사용한다.
+4. `eval_smolvla_instrumented.py`로 원래 horizon·성공 판정과 action50, 공개 seed100000–100049를 각 태스크에 적용했다. 저장된 10개 validation이 모두 PASS이며 **438/500**이다.
+5. `analyze_expanded1000.py`는 직전100k와 공통250쌍(213→219), 원래 Baseline과 전체500쌍(274→438)을 분리해 집계한다. 전체 NPZ가 없는 공개 묶음에서는 경량 검증기로 집계·식별자·복사 해시만 재검사한다.
+
+원래 작업공간에서 사용한 entrypoint 형태는 다음과 같다. 새 실행에서는 외부 의존성·데이터·모델 cache와 새 run의 protocol·manifest를 먼저 준비해야 한다. 현재 동결 경로와 해시를 제거하고 완료된 run에 덮어쓰는 재현 절차가 아니다.
+
+```bash
+# CPU 데이터 검사: 새로 준비한 run을 지정한다.
+python vla/train_expanded1000.py --run "$EXPANDED_RUN" --cpu-check
+# 공식 학습: 공개 base에서 시작. 감독 파이프라인이 같은 명령을 실행한다.
+python vla/train_expanded1000.py --run "$EXPANDED_RUN" \
+  --output "$EXPANDED_RUN/train" --steps 150000 --save-freq 5000 --max-vram-gb 7.0
+# 수집·검증·학습·평가·분석 전체를 감독하는 entrypoint
+python vla/run_expanded1000_pipeline.py --run "$EXPANDED_RUN" --resume
+```
+
+`EXPANDED_RUN`은 준비한 별도 실험 디렉터리다. 위 개별 학습 명령과 전체 감독 명령을 동시에 실행하지 않는다. 재개 시 optimizer·scheduler·RNG와 실제 소비한 sampler cursor를 검증한다. 이전 완료 실험이나 폐기한 실험을 자동으로 재시작하지 않는다.
+
+완료 평가와 같은 모델·seed·action50을 쓰는 로컬 재평가 명령은 [eval_command.local.txt](../submission/eval_command.local.txt)에 있다. 완료 결과는 계측 평가기가 생성했고, 해당 파일은 원래 `eval_smolvla.sh` 인터페이스를 쓰는 **별도 출력 경로의 재평가 예시**다. 이번 문서 갱신에서 재실행하지 않았다. 가중치 배포 후 다운로드 경로와 파일 해시를 확인해야 외부 제출용 실행 명령이 된다.

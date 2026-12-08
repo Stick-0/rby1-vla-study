@@ -1,0 +1,21 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>1,000개 시연·150k 학습 평가</title>
+<style>body{max-width:1100px;margin:32px auto;padding:0 20px;font-family:system-ui;line-height:1.65}table{border-collapse:collapse;width:100%;margin:18px 0}td,th{border:1px solid #bbb;padding:8px;text-align:left}th{background:#eef3f6}</style></head><body>
+<h1>기존 500개 + 신규 500개 시연, 태스크 균등 150k 학습</h1><p>2026-12-08T17:48:01.504663+09:00</p>
+<p>태스크당 100개, 합계 1,000개 시연·453,175프레임으로 공개 base에서 새로 학습했다.
+150,000 업데이트, batch 16, 학습 seed 1000, warmup 1,000·cosine decay 150,000이다. 실제 소비 표본은 총 2,400,000개, 태스크당 240,000개다.
+입력 RGB3·현재 상태16·언어와 50×16 절대 행동, 실행 길이50, 15Hz 및 원래 환경·성공 판정·horizon을 유지했다. GT·관측기·증분 행동을 추가하지 않았다.</p>
+<h2>전체 500회 결과</h2><p><strong>438/500, 87.6%.</strong>
+T1–T10 각50회, seed 100000–100049다. 태스크율 평균 ± 태스크 간 모집단 SD(ddof=0)는 87.60% ± 13.41%p다.
+반복 학습 seed의 표준편차나 평균의 신뢰구간이 아니다.</p>
+<h2>직전 100k와 비교 가능한 250쌍</h2><p>직전 모델은 각25회만 평가되어 앞25개 seed 100000–100024의 교집합만 비교한다.
+직전 213/250 → 신규 219/250, +2.4%p.
+실패→성공 24쌍, 성공→실패 18쌍, exact McNemar p=0.440799.
+직전 모델의 뒤25개 성적이나 전체500회 성적을 추정하지 않았다.</p>
+<h2>원래 Baseline의 전체 500쌍과 비교</h2><p>원래 Baseline 274/500 → 신규 438/500,
++32.8%p, 실패→성공 184쌍·성공→실패 20쌍,
+exact p=2.13157e-34. 원래 데이터·추출 방식·학습 예산이 다른 역사적 기준이다.</p>
+<table><tr><th>태스크</th><th>원래 Baseline</th><th>신규 전체</th><th>직전100k 앞25</th><th>신규 앞25</th><th>앞25 차이</th><th>앞25 개선/악화 쌍</th></tr><tr><td>T1</td><td>41/50</td><td>49/50</td><td>22/25</td><td>24/25</td><td>+8.0%p</td><td>2 / 0</td></tr><tr><td>T2</td><td>24/50</td><td>47/50</td><td>23/25</td><td>23/25</td><td>+0.0%p</td><td>1 / 1</td></tr><tr><td>T3</td><td>12/50</td><td>46/50</td><td>23/25</td><td>23/25</td><td>+0.0%p</td><td>2 / 2</td></tr><tr><td>T4</td><td>24/50</td><td>38/50</td><td>21/25</td><td>19/25</td><td>-8.0%p</td><td>2 / 4</td></tr><tr><td>T5</td><td>40/50</td><td>48/50</td><td>23/25</td><td>25/25</td><td>+8.0%p</td><td>2 / 0</td></tr><tr><td>T6</td><td>49/50</td><td>50/50</td><td>25/25</td><td>25/25</td><td>+0.0%p</td><td>0 / 0</td></tr><tr><td>T7</td><td>8/50</td><td>33/50</td><td>13/25</td><td>19/25</td><td>+24.0%p</td><td>10 / 4</td></tr><tr><td>T8</td><td>43/50</td><td>49/50</td><td>25/25</td><td>25/25</td><td>+0.0%p</td><td>0 / 0</td></tr><tr><td>T9</td><td>25/50</td><td>31/50</td><td>15/25</td><td>14/25</td><td>-4.0%p</td><td>4 / 5</td></tr><tr><td>T10</td><td>8/50</td><td>47/50</td><td>23/25</td><td>22/25</td><td>-4.0%p</td><td>1 / 2</td></tr></table>
+<h2>같은 범위의 실패 분포</h2><h3>parent_paired250</h3><table><tr><th>진단 분류</th><th>parent100k_first25</th><th>expanded150k_first25</th></tr><tr><td>approach</td><td>1</td><td>0</td></tr><tr><td>grasp</td><td>10</td><td>11</td></tr><tr><td>place</td><td>18</td><td>14</td></tr><tr><td>timeout</td><td>1</td><td>1</td></tr><tr><td>transport</td><td>7</td><td>5</td></tr></table><h3>baseline_paired500</h3><table><tr><th>진단 분류</th><th>original_baseline50</th><th>expanded150k50</th></tr><tr><td>approach</td><td>4</td><td>0</td></tr><tr><td>grasp</td><td>111</td><td>25</td></tr><tr><td>place</td><td>76</td><td>28</td></tr><tr><td>timeout</td><td>2</td><td>1</td></tr><tr><td>transport</td><td>33</td><td>8</td></tr></table><p>양쪽을 같은 사후 trace 분류기로 다시 집계했다. 공식 성공을 다시 정의하지 않는다.
+T7/T9의 선행 서랍 실패가 그릇 파지 실패로 표시될 수 있어, 라벨만으로 실제 파지·관절 추종·충돌 원인을 확정하지 않는다.</p>
+<h2>비교 한계</h2><ul><li>직전500개/100k에서1000개/150k로 데이터 수와 업데이트 예산이 함께 바뀌었다. 정규화 통계와 LR 감소 기간도 달라 각 요인의 효과를 분리하지 못한다.</li><li>직전100k 모델은 태스크당25회만 있으므로 주 비교는 교집합250쌍이다. 신규 전체500회 성공률과 직전250회 성공률의 차이를 짝 효과로 보고하지 않는다.</li><li>원래 Baseline은500회가 있지만 시연·추출 방식·학습 예산도 다른 역사적 기준이다.</li><li>단일 학습 seed와 layout당 한 rollout이다. 공개 평가 seed를 반복 진단에 사용해 독립 holdout 일반화나 학습 seed 분산을 검증하지 못한다.</li><li>동일 layout에서도 물리·렌더링·정책 난수와 GPU 수치 연산의 완전 동일성은 보장하지 않는다.</li><li>태스크율 표준편차는10개 태스크 간 모집단 SD(ddof=0)다. 반복 학습·평가의 SD나 신뢰구간이 아니다.</li><li>exact McNemar는 두 고정 모델의 동일 layout 짝을 비교하며 태스크별 다중비교 보정은 없다. 실패 분류는 공식 성공 판정이나 물리 원인 판정을 대체하지 않는다.</li></ul>
+<p><a href="comparison.json">전체 수치·개별 실패·모델 및 데이터 검증 근거</a></p></body></html>

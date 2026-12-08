@@ -1,0 +1,160 @@
+{
+  "task": "T9",
+  "seed": 141,
+  "status": "ready_to_export",
+  "success_original": true,
+  "final_raw_predicate": true,
+  "strategy_report": {
+    "passed": true,
+    "task": "T9",
+    "strategy": "original_oracle_unchanged",
+    "method_gate": "not_applicable_original_oracle"
+  },
+  "self_contacts": {},
+  "scene_contacts": {
+    "ee_left|/World/Scene/storage_furniture_right_group_1": {
+      "frames": 34,
+      "max_impulse": 0.2364280244563532
+    }
+  },
+  "frames": 511,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000141/raw/episode-4546c4356ce24b23bb4579ea741acdfe",
+  "failure_stage": null,
+  "error": null,
+  "moves": [
+    [
+      "bowl:approach",
+      0.0078,
+      0.016,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:pregrasp",
+      0.0004,
+      0.001,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:lift",
+      0.0006,
+      0.001,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:lift",
+      0.0009,
+      0.001,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:carry",
+      0.0037,
+      0.017,
+      [
+        0.002,
+        0.172
+      ]
+    ],
+    [
+      "bowl:place",
+      0.0333,
+      0.114,
+      [
+        0.173
+      ]
+    ],
+    [
+      "bowl:release_up",
+      0.0006,
+      0.001,
+      [
+        0.195
+      ]
+    ],
+    [
+      "drawer:approach",
+      0.0065,
+      0.074,
+      [
+        0.195
+      ]
+    ],
+    [
+      "drawer:prepush",
+      0.0003,
+      0.001,
+      [
+        0.195
+      ]
+    ],
+    [
+      "drawer:push",
+      0.0005,
+      0.001,
+      [
+        0.046
+      ]
+    ],
+    [
+      "drawer:regrip_pose",
+      0.0006,
+      0.001,
+      [
+        0.046
+      ]
+    ],
+    [
+      "drawer:regrip_pose",
+      0.0009,
+      0.001,
+      [
+        0.046
+      ]
+    ],
+    [
+      "drawer:regrip_pose",
+      0.0095,
+      0.602,
+      [
+        0.046
+      ]
+    ],
+    [
+      "drawer:prepush",
+      0.003,
+      0.043,
+      [
+        0.046
+      ]
+    ],
+    [
+      "drawer:push",
+      0.0237,
+      0.046,
+      []
+    ],
+    [
+      "drawer:back",
+      0.0006,
+      0.004,
+      []
+    ],
+    [
+      "drawer:back",
+      0.0006,
+      0.001,
+      []
+    ]
+  ],
+  "notes": {},
+  "wall_seconds": 140.63,
+  "finished_at": "2026-12-07T20:54:38+09:00"
+}

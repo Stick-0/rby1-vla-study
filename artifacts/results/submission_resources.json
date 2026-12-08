@@ -1,6 +1,6 @@
 {
   "schema": "submission-resources-v1",
-  "generated_at": "2026-12-07T02:15:57.340162+00:00",
+  "generated_at": "2026-12-08T12:12:53.148137+00:00",
   "status": "verified_evidence_with_pending_submission_items",
   "scope": "Read-derived documentation only; no evaluation, training, weight upload or source-run mutation performed.",
   "assignment_dates_user_provided": {
@@ -227,6 +227,74 @@
         100000,
         100024
       ]
+    },
+    "expanded1000_balanced150k": {
+      "tasks": [
+        {
+          "task": "T1",
+          "successes": 49,
+          "episodes": 50,
+          "success_rate_percent": 98
+        },
+        {
+          "task": "T2",
+          "successes": 47,
+          "episodes": 50,
+          "success_rate_percent": 94
+        },
+        {
+          "task": "T3",
+          "successes": 46,
+          "episodes": 50,
+          "success_rate_percent": 92
+        },
+        {
+          "task": "T4",
+          "successes": 38,
+          "episodes": 50,
+          "success_rate_percent": 76
+        },
+        {
+          "task": "T5",
+          "successes": 48,
+          "episodes": 50,
+          "success_rate_percent": 96
+        },
+        {
+          "task": "T6",
+          "successes": 50,
+          "episodes": 50,
+          "success_rate_percent": 100
+        },
+        {
+          "task": "T7",
+          "successes": 33,
+          "episodes": 50,
+          "success_rate_percent": 66
+        },
+        {
+          "task": "T8",
+          "successes": 49,
+          "episodes": 50,
+          "success_rate_percent": 98
+        },
+        {
+          "task": "T9",
+          "successes": 31,
+          "episodes": 50,
+          "success_rate_percent": 62
+        },
+        {
+          "task": "T10",
+          "successes": 47,
+          "episodes": 50,
+          "success_rate_percent": 94
+        }
+      ],
+      "episodes": 500,
+      "successes": 438,
+      "task_rate_mean_percent": 87.6,
+      "task_rate_population_std_pp": 13.410443691392166
     }
   },
   "resource_measurements": {
@@ -347,6 +415,61 @@
         "nvidia_smi_sampled_peak_mib": 5769,
         "monitor_sample_interval_seconds": 1
       }
+    },
+    "expanded1000_balanced150k": {
+      "training_steps": 150000,
+      "training_seed": 1000,
+      "batch_size": 16,
+      "checkpoint": {
+        "pretrained_model_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/150000/pretrained_model",
+        "model_safetensors_sha256": "7e6b7ff09207f970878b2db2e45237721f9a918d9b4268451ec2b734690ed82b",
+        "model_bytes": 906712520,
+        "exists_and_sha_verified": true,
+        "weight_publication_status": "pending_not_uploaded",
+        "training_state_required_for_inference_delivery": false
+      },
+      "dataset": {
+        "episodes": 1000,
+        "episodes_per_task": 100,
+        "frames": 453175,
+        "retained_episodes": 500,
+        "additional_episodes": 500,
+        "training_layout_seed_range_allowed": [
+          0,
+          9999
+        ],
+        "actual_layout_seed_min": 0,
+        "actual_layout_seed_max": 167,
+        "all1000_seeds_in_range": true,
+        "evaluation_seed_overlap": false,
+        "pilot_in_training": false
+      },
+      "wall_seconds": {
+        "training_stage": 32921.845255791966,
+        "trainer_internal": 32902.214979981014,
+        "evaluation_stages_sum": 34311.08014974801
+      },
+      "gpu_memory": {
+        "nvidia_smi_sampled_peak_training_mib": 6714,
+        "nvidia_smi_sampled_peak_evaluation_mib": 5760,
+        "sample_interval_seconds": 10,
+        "measurement": "sum of nvidia-smi query-compute-apps used_memory; all observed train/eval samples had one compute process",
+        "max_observed_compute_processes": 1,
+        "not_continuous_peak": true,
+        "pytorch_max_reserved_gib_separate": 6.08984375
+      },
+      "evaluation": {
+        "episodes_per_task": 50,
+        "episodes": 500,
+        "seed_range": [
+          100000,
+          100049
+        ],
+        "chunk_size": 50,
+        "n_action_steps": 50,
+        "required_episodes_per_task": 50,
+        "missing_episodes": 0
+      }
     }
   },
   "same25seed_failure_stages": {
@@ -370,13 +493,19 @@
       "timeout": 7,
       "place": 26,
       "approach": 4
+    },
+    "expanded150k": {
+      "grasp": 11,
+      "transport": 5,
+      "place": 14,
+      "timeout": 1
     }
   },
   "failure_stage_caveat": "Ordered heuristics from rollout traces; not full official predicate reconstruction or proven causal categories.",
   "pending": [
-    "Final checkpoint evaluation on remaining25 prescribed seeds per task;250 additional episodes, then50/task aggregate.",
     "Publish final inference checkpoint via permitted Hugging Face or Git LFS link and verify a downloadable matching eval command.",
-    "Prepare/publish presentation, selected success/failure videos and contribution roles; this audit does not claim these deliverables already exist."
+    "Prepare/publish presentation, selected success/failure videos and contribution roles; this audit does not claim these deliverables already exist.",
+    "Assistant/TA undisclosed-seed evaluation is not available; public-layout improvements do not establish an independent holdout gain."
   ],
   "source_hashes": [
     {
@@ -816,7 +945,209 @@
       "sha256": "78bcd9c8d4a23bd830a7d7d46f58bd70c2f51b6872f3c4552e5d4f3de1221d65",
       "bytes": 214114,
       "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/dataset_manifest.json",
+      "sha256": "db7641b867bb9f521838a907cee5440598d75e53763a54f124080faceeaeb13a",
+      "bytes": 9562497,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/dataset_validation.json",
+      "sha256": "f4728ad164023fc45e64c47d687c382f37ea49c3c0be3ef40e5135fd8b602ca1",
+      "bytes": 124556,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/experiment_protocol.json",
+      "sha256": "215c910845819ccb683f9f649931177389db275c1ac15992a68caea024dcf54c",
+      "bytes": 4338,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/immutable_manifest.json",
+      "sha256": "7f545ec7e0071c449fde8038c0c3049b08eeb9c48337029ea8d09c6385ff72c0",
+      "bytes": 448649,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/analysis/comparison.json",
+      "sha256": "901c9c43f93c5df2fd58de1fc1c914af4d2cf7b3a3c9669474c899dbf14fe2fc",
+      "bytes": 314185,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/train/training_status.json",
+      "sha256": "852d2feb36005f71d707a081a81494de803418f3324efeffa331f5007ff28aa8",
+      "bytes": 1647,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/training.json",
+      "sha256": "a7d97200859e52fd94a47b7ab223fb9dad3ae809b13b826b3437ee13793689c7",
+      "bytes": 1010,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/vram.csv",
+      "sha256": "e642249914a50c8f07181c0dc6135b167845121cfd1163356df4cdbd25870d27",
+      "bytes": 903004,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T1/episodes.json",
+      "sha256": "a4d94c80ba6380b9d82df513ebec07a7e5bc115415a76e63cfa9cd27bb65cb81",
+      "bytes": 19574,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T2/episodes.json",
+      "sha256": "4bafbc1eb5e38b866838d6f9dfdc25b1ea2c00844e7d25a373d3ba21424d8c38",
+      "bytes": 19574,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T3/episodes.json",
+      "sha256": "29881cc75a1e9dfe9b6bd99f00ae726db849ec58b275b519297f02927d7e74f4",
+      "bytes": 19586,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T4/episodes.json",
+      "sha256": "e59718d9bae3aaefe6a9b912042e494b1d366916797586803194cf86901e9114",
+      "bytes": 19578,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T5/episodes.json",
+      "sha256": "8f496b79b92289aab9424fd2944918a7a3873fd3c4028519980c79103d60cd49",
+      "bytes": 19626,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T6/episodes.json",
+      "sha256": "7ba78cba91bddaa631e3e2377f9fa6b847a8e182b19d7d33c8327cb78f90f6c3",
+      "bytes": 19578,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T7/episodes.json",
+      "sha256": "7c8f5987906dd5c73bcc2c8c268712858759a4b3752f441f0653e4c2ec4727d7",
+      "bytes": 19667,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T8/episodes.json",
+      "sha256": "cf91f36c0c660d64ca0182cec9fd0ef5034d01d0a3702f59f55c9173c2eb44b5",
+      "bytes": 19573,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T9/episodes.json",
+      "sha256": "0e9c23d5f669038deb34eccc699bd3cfcc130788d8411714dac9f1523119c37e",
+      "bytes": 19699,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/eval/T10/episodes.json",
+      "sha256": "b3dc7b9174b0a53805de807cac48834e23857078a79bc3c9aa43294d7292e6d2",
+      "bytes": 19684,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T1.json",
+      "sha256": "53f3feea05df21c459aef6f550e300923b917380ba91936c71801d15cf67475c",
+      "bytes": 1155,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T2.json",
+      "sha256": "b3ca2917dd85924b0ede7f81dd7e2cea60d95e2740a46259137d04f6ce2c520e",
+      "bytes": 1155,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T3.json",
+      "sha256": "019391f402176f474fd3ed3fd7647c8fd8209832c7ee299becaf7d420c77b11d",
+      "bytes": 1155,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T4.json",
+      "sha256": "a54b0fcac4e856929fd67cff7006dbebd515186387f9a0c345864c884b945b9c",
+      "bytes": 1155,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T5.json",
+      "sha256": "59f0ad89399f7720e7a810b4a9af9fafce1bb0b7d9aa818f3871f332e5177c8a",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T6.json",
+      "sha256": "7cc79827d62dde52762177d2d04284ce8494f63b4315b77b12854313cd39f1d9",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T7.json",
+      "sha256": "33c06144dc381624509c95e03f8c960687dfda21417a0847abc803c1d83de8ae",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T8.json",
+      "sha256": "91678583b833761faebfa4801b184d4b5dd0172e9baf3c698cfe63d2835e3287",
+      "bytes": 1154,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T9.json",
+      "sha256": "56774857bf34bc836e89a0bf94be618a14cd93e628a57cd27785b635d2a86672",
+      "bytes": 1155,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/stages/eval_T10.json",
+      "sha256": "bdfc625373f30044d0e1c302318695fb187ac85c34a947bda2c03eee9c4c8df3",
+      "bytes": 1158,
+      "published": true
+    },
+    {
+      "path": "artifacts/results/expanded1000_balanced150k/train/checkpoints/150000/pretrained_model/expanded1000_manifest.json",
+      "sha256": "d0422d0cb63f5c900d7be415159edcb4aef72dfb29de95f1d59e36fe10a4faa1",
+      "bytes": 7335,
+      "published": true
     }
   ],
-  "raw_csv_copied": false
+  "raw_csv_copied": true,
+  "selected_model": "expanded1000_balanced150k",
+  "full50seed_failure_stages": {
+    "original_baseline50": {
+      "grasp": 111,
+      "transport": 33,
+      "place": 76,
+      "timeout": 2,
+      "approach": 4
+    },
+    "expanded150k50": {
+      "grasp": 25,
+      "transport": 8,
+      "place": 28,
+      "timeout": 1
+    }
+  },
+  "latest_paired_comparison": {
+    "episodes": 250,
+    "baseline_successes": 213,
+    "candidate_successes": 219,
+    "baseline_rate": 0.852,
+    "candidate_rate": 0.876,
+    "difference_pp": 2.4,
+    "failure_to_success": 24,
+    "success_to_failure": 18,
+    "mcnemar_exact_two_sided_p": 0.44079906734259566
+  },
+  "raw_csv_publication_note": "Historical CSVs remain excluded; expanded1000_balanced150k/vram.csv is published for reproducible resource reporting."
 }

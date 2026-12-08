@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "stage": "pilot_T4",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/collect_expanded1000.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207",
+    "--task",
+    "T4",
+    "--pilot"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/logs/pilot_T4_attempt01.log",
+  "log_sha256": "ac50424e878816f2b6fc605e48c77259061840cde60fc89aa44088fa378f872f",
+  "finished_at": "2026-12-07T11:42:36+09:00",
+  "elapsed_seconds": 62.70094767899718,
+  "peak_gpu_mib": 3422
+}

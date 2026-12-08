@@ -2,7 +2,7 @@
 
 이 저장소는 RB-Y1 VLA 실험의 코드·결과·재현 기록을 정리한 연구 기록이다. 기존 Ant·모방학습 저장소와 같은 GitHub 계정에 공개한다.
 
-과제 공지에 맞춘 README와 실험 문서의 순서는 **설명용 편집 순서**다. 원본 실행일·프로토콜·평가 결과를 바꾸지 않았으며, 뒤에 실행한25k 대조를 앞에서 설명하고100k 개선안을 마지막에 배치했다. [보고용 통계](../artifacts/results/submission_evidence.json)는 공개 episode 기록을 재계산한 값이고 [자원 측정 근거](../artifacts/results/submission_resources.json)는 기존 기록의 요약이다. 모델 가중치 업로드나 추가 평가를 완료했다는 뜻이 아니다. [제출 준비 상태](SUBMISSION.md)에 남은 항목을 별도로 적었다.
+과제 공지에 맞춘 README와 실험 문서의 순서는 **설명용 편집 순서**다. 원본 실행일·프로토콜·평가 결과를 바꾸지 않았으며, 뒤에 실행한 25k 대조를 앞에서 설명하고 100k를 당시 개선안으로 정리했다. 이후 완료된 1000개·150k 확장은 별도 최신 실험으로 추가했다. [보고용 통계](../artifacts/results/submission_evidence.json)는 공개 episode 기록을 재계산한 값이고 [자원 측정 근거](../artifacts/results/submission_resources.json)는 기존 기록의 요약이다. 최신 모델의 공개 500회 평가는 완료했지만, 이 문서 공개가 모델 가중치 업로드나 조교의 미공개 평가 완료를 뜻하지는 않는다. [제출 준비 상태](SUBMISSION.md)에 남은 항목을 별도로 적었다.
 
 ## 포함
 
@@ -18,6 +18,8 @@
 `artifacts/results`에 있는 파일·디렉터리 이름은 공개 저장소용 이름이다. JSON 안의 절대 경로와 해시, `overlay`의 기존 경로는 실험 당시 기록이므로 그 경로의 모든 파일이 여기 포함됐다는 의미가 아니다. [copied_files.json](../artifacts/provenance/copied_files.json)은 원본 위치·공개 위치·바이트 수·SHA256을 연결한다. [files.sha256](../artifacts/provenance/files.sha256)은 최종 공개 파일을 검증한다.
 
 2026-12-05 완료한 [파지·서랍 시범 교체](STRATEGY_REPLACEMENT.md)는 [별도 결과 묶음](../artifacts/results/strategy_replacement/)에 수집·병합 검증 기록, 학습 설정, 250회 평가 결과, 분석과 사용 소스 복사본을 보관한다. 이 묶음의 [archive_provenance.json](../artifacts/results/strategy_replacement/archive_provenance.json)은 원본과 공개 파일의 경로·해시·제외 범위를 기록한다. 기존 실험의 소스·결과는 보존하고 통합 HTML에 새 결과를 추가했다.
+
+2026-12-08 완료한 [1000개·150k 확장](EXPANDED1000_150K.md)은 [별도 결과 묶음](../artifacts/results/expanded1000_balanced150k/), [설정](../artifacts/configs/expanded1000_balanced150k/), [HTML](../reports/expanded1000_balanced150k/report.html)에 추가했다. 1000개 데이터 검증·수집 기록, 150k 학습 설정·상태·경량 로그, 500회 평가 JSON, 공통 250회 및 전체 500회 비교와 동결 소스를 포함한다. 이전 100k·25k의 결과는 보존한다. 이 신규 묶음에는 모델·optimizer 가중치와 `training_state` 전체(JSON 포함), 전체 데이터·영상·원시 NPZ를 넣지 않는다. 소비 표본·sampler 상태의 검증 근거는 추론용 체크포인트 manifest와 `training_status.json`에 보존했다. 가중치 다운로드 링크는 아직 없으며, 이전 archive의 공개 범위는 소급 변경하지 않았다.
 
 ## HTML의 공개용 링크
 

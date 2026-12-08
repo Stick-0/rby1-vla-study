@@ -1,0 +1,148 @@
+{
+  "task": "T5",
+  "seed": 9000,
+  "status": "ready_to_export",
+  "success_original": true,
+  "final_raw_predicate": true,
+  "strategy_report": {
+    "passed": true,
+    "task": "T5",
+    "strategy": "original_oracle_unchanged",
+    "method_gate": "not_applicable_original_oracle"
+  },
+  "self_contacts": {},
+  "scene_contacts": {},
+  "frames": 406,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/preflight_oracles/T5/episodes/seed009000/raw/episode-b9d2e0ca03ce4d319611e9f33f8d5ac8",
+  "failure_stage": null,
+  "error": null,
+  "moves": [
+    [
+      "approach",
+      0.0007,
+      0.005,
+      []
+    ],
+    [
+      "pregrasp",
+      0.0016,
+      0.002,
+      []
+    ],
+    [
+      "open",
+      0.0206,
+      0.058,
+      [
+        0.165
+      ]
+    ],
+    [
+      "release_back",
+      0.0157,
+      0.054,
+      [
+        0.181
+      ]
+    ],
+    [
+      "push_lift",
+      0.0011,
+      0.009,
+      [
+        0.181
+      ]
+    ],
+    [
+      "push_turn",
+      0.0114,
+      0.051,
+      [
+        0.181
+      ]
+    ],
+    [
+      "push_approach",
+      0.0084,
+      0.038,
+      [
+        0.181
+      ]
+    ],
+    [
+      "push_insert",
+      0.0009,
+      0.001,
+      [
+        0.181
+      ]
+    ],
+    [
+      "push",
+      0.05,
+      0.154,
+      [
+        0.266
+      ]
+    ],
+    [
+      "push",
+      0.0461,
+      0.13,
+      [
+        0.435
+      ]
+    ],
+    [
+      "push",
+      0.0441,
+      0.157,
+      [
+        0.729
+      ]
+    ],
+    [
+      "push",
+      0.0393,
+      0.092,
+      [
+        0.884
+      ]
+    ],
+    [
+      "push",
+      0.0449,
+      0.085,
+      [
+        1.024
+      ]
+    ],
+    [
+      "push",
+      0.0131,
+      0.091,
+      [
+        1.463
+      ]
+    ],
+    [
+      "push_up",
+      0.0177,
+      0.272,
+      [
+        1.571
+      ]
+    ],
+    [
+      "retreat",
+      0.0537,
+      0.692,
+      [
+        1.571
+      ]
+    ]
+  ],
+  "notes": {},
+  "wall_seconds": 114.02,
+  "finished_at": "2026-12-07T11:44:45+09:00"
+}

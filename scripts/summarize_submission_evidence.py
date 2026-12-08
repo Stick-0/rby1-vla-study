@@ -21,6 +21,7 @@ EXPERIMENTS = (
     ("strategy_replacement", 25000, "strategy_replacement_manifest.json"),
     ("drawer_clearance_budget25k", 25000, "drawer_budget25k_manifest.json"),
     ("drawer_clearance_balanced", 100000, "drawer_clearance_balanced_manifest.json"),
+    ("expanded1000_balanced150k", 150000, "expanded1000_manifest.json"),
 )
 
 
@@ -155,14 +156,15 @@ def paired(left, right):
             "mcnemar_exact_two_sided_p": p}
 
 
-def comparison(left_id, right_id, all_rows):
+def comparison(left_id, right_id, all_rows, episodes_per_task=25):
     keys = all_rows[left_id].keys() & all_rows[right_id].keys()
-    expected = {(task, seed) for task in TASKS for seed in range(100000, 100025)}
-    require(keys == expected, f"Expected 25 shared seeds per task: {left_id}/{right_id}")
+    seeds = list(range(100000, 100000 + episodes_per_task))
+    expected = {(task, seed) for task in TASKS for seed in seeds}
+    require(keys == expected, f"Expected {episodes_per_task} shared seeds per task: {left_id}/{right_id}")
     left, right = {k: all_rows[left_id][k] for k in sorted(keys)}, {k: all_rows[right_id][k] for k in sorted(keys)}
     task_pairs = [{"task": task, **paired({k: v for k, v in left.items() if k[0] == task},
                                           {k: v for k, v in right.items() if k[0] == task})} for task in TASKS]
-    return {"left": left_id, "right": right_id, "common_seeds_per_task": list(range(100000, 100025)),
+    return {"left": left_id, "right": right_id, "common_seeds_per_task": seeds,
             "combined": paired(left, right), "tasks": task_pairs,
             "left_common_subset": aggregate(left), "right_common_subset": aggregate(right),
             "inference_limit": "fixed trained models on reused evaluation layouts; unadjusted paired test, not repeated-training-seed uncertainty or an independent holdout"}
@@ -185,10 +187,12 @@ def failure_stages(evidence, name, rows):
     else:
         source = f"artifacts/results/{name}/analysis/comparison.json"
         analysis = evidence.read(source)
-        side = "control25k" if name == "drawer_clearance_budget25k" else "candidate"
+        side = ("expanded150k50" if name == "expanded1000_balanced150k" else
+                "control25k" if name == "drawer_clearance_budget25k" else "candidate")
         for task in TASKS:
             source_rows.extend(analysis["tasks"][task]["failure_details"][side])
-        saved_total = analysis["failure_stages"][side]
+        saved_total = (analysis["failure_stages"]["baseline_paired500"][side]
+                       if name == "expanded1000_balanced150k" else analysis["failure_stages"][side])
         saved_tasks = {task: analysis["tasks"][task]["failure_stages"][side] for task in TASKS}
         selector = f"tasks[Tn].failure_details.{side}"
     failed_keys = {key for key, success in rows.items() if not success}
@@ -202,7 +206,7 @@ def failure_stages(evidence, name, rows):
     return {"source": source, "selector": selector, "evaluation_episodes": len(rows),
             "labelled_failures": len(source_rows), "counts": total, "tasks": by_task,
             "interpretation": "published heuristic/proxy stage labels; not confirmed physical causes; classifier versions may differ across historical experiments",
-            "denominator_warning": "baseline has 500 trials; later runs have 250. Do not compare their raw failure counts as equal exposure."}
+            "denominator_warning": "Baseline and expanded150k each have 500 trials; historical intermediate runs have 250. Match task/seed exposure before comparing counts."}
 
 
 def build():
@@ -232,27 +236,29 @@ def build():
             "evaluation_horizon_steps_by_task": {task: summaries[task]["horizon_steps"] for task in TASKS},
             "failure_stages": failure_stages(evidence, name, rows),
         }
-    final = "drawer_clearance_balanced"
-    require(all(experiments[final]["statistics"]["micro_success_rate"] >= row["statistics"]["micro_success_rate"]
-                for row in experiments.values()), "Recorded final model is no longer the best of the reported runs")
+    final = "expanded1000_balanced150k"
+    parent = "drawer_clearance_balanced"
+    require(experiments[final]["assignment_seed_coverage"]["complete"], "Latest model lacks all50 prescribed seeds/task")
     pairs = {
-        "baseline_to_final_common25": comparison("baseline", final, all_rows),
-        "same_data_25k_to_100k": comparison("drawer_clearance_budget25k", final, all_rows),
-        "strategy_v3_to_final": comparison("strategy_replacement", final, all_rows),
+        "baseline_to_100k_common25": comparison("baseline", parent, all_rows),
+        "same_data_25k_to_100k": comparison("drawer_clearance_budget25k", parent, all_rows),
+        "strategy_v3_to_100k": comparison("strategy_replacement", parent, all_rows),
+        "parent100k_to_expanded150k_common25": comparison(parent, final, all_rows),
+        "baseline_to_expanded150k_full50": comparison("baseline", final, all_rows, episodes_per_task=50),
     }
     prefix_path = "artifacts/results/drawer_clearance_budget25k/sampling_prefix_check.json"
     prefix = evidence.read(prefix_path)
     require(prefix["status"] == "PASS" and prefix["compared_samples"] == 400000, "Missing same-data prefix evidence")
     require(prefix["first400k_chain_sha256"] == prefix["reference_first400k_chain_sha256"], "Sample prefix chain mismatch")
     return {
-        "schema": "assignment-submission-evidence-v1", "evidence_purpose": "assignment reporting",
+        "schema": "assignment-submission-evidence-v2", "evidence_purpose": "assignment reporting",
         "generation": {"method": "CPU standard-library recalculation from existing published evidence",
                        "extra_evaluations_performed": False, "simulator_executed": False,
                        "weights_or_dataset_samples_loaded": False, "deterministic": True},
         "assignment_evaluation_requirement": {"tasks": list(TASKS), "episodes_per_task": 50,
                                               "seeds": list(REQUIRED_SEEDS), "total_episodes": 500},
-        "reported_final_model": {"experiment": final, "training_updates": 100000,
-                                 "reason": "best recorded aggregate success among the four reported runs",
+        "reported_final_model": {"experiment": final, "training_updates": 150000,
+                                 "reason": "latest completed model with full50/task public validation; observed common25 improvement over parent is small and not statistically conclusive",
                                  "evaluation_requirement_complete": experiments[final]["assignment_seed_coverage"]["complete"],
                                  "actual_evaluation_episodes": len(all_rows[final]), "required_evaluation_episodes": 500,
                                  "missing_episodes_not_inferred_or_filled": True},
@@ -266,10 +272,11 @@ def build():
             "training_loss_is_validation_loss": False,
         },
         "reporting_limits": [
-            "The selected final model completed 100000 optimizer updates.",
+            "The latest submission candidate completed150000 optimizer updates on1000 demonstrations, initialized from the public base.",
             "Baseline all-50 results and the paired first-25 baseline subset have different denominators.",
             "Task population SD (ddof=0) describes task heterogeneity, not repeated-seed reproducibility.",
-            "Final model has only 25 evaluated seeds per task; the remaining required 25 are unmeasured.",
+            "Latest150k model completed all50 public seeds/task; the parent100k model has only25/task and is compared only on their common250 pairs.",
+            "Demonstration count500->1000, normalization and optimizer/LR budget100k->150k change together; these effects cannot be separated.",
             "Repeatedly inspected evaluation seeds are not an untouched test set; exploratory paired p-values have no multiplicity correction.",
             "Source hashes verify published records; this script does not rerun simulator predicates or validate excluded tensors.",
         ],
@@ -288,7 +295,7 @@ def main():
         OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False) + "\n")
     print(json.dumps({"status": "PASS", "mode": "check" if args.check else "write",
                       "output": str(OUTPUT.relative_to(ROOT)), "sources": len(result["sources"]),
-                      "final_successes": result["experiments"]["drawer_clearance_balanced"]["statistics"]["successes"],
+                      "final_successes": result["experiments"][result["reported_final_model"]["experiment"]]["statistics"]["successes"],
                       "final_trials": result["reported_final_model"]["actual_evaluation_episodes"],
                       "required_trials": result["reported_final_model"]["required_evaluation_episodes"]}, indent=2))
 

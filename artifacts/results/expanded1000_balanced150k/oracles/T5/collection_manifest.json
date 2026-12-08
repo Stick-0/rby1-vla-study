@@ -1,0 +1,710 @@
+{
+  "status": "complete",
+  "task": "T5",
+  "target": 50,
+  "saved": 50,
+  "episodes": [
+    {
+      "seed": 100,
+      "raw_episode_id": "00a44870fff145e5beaa9eb5abffc35c",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000100/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000100/raw/episode-00a44870fff145e5beaa9eb5abffc35c",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000100/validation.json",
+        "sha256": "cd33f16cb0a87ae0851abfe7035278cc76d94905c5b7dbe0141596d212ab290b"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000100/commit.json",
+      "commit_sha256": "b282586a322c82b2d60d9d168d4c6c3aed8ca61f9a9052172bc99cdb7e6d08a7"
+    },
+    {
+      "seed": 101,
+      "raw_episode_id": "ff27a0a2ee424fccae6bee0b25f0e523",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000101/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000101/raw/episode-ff27a0a2ee424fccae6bee0b25f0e523",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000101/validation.json",
+        "sha256": "bc60222c30582973e5d86a3daed98d0b7a0386458459d372d30ddc413c9ee341"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000101/commit.json",
+      "commit_sha256": "9afac67355af8894c7ca6982f27dfe155eda5904cba5ba78540b03d7ed30a3ba"
+    },
+    {
+      "seed": 102,
+      "raw_episode_id": "c6aa7d7350bd449caf8847f9cb9a9084",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000102/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000102/raw/episode-c6aa7d7350bd449caf8847f9cb9a9084",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000102/validation.json",
+        "sha256": "a89a15b472a90a35bd62d1ef592a53cd0b2664ed4694ab45212a24730402b9a6"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000102/commit.json",
+      "commit_sha256": "06be3bdcb43957870727b9b5d926ea0aa55e7874212923de0ac6551ae89c49dc"
+    },
+    {
+      "seed": 103,
+      "raw_episode_id": "8b1ca8fb16cd4475b6ddbfe95b983e05",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000103/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000103/raw/episode-8b1ca8fb16cd4475b6ddbfe95b983e05",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000103/validation.json",
+        "sha256": "f2a404912eaf5383829f65a60597b45d7a209fe97e3ff96ec9fc54b2910618a9"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000103/commit.json",
+      "commit_sha256": "378d9499bd378579360d4dd5de54de0e073859b581fe52fa3848c2df3f25a0fd"
+    },
+    {
+      "seed": 104,
+      "raw_episode_id": "8bef81586b414f21993f0632509f9568",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000104/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000104/raw/episode-8bef81586b414f21993f0632509f9568",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000104/validation.json",
+        "sha256": "6a224f933b0ef9fcefdb215eab7b67c45b3904bc53030987f8a8649d0cb462c8"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000104/commit.json",
+      "commit_sha256": "d99840f6f94519f654d87431caeccba4d9a06b9de07498a7ce843eccb41268b0"
+    },
+    {
+      "seed": 105,
+      "raw_episode_id": "09ac1397cd384aada9fae90990ae1c9b",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000105/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000105/raw/episode-09ac1397cd384aada9fae90990ae1c9b",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000105/validation.json",
+        "sha256": "93bb0a9e07724163402e8d96670530bcda28431679d4622499cc181e7be951f3"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000105/commit.json",
+      "commit_sha256": "23ec0d509e20b4cfb954f9a9ef0058243df58ce72dfa994134bca2c5c9aec8aa"
+    },
+    {
+      "seed": 106,
+      "raw_episode_id": "b21b11bad3c0452f8a2026f9b6c631cd",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000106/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000106/raw/episode-b21b11bad3c0452f8a2026f9b6c631cd",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000106/validation.json",
+        "sha256": "f756e57f1eab6b0b48d12b888d935fd3a5d37a56da248d0ea7f25c410d04c587"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000106/commit.json",
+      "commit_sha256": "13fff50eb55b50c5ad8af55b0f6fac9d6d1b9bc87a1af805d27f4cbbe9bd2d21"
+    },
+    {
+      "seed": 107,
+      "raw_episode_id": "42090db2f8aa4bc9aae00d977dc8d196",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000107/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000107/raw/episode-42090db2f8aa4bc9aae00d977dc8d196",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000107/validation.json",
+        "sha256": "51ffcd9805fd93891b9c303ac754584c92e8c1aaea512137104bb95e8780c9a9"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000107/commit.json",
+      "commit_sha256": "c52499bd7b825718764896ff144d3fb0e8201b2789e1941da4e945c990cbe8a6"
+    },
+    {
+      "seed": 108,
+      "raw_episode_id": "da8fde50e38546a28c3161bc7f65f227",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000108/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000108/raw/episode-da8fde50e38546a28c3161bc7f65f227",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000108/validation.json",
+        "sha256": "9ffb0e1f6b2ebda13d2e16bf46bf1ab29990e35696e7a1d28e182b803d9ebc6f"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000108/commit.json",
+      "commit_sha256": "c7d1a7d43d57556bed84bd0a94489912e5cb0790ddd9ffb8d9f7bea314d25eea"
+    },
+    {
+      "seed": 109,
+      "raw_episode_id": "8329290f1d1e4dfa8595b8033d6bd3eb",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000109/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000109/raw/episode-8329290f1d1e4dfa8595b8033d6bd3eb",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000109/validation.json",
+        "sha256": "b46d9e878ff14cc11abef76e13bdd0a527ca1742ffbd701a84a33002907d14e5"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000109/commit.json",
+      "commit_sha256": "0b4344e91e4e1aee21a66b3191ecf683167db992712081e6158f133f71cf496b"
+    },
+    {
+      "seed": 110,
+      "raw_episode_id": "2f01b8355b0440d9ad68fd4c5b182f37",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000110/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000110/raw/episode-2f01b8355b0440d9ad68fd4c5b182f37",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000110/validation.json",
+        "sha256": "8fca64b886ccc8dd0a398752ea5f4c8fd2a7874bd4ab62f4746cd2be28f16d28"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000110/commit.json",
+      "commit_sha256": "76821cf0ea8edb3c56b324f745a49295b4d892765d09a6089ecb3a4e97c153fc"
+    },
+    {
+      "seed": 111,
+      "raw_episode_id": "572c8f126877442bad897d0e8721b81a",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000111/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000111/raw/episode-572c8f126877442bad897d0e8721b81a",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000111/validation.json",
+        "sha256": "d8da88cb5a5638eb45052889fa73fe198db130ac2be2bd24d6251ef4d05e0ccb"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000111/commit.json",
+      "commit_sha256": "e6d7cede9257c3452f0a592a4854f3d14756643e14451890237d285b60975928"
+    },
+    {
+      "seed": 112,
+      "raw_episode_id": "a9e9da45082148189bb51133980345df",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000112/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000112/raw/episode-a9e9da45082148189bb51133980345df",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000112/validation.json",
+        "sha256": "c5d9926fbaa1916e47134a3718e17afdfb3c57446ca46095b695eea27e3f9050"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000112/commit.json",
+      "commit_sha256": "46329359aff145810fd06e909dbb310bf27fcd4484c9bdc51d959a5ee89c3e21"
+    },
+    {
+      "seed": 113,
+      "raw_episode_id": "84d632415c4f49f19712f41390c564fb",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000113/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000113/raw/episode-84d632415c4f49f19712f41390c564fb",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000113/validation.json",
+        "sha256": "c3f194a8a2eb1c4c65d6b73445d9a8ba28bdced7dffdd44f9025b580bf0e5c1d"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000113/commit.json",
+      "commit_sha256": "874ac372c44dae4465af5812e34ef625f1d5be14c4cf908a1f2bad9055cbe953"
+    },
+    {
+      "seed": 114,
+      "raw_episode_id": "35bec20810864356929bf20264b56131",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000114/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000114/raw/episode-35bec20810864356929bf20264b56131",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000114/validation.json",
+        "sha256": "dd0d96c4fbe04e608a827ee912a78a99a0d259f3be3fbbd01f2cf99e3a8647d0"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000114/commit.json",
+      "commit_sha256": "8d2c8781f13168583f9129442dd6cd1e988d3cb0fc4c77f52105ca554708a703"
+    },
+    {
+      "seed": 115,
+      "raw_episode_id": "717595336f004a8abf04897ce69d757c",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000115/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000115/raw/episode-717595336f004a8abf04897ce69d757c",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000115/validation.json",
+        "sha256": "4b30208d501121f62f1180be38222ea509146a978ee0968476682143bf800565"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000115/commit.json",
+      "commit_sha256": "efa419defcaa776f36c1fced14fa70fed6d8b78d3ab939379ed4a20961739ea4"
+    },
+    {
+      "seed": 116,
+      "raw_episode_id": "115de3fb31674b68a287a3f33237ff25",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000116/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000116/raw/episode-115de3fb31674b68a287a3f33237ff25",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000116/validation.json",
+        "sha256": "dcddac2b81dcce9e91956b3c08048e61426adc9ca8c626ccb97d2f82a919a08a"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000116/commit.json",
+      "commit_sha256": "e4089448922441d80c02ef6f7fd9c21b12877d3289f0264267edf9b3e5b2d0da"
+    },
+    {
+      "seed": 117,
+      "raw_episode_id": "c310c50887664085af3242f4f8b18bbf",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000117/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000117/raw/episode-c310c50887664085af3242f4f8b18bbf",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000117/validation.json",
+        "sha256": "fd893dd4d67f62598aeb84172c116859814e46a57cb60a21fc325a5d59ae2870"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000117/commit.json",
+      "commit_sha256": "29b901cc553a9149a238f45650b15402888c2b0128dcc932098f5fbee18a06a7"
+    },
+    {
+      "seed": 118,
+      "raw_episode_id": "fca102b956b241a08fbdf3448aa04902",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000118/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000118/raw/episode-fca102b956b241a08fbdf3448aa04902",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000118/validation.json",
+        "sha256": "ade3240be5c3bee0a1e53a8fe8bab340c974ba2d7988487e387de58b0992edaf"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000118/commit.json",
+      "commit_sha256": "9c026d981b836c927879c59fff5f1b364dc395a4a22c66eb2974687ea5ec21a9"
+    },
+    {
+      "seed": 119,
+      "raw_episode_id": "4e221d414be846e1b0a73931c28bc0a5",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000119/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000119/raw/episode-4e221d414be846e1b0a73931c28bc0a5",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000119/validation.json",
+        "sha256": "a28a235572a0dcfff9b5313c8760c4ee53a651843c5879f6704ee7743540e2f7"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000119/commit.json",
+      "commit_sha256": "c2390a2687680a09ebce24abf0d3d4f95f52f59c6e8abfcfbaa1c481c9b68e0e"
+    },
+    {
+      "seed": 120,
+      "raw_episode_id": "da723e5e45dd4ab2b1b5c285a96cd13b",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000120/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000120/raw/episode-da723e5e45dd4ab2b1b5c285a96cd13b",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000120/validation.json",
+        "sha256": "bcee18f57d5188817f88762398f2aa86e91437ae437293fa603ec55e9a876fd1"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000120/commit.json",
+      "commit_sha256": "ec8db5a0ea4ca28a76aba15ffa57972fa63616972af5b05324743459aec8bf09"
+    },
+    {
+      "seed": 121,
+      "raw_episode_id": "b9ef3dc9f6874b708f8c34448409457e",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000121/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000121/raw/episode-b9ef3dc9f6874b708f8c34448409457e",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000121/validation.json",
+        "sha256": "94653889c28349509ea6c95aa9f88a05f3dcb3ecfb5e9f68f02f52065c40b93b"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000121/commit.json",
+      "commit_sha256": "c640d5f66f3796fa79865b1fa7f53c5625f9090bf74a1e75c68d236bb49294e5"
+    },
+    {
+      "seed": 122,
+      "raw_episode_id": "6da108877dec480199735a7bd4883ce7",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000122/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000122/raw/episode-6da108877dec480199735a7bd4883ce7",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000122/validation.json",
+        "sha256": "dfba89434be78da18e5d4e7dc4b85f22c539094a461eae465adbccb8eb5aeed9"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000122/commit.json",
+      "commit_sha256": "aa3e10834915cf9134457b0198a6fa4488c41dd57feec6215632a7a8eab5267a"
+    },
+    {
+      "seed": 123,
+      "raw_episode_id": "7698317336924ed89c89ea56d878a9d7",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000123/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000123/raw/episode-7698317336924ed89c89ea56d878a9d7",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000123/validation.json",
+        "sha256": "961f068e52fbbb762f5851894cfbd110f35dad5ce8e2a64ee7c3957849d2337a"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000123/commit.json",
+      "commit_sha256": "b527a611e066bd4827ac47141bff27c3207ef93ec63bf5329507892179b8d8af"
+    },
+    {
+      "seed": 124,
+      "raw_episode_id": "bd4058bc16ae45b69bdd5125335c6bd4",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000124/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000124/raw/episode-bd4058bc16ae45b69bdd5125335c6bd4",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000124/validation.json",
+        "sha256": "46c91bb5e9845fada0e91b52fc8608ef29c5088f1738f24fd3bb386aaaa41c5e"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000124/commit.json",
+      "commit_sha256": "344649b80185f203e4017885454b2f4a49cdfb428f34bd8a77685e9a93027a24"
+    },
+    {
+      "seed": 125,
+      "raw_episode_id": "6e8a0197c33c4793b7870c97b0b2844c",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000125/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000125/raw/episode-6e8a0197c33c4793b7870c97b0b2844c",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000125/validation.json",
+        "sha256": "48bccfdccef819333be52c81589f1dd4406d825f246d72370eb6f4288d382760"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000125/commit.json",
+      "commit_sha256": "f9077a07e733540a360731d03c2c21b7209f71b7963373cd691f1a1c21d31cf1"
+    },
+    {
+      "seed": 126,
+      "raw_episode_id": "34a4dc458adf43a6aeaeab01da28814d",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000126/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000126/raw/episode-34a4dc458adf43a6aeaeab01da28814d",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000126/validation.json",
+        "sha256": "4ae2c6b472855464713131ac7178dd44ae23d508b6b5d6b105b20a7de6abcf9d"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000126/commit.json",
+      "commit_sha256": "6a4c34a33c46f8b67f043858d4b3ab513def456baa0f1a75cc01c2c95bf74252"
+    },
+    {
+      "seed": 127,
+      "raw_episode_id": "b9dfe7d3716f47bf939364644b3d3c8d",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000127/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000127/raw/episode-b9dfe7d3716f47bf939364644b3d3c8d",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000127/validation.json",
+        "sha256": "7c34191d1408f3c9abd03b28bca7bf2491e37b3a1a4a1bb1c34d485c86c03d90"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000127/commit.json",
+      "commit_sha256": "300c0e58d9a43de1b1bda41f43ab582e5adbc3e33d2da4426853035f1a672264"
+    },
+    {
+      "seed": 128,
+      "raw_episode_id": "1d320717fe694fcfbedb0f3f11be26e3",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000128/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000128/raw/episode-1d320717fe694fcfbedb0f3f11be26e3",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000128/validation.json",
+        "sha256": "dde42e5efb50fd1cf49ff583839898dc8749480f2478df5a78cb15563e417bd6"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000128/commit.json",
+      "commit_sha256": "516e35793cf201a46d2c55aca0f7f026cb1767506b860a440d44fc129fe01670"
+    },
+    {
+      "seed": 129,
+      "raw_episode_id": "91f3d3a0187241419dfb0f25da481815",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000129/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000129/raw/episode-91f3d3a0187241419dfb0f25da481815",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000129/validation.json",
+        "sha256": "d34b5c2341036d76a0542bff6af5b12c3b4805864fdb47d610ba48a6535f02b2"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000129/commit.json",
+      "commit_sha256": "35ee7c1b45e72e57bf95cd118558ab76c4d4e9859abd192ab07caa43c6cef333"
+    },
+    {
+      "seed": 130,
+      "raw_episode_id": "af4c412a22de4d18a27f4a508ab96e8c",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000130/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000130/raw/episode-af4c412a22de4d18a27f4a508ab96e8c",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000130/validation.json",
+        "sha256": "2d23cdafafd9afa6954524ea32f89b44908f0b7eaba5f2df68be4b522de7fa22"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000130/commit.json",
+      "commit_sha256": "751594b5c2934c95196e65914ab2f407fea80422a939aa74fb7ab053d0123dfc"
+    },
+    {
+      "seed": 131,
+      "raw_episode_id": "4f0154337f2548a4aa4b2d217fadf65c",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000131/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000131/raw/episode-4f0154337f2548a4aa4b2d217fadf65c",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000131/validation.json",
+        "sha256": "1fa734dae385ce40882189e90352411a37ea8feefe9e3b368535378a58aeff0a"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000131/commit.json",
+      "commit_sha256": "3f98c6bcc0a0b19815c7bce6728810e4c14bbf998ccf2fb20bf0147aa719ea29"
+    },
+    {
+      "seed": 132,
+      "raw_episode_id": "b857818fcc154080a8baa2ac96d7ee76",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000132/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000132/raw/episode-b857818fcc154080a8baa2ac96d7ee76",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000132/validation.json",
+        "sha256": "d7d8cf01f3c1e56dbbe9b5535a33110e54a44950cec393c8ccf7f273ce9fbca4"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000132/commit.json",
+      "commit_sha256": "c1d7d18b00925035b584f9cce22bda133896df56b3f6752337a651e08eb8d551"
+    },
+    {
+      "seed": 133,
+      "raw_episode_id": "d619d9e72e1f44159883496e703c77f4",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000133/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000133/raw/episode-d619d9e72e1f44159883496e703c77f4",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000133/validation.json",
+        "sha256": "b917323bbc1f7b78917dc283d51c40dcd432ffa39f8bd6223f2fd3544f0b210a"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000133/commit.json",
+      "commit_sha256": "fcf449e1fe594b8d0dd27d730f835f246808f028b7d2592fddb3e744fa6eb078"
+    },
+    {
+      "seed": 134,
+      "raw_episode_id": "265d7175c30846d4afffc4c3e6067f3d",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000134/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000134/raw/episode-265d7175c30846d4afffc4c3e6067f3d",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000134/validation.json",
+        "sha256": "913035c8c6f9805584fbc7f3527993d2e4ec5146a8a7f4a1d1601c18059012b9"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000134/commit.json",
+      "commit_sha256": "2b4ce997feb293091ad14e962ea32703c1d26e77a33f6ba6e3dbe08cf4f26af1"
+    },
+    {
+      "seed": 135,
+      "raw_episode_id": "77c7da0d879b4b5d9960af33493c80eb",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000135/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000135/raw/episode-77c7da0d879b4b5d9960af33493c80eb",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000135/validation.json",
+        "sha256": "64a8c0c000969fcb61e0dbc285fafc176884500f364f8c1c416e825918f6504f"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000135/commit.json",
+      "commit_sha256": "2e9f8f9ce3e0527889aefbfb7b59363245d6c703bec30be470fc635beb5e935a"
+    },
+    {
+      "seed": 136,
+      "raw_episode_id": "a0855c39568f4fdfba17ef113d5e73da",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000136/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000136/raw/episode-a0855c39568f4fdfba17ef113d5e73da",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000136/validation.json",
+        "sha256": "9ab2597ac1381228343a5426f5ab00a06356a7cdd85cf2c24e64ac1a166e3dcf"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000136/commit.json",
+      "commit_sha256": "91de1ca676c7741ea7babaec8b8f745c51cfa731ad1574772d57226a210bcc88"
+    },
+    {
+      "seed": 137,
+      "raw_episode_id": "cb0e7f21072a4904a003990c19f16923",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000137/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000137/raw/episode-cb0e7f21072a4904a003990c19f16923",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000137/validation.json",
+        "sha256": "07e1dbd1812c6018738739d6786bdb15695d4ab6128700aae7fcaff47d52a868"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000137/commit.json",
+      "commit_sha256": "0e7f80118a87dee18874a517c8e05a0e3bcd0529b0e3f65f14fe6ae5aec30dc7"
+    },
+    {
+      "seed": 138,
+      "raw_episode_id": "649e664601ec4bdbb028059ee6462a37",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000138/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000138/raw/episode-649e664601ec4bdbb028059ee6462a37",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000138/validation.json",
+        "sha256": "4077b1a8895aacac83707728703c11767f694e2cc3a539839206117bde61497d"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000138/commit.json",
+      "commit_sha256": "08c01b1931e113d59ad430abba67c9f95cd4e238c8410647765bd4423b0e372b"
+    },
+    {
+      "seed": 139,
+      "raw_episode_id": "8d07119f92614b2182a8a4516a55f558",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000139/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000139/raw/episode-8d07119f92614b2182a8a4516a55f558",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000139/validation.json",
+        "sha256": "51b1e2bbf893f9db18a7f0db8809f67a2881e22202ebc193430a6d85b0242a68"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000139/commit.json",
+      "commit_sha256": "c7ea345bcf6892126b915652e9cd5d88ede845ee45c642b41f3d46763c206fe4"
+    },
+    {
+      "seed": 140,
+      "raw_episode_id": "2a06e00a815a4ec7b37a8668182c7af2",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000140/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000140/raw/episode-2a06e00a815a4ec7b37a8668182c7af2",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000140/validation.json",
+        "sha256": "80a8e38f1373547adb958eeff0984fbeb9c190e93211ceccf5b17b2ccf12a6a6"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000140/commit.json",
+      "commit_sha256": "b70f4f0d2f6f12ae59237427dab9936974857bd8f50808760c9221b36f37e1dd"
+    },
+    {
+      "seed": 141,
+      "raw_episode_id": "74ad29d8b3c449bb96ff87e55b38da0e",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000141/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000141/raw/episode-74ad29d8b3c449bb96ff87e55b38da0e",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000141/validation.json",
+        "sha256": "19116d8360f0ddde8f2ee496924b1ea34cb72974929c061ce913c955c6e3295c"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000141/commit.json",
+      "commit_sha256": "c3bba4d29bc238b9629ef3bb49dcbc5a3ae764fb54edc803bdeb4c08facacf22"
+    },
+    {
+      "seed": 142,
+      "raw_episode_id": "08d728cdb7344b01891b152b48a80238",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000142/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000142/raw/episode-08d728cdb7344b01891b152b48a80238",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000142/validation.json",
+        "sha256": "82dc95146259d722cd8b27aba68729c367aa3d867ecacd82655f787a7d5a93b2"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000142/commit.json",
+      "commit_sha256": "80748b8f8586ad059f745d2b9200f94d0018b6551727a4a1f1ddd4a57fcb08ed"
+    },
+    {
+      "seed": 143,
+      "raw_episode_id": "a0053ae422824b69b290c31464292162",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000143/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000143/raw/episode-a0053ae422824b69b290c31464292162",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000143/validation.json",
+        "sha256": "fe39f7b3ca57d436a0ce8636f620ec81eede0d44fce3d56637c83a3137c8ef89"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000143/commit.json",
+      "commit_sha256": "dfb53598ea01dc4841082d2caf2e828f7e20f6021ebecc62a6471c04c9a01a84"
+    },
+    {
+      "seed": 144,
+      "raw_episode_id": "78c7db9d223f4d62a17f5a93ff0c1adb",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000144/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000144/raw/episode-78c7db9d223f4d62a17f5a93ff0c1adb",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000144/validation.json",
+        "sha256": "95ef67b1491e6324299a0dce9168f2321945a57080632b7afec9702354f1f86a"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000144/commit.json",
+      "commit_sha256": "ba5da50dcb669d50a46f0b5408abe87524acb4043a2f4ed72f70fba1508d4019"
+    },
+    {
+      "seed": 145,
+      "raw_episode_id": "091f40f416724defb08132dcf1000574",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000145/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000145/raw/episode-091f40f416724defb08132dcf1000574",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000145/validation.json",
+        "sha256": "d3b8b7e3b2f8396c7ed691103e850caedd944815b729e2baba0871c2f29d2c9c"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000145/commit.json",
+      "commit_sha256": "576fb819e57bbb50d07014a4c8aeedc02dfa4bda860ff8a22e5af7b6c8e2591b"
+    },
+    {
+      "seed": 146,
+      "raw_episode_id": "136934a073964db0a0a35a932d34f751",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000146/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000146/raw/episode-136934a073964db0a0a35a932d34f751",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000146/validation.json",
+        "sha256": "44e9caec383b4698919d4642d386f380696217957f25c0bf6199f5e9255fbf1f"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000146/commit.json",
+      "commit_sha256": "23e39ded48c59d1860e1811825d47a5e132ed0b464d3fb55aa979bf01683160d"
+    },
+    {
+      "seed": 147,
+      "raw_episode_id": "edf8677660de49da906effc8c286f374",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000147/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000147/raw/episode-edf8677660de49da906effc8c286f374",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000147/validation.json",
+        "sha256": "f12aaadf2acb9f117e25c44dbe4b7079b487160578ed81723d5e1a7bdb0c6eaf"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000147/commit.json",
+      "commit_sha256": "93326212d9c47fe1aff6909dc60d2387d22f52c2d66b05d580f48f5b69a77934"
+    },
+    {
+      "seed": 148,
+      "raw_episode_id": "6f5a5126edcc497689f64f2d16f30a8d",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000148/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000148/raw/episode-6f5a5126edcc497689f64f2d16f30a8d",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000148/validation.json",
+        "sha256": "a681141c80588170436307131b21a628b827ab278984eb711c906686c6f0b9fd"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000148/commit.json",
+      "commit_sha256": "56420a75431dbadacb8c02701225817bae588253a45751ee41581cb00e81f141"
+    },
+    {
+      "seed": 149,
+      "raw_episode_id": "a0903b8b2e1b4d1485dae6c8932df168",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000149/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000149/raw/episode-a0903b8b2e1b4d1485dae6c8932df168",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000149/validation.json",
+        "sha256": "47451e30ca93792e4e10c357356f89f76bb021bbf4d7b111d2079f3b665afa78"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T5/episodes/seed000149/commit.json",
+      "commit_sha256": "b6f6d4bc422ab076f6c77fe500eea300f17d1cd0a311a06e284db2cfec78b79e"
+    }
+  ],
+  "updated_at": "2026-12-07T16:03:58+09:00",
+  "seed_policy": "pilot9000..9014 excluded; official100..399, one attempt per seed"
+}

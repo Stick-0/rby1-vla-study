@@ -1,10 +1,11 @@
-# 현재 로컬 최종 모델의 공개 50-seed 평가 명령.
-# 문서 편집 중 실행하지 않았으며, 완료된 탐색 결과는 태스크당 25회다.
-# 모델 배포 후 --policy-path를 실제 다운로드한 pretrained_model 경로로 갱신해야 제출 명령이 된다.
-# 기본 eval_seeds 파일(T1~T10의 100000~100049)과 원래 eval_horizons.json을 사용한다.
+# 최신 1000개·150k 모델의 공개 50-seed 재평가 예시.
+# 공식 계측 평가로 500회(438성공)는 이미 완료했다. 이 명령은 문서 편집 중 실행하지 않았다.
+# 아래 출력은 완료된 증거 디렉터리와 별개다. 기존 결과를 덮어쓰지 않는다.
+# 가중치 공개 후 --policy-path를 실제 다운로드 경로로 바꾸고 실행을 확인해야 제출 명령이 된다.
+# 기본 eval_seeds(T1~T10의 100000~100049), 원래 eval_horizons.json, action50을 사용한다.
 cd /home/jm/robot_sim/lightwheel_rby1_transfer
 ./vla_lab/eval_smolvla.sh \
-  --policy-path /home/jm/robot_sim/vla/runs/drawer_clearance_balanced_20261205/train/checkpoints/100000/pretrained_model \
-  --output /home/jm/robot_sim/vla/runs/eval_final_public50 \
+  --policy-path /home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/150000/pretrained_model \
+  --output /home/jm/robot_sim/vla/runs/eval_expanded1000_public50_recheck \
   --episodes 50 \
   --n-action-steps 50

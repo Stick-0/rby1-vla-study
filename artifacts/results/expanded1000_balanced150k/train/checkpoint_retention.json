@@ -1,0 +1,295 @@
+{
+  "policy": "retain latest complete checkpoint only",
+  "retired": [
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/005000",
+      "completed_steps": 5000,
+      "model_sha256": "9b2cc2cad38e99ecba57e6258c4cb540d452700993d2b6d0f6f139cf07666b80",
+      "checkpoint_manifest_sha256": "670292bb26bd3722938d0b9b832e9cf99449c73069e82ecdff834830da2cf0be",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/010000",
+      "status": "retired",
+      "replacement_model_sha256": "8d8abee1e8ffd4d63f76d5bd45111f8fd772d11b526c3df02280fb2c6ec21e2e",
+      "replacement_manifest_sha256": "c12978d9af1a164c46776dc16af8ef4716c1c9ccb67bd8999169023cded49a5c"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/010000",
+      "completed_steps": 10000,
+      "model_sha256": "8d8abee1e8ffd4d63f76d5bd45111f8fd772d11b526c3df02280fb2c6ec21e2e",
+      "checkpoint_manifest_sha256": "c12978d9af1a164c46776dc16af8ef4716c1c9ccb67bd8999169023cded49a5c",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/015000",
+      "status": "retired",
+      "replacement_model_sha256": "a502328a007d55c09c27e6e0f7499c3635ef0ead3b89e3f6291189ee452e9530",
+      "replacement_manifest_sha256": "633624027e7d78562ff87c2c1860d9a98365cc0ba11a975932b731957429f214"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/015000",
+      "completed_steps": 15000,
+      "model_sha256": "a502328a007d55c09c27e6e0f7499c3635ef0ead3b89e3f6291189ee452e9530",
+      "checkpoint_manifest_sha256": "633624027e7d78562ff87c2c1860d9a98365cc0ba11a975932b731957429f214",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/020000",
+      "status": "retired",
+      "replacement_model_sha256": "26d5f135dd9bce1579e7688e3b14be9d352ad44821923c93069c050966cc2fea",
+      "replacement_manifest_sha256": "ca61f87e06fe3f3f6f1a0bb3ed16d5c6ba554b1e764752f1bb6dc0c4c929c494"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/020000",
+      "completed_steps": 20000,
+      "model_sha256": "26d5f135dd9bce1579e7688e3b14be9d352ad44821923c93069c050966cc2fea",
+      "checkpoint_manifest_sha256": "ca61f87e06fe3f3f6f1a0bb3ed16d5c6ba554b1e764752f1bb6dc0c4c929c494",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/025000",
+      "status": "retired",
+      "replacement_model_sha256": "c491d60b7662104be58cffb720c3536bd3df0a76a28060747190bd7d195dc55c",
+      "replacement_manifest_sha256": "13ed70b25b7d33ad1468b5f1967616237bf760bc9b4bdd411b9c54e95d56714b"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/025000",
+      "completed_steps": 25000,
+      "model_sha256": "c491d60b7662104be58cffb720c3536bd3df0a76a28060747190bd7d195dc55c",
+      "checkpoint_manifest_sha256": "13ed70b25b7d33ad1468b5f1967616237bf760bc9b4bdd411b9c54e95d56714b",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/030000",
+      "status": "retired",
+      "replacement_model_sha256": "7ac18a23f26c785a27c1e0ea0ed52d2759114ed3bbeb5173fdfca896f6895816",
+      "replacement_manifest_sha256": "e7cd509fd18ff95b28256c3ddbdc772833d00b6c3bc3a610a14bcb577bce4a37"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/030000",
+      "completed_steps": 30000,
+      "model_sha256": "7ac18a23f26c785a27c1e0ea0ed52d2759114ed3bbeb5173fdfca896f6895816",
+      "checkpoint_manifest_sha256": "e7cd509fd18ff95b28256c3ddbdc772833d00b6c3bc3a610a14bcb577bce4a37",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/035000",
+      "status": "retired",
+      "replacement_model_sha256": "00665ea3427d28f93ded8e58cbc77df45fc6141ca0a6b070c626b0bdbb536c42",
+      "replacement_manifest_sha256": "f5127d0137ded29dd01102150dcc2b10a2cad4d754824048f0fef2fce14c4aa7"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/035000",
+      "completed_steps": 35000,
+      "model_sha256": "00665ea3427d28f93ded8e58cbc77df45fc6141ca0a6b070c626b0bdbb536c42",
+      "checkpoint_manifest_sha256": "f5127d0137ded29dd01102150dcc2b10a2cad4d754824048f0fef2fce14c4aa7",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/040000",
+      "status": "retired",
+      "replacement_model_sha256": "651938bd5ff28220c7d203a7257e196b2312d54445829d2c253a7e0b0ae1b250",
+      "replacement_manifest_sha256": "5d4bbf682be01301f898844ccdaa0f5550a8bb73d36c4c0474887cff00e17a53"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/040000",
+      "completed_steps": 40000,
+      "model_sha256": "651938bd5ff28220c7d203a7257e196b2312d54445829d2c253a7e0b0ae1b250",
+      "checkpoint_manifest_sha256": "5d4bbf682be01301f898844ccdaa0f5550a8bb73d36c4c0474887cff00e17a53",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/045000",
+      "status": "retired",
+      "replacement_model_sha256": "05271ac457557322f3feed3ee3036baa7a88d16c5eb7391088933d1b795170c7",
+      "replacement_manifest_sha256": "0eaf305d9b06089b623a3ce2837065b4e8324b7f41b6a3a6070ec99c5d97691c"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/045000",
+      "completed_steps": 45000,
+      "model_sha256": "05271ac457557322f3feed3ee3036baa7a88d16c5eb7391088933d1b795170c7",
+      "checkpoint_manifest_sha256": "0eaf305d9b06089b623a3ce2837065b4e8324b7f41b6a3a6070ec99c5d97691c",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/050000",
+      "status": "retired",
+      "replacement_model_sha256": "b0928a609874596a133dfd8b22221c02cff0457d5ad7d8ad5d4860af77abe7e8",
+      "replacement_manifest_sha256": "61c5c0c467ed50feae60ab3a2abdb1e1d0a82f20743f7410bad15b8b8df0c991"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/050000",
+      "completed_steps": 50000,
+      "model_sha256": "b0928a609874596a133dfd8b22221c02cff0457d5ad7d8ad5d4860af77abe7e8",
+      "checkpoint_manifest_sha256": "61c5c0c467ed50feae60ab3a2abdb1e1d0a82f20743f7410bad15b8b8df0c991",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/055000",
+      "status": "retired",
+      "replacement_model_sha256": "2a96ef9da8ed6f13ed0891cbe2f55adb810e0aacc439b3e3e36c14246a2d62a0",
+      "replacement_manifest_sha256": "e9126ee542aa6e1395157370593a4a50d0858b139578adefaaa4c09729616633"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/055000",
+      "completed_steps": 55000,
+      "model_sha256": "2a96ef9da8ed6f13ed0891cbe2f55adb810e0aacc439b3e3e36c14246a2d62a0",
+      "checkpoint_manifest_sha256": "e9126ee542aa6e1395157370593a4a50d0858b139578adefaaa4c09729616633",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/060000",
+      "status": "retired",
+      "replacement_model_sha256": "8791a81a66c40f656eaa2ba29d86e504448df4a03c1bf0fe22f442312394af2a",
+      "replacement_manifest_sha256": "f0a72ab90cc26238f6fff0bf7f7484e72f2dd546691198f3a549e31ccedf5cd7"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/060000",
+      "completed_steps": 60000,
+      "model_sha256": "8791a81a66c40f656eaa2ba29d86e504448df4a03c1bf0fe22f442312394af2a",
+      "checkpoint_manifest_sha256": "f0a72ab90cc26238f6fff0bf7f7484e72f2dd546691198f3a549e31ccedf5cd7",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/065000",
+      "status": "retired",
+      "replacement_model_sha256": "732f21b3106fe880caf15c586b82aad92285caaaa0ba3cc2be36aff2fb739675",
+      "replacement_manifest_sha256": "d20ab3455532a8731ff9caf0f8abf4e994384d668ec9c26b64e0e596c10bff39"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/065000",
+      "completed_steps": 65000,
+      "model_sha256": "732f21b3106fe880caf15c586b82aad92285caaaa0ba3cc2be36aff2fb739675",
+      "checkpoint_manifest_sha256": "d20ab3455532a8731ff9caf0f8abf4e994384d668ec9c26b64e0e596c10bff39",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/070000",
+      "status": "retired",
+      "replacement_model_sha256": "3653efb9d599ff7606353e0375661a32300a3bbd80434d166db800cc3589ddbe",
+      "replacement_manifest_sha256": "64a6d211b5aeee8cd750aab3658df1250e190dd880b50fe690bc6bc55dbab6e0"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/070000",
+      "completed_steps": 70000,
+      "model_sha256": "3653efb9d599ff7606353e0375661a32300a3bbd80434d166db800cc3589ddbe",
+      "checkpoint_manifest_sha256": "64a6d211b5aeee8cd750aab3658df1250e190dd880b50fe690bc6bc55dbab6e0",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/075000",
+      "status": "retired",
+      "replacement_model_sha256": "57bea7d4d9ef081647a5cc338afbd388ff46b1b3886351cfb8aaee4f6cf91d21",
+      "replacement_manifest_sha256": "6da4dfde5e1bf2a462c59eceeffb051922656d0fce6ca019431b5b4e3a46c0dc"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/075000",
+      "completed_steps": 75000,
+      "model_sha256": "57bea7d4d9ef081647a5cc338afbd388ff46b1b3886351cfb8aaee4f6cf91d21",
+      "checkpoint_manifest_sha256": "6da4dfde5e1bf2a462c59eceeffb051922656d0fce6ca019431b5b4e3a46c0dc",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/080000",
+      "status": "retired",
+      "replacement_model_sha256": "ed34acf5b0ab4d7d2297d6b5bcac1195fa9b215bee582b8cb498b3bf7b920001",
+      "replacement_manifest_sha256": "5c7e80c29ac50d0e9e7a13a8f5ca1bb90abe0c03a8b4e1074d362ce913579d1d"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/080000",
+      "completed_steps": 80000,
+      "model_sha256": "ed34acf5b0ab4d7d2297d6b5bcac1195fa9b215bee582b8cb498b3bf7b920001",
+      "checkpoint_manifest_sha256": "5c7e80c29ac50d0e9e7a13a8f5ca1bb90abe0c03a8b4e1074d362ce913579d1d",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/085000",
+      "status": "retired",
+      "replacement_model_sha256": "c1764371b900d16e61f8152dd5cbf78b74f67442a9bba127dddbf247efd634d4",
+      "replacement_manifest_sha256": "0bac5bb038a179d08a9fc6154b1ee292a6f3121f6bfb1cc2ce0fce107176c4f9"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/085000",
+      "completed_steps": 85000,
+      "model_sha256": "c1764371b900d16e61f8152dd5cbf78b74f67442a9bba127dddbf247efd634d4",
+      "checkpoint_manifest_sha256": "0bac5bb038a179d08a9fc6154b1ee292a6f3121f6bfb1cc2ce0fce107176c4f9",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/090000",
+      "status": "retired",
+      "replacement_model_sha256": "79940b94c2958c5ec28eafd54c2409bf6249117205c6145fe9e71941618240fe",
+      "replacement_manifest_sha256": "a2f42c8b659a61164bf8009e6cb2664732ba62c7e69dbc1571ff568400ca5882"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/090000",
+      "completed_steps": 90000,
+      "model_sha256": "79940b94c2958c5ec28eafd54c2409bf6249117205c6145fe9e71941618240fe",
+      "checkpoint_manifest_sha256": "a2f42c8b659a61164bf8009e6cb2664732ba62c7e69dbc1571ff568400ca5882",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/095000",
+      "status": "retired",
+      "replacement_model_sha256": "89f931ddb89858d42630ec4555f4bb040bdef0d6a2eb0d3c50289c46c70187a3",
+      "replacement_manifest_sha256": "56ecda5535747f0117a543737856edd155991546b630eb610fdb4dfd2adb732f"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/095000",
+      "completed_steps": 95000,
+      "model_sha256": "89f931ddb89858d42630ec4555f4bb040bdef0d6a2eb0d3c50289c46c70187a3",
+      "checkpoint_manifest_sha256": "56ecda5535747f0117a543737856edd155991546b630eb610fdb4dfd2adb732f",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/100000",
+      "status": "retired",
+      "replacement_model_sha256": "99d4dde0b173817a98415b248190dca05814d6d0eaeb6d14ff4432159daa73f3",
+      "replacement_manifest_sha256": "9be1e14b936933fe04074b406bb46c1da860a7984fa71e76e08b5db16003c7aa"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/100000",
+      "completed_steps": 100000,
+      "model_sha256": "99d4dde0b173817a98415b248190dca05814d6d0eaeb6d14ff4432159daa73f3",
+      "checkpoint_manifest_sha256": "9be1e14b936933fe04074b406bb46c1da860a7984fa71e76e08b5db16003c7aa",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/105000",
+      "status": "retired",
+      "replacement_model_sha256": "8f1d46a7719f2ebbe08ea24d8c1a8c9bdc2a3abeed5db9375a69aa41207040a6",
+      "replacement_manifest_sha256": "da8e30acf287287c7337f70f3cd77d61f4d2a1676d4fc6a896c85c67d761d0f1"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/105000",
+      "completed_steps": 105000,
+      "model_sha256": "8f1d46a7719f2ebbe08ea24d8c1a8c9bdc2a3abeed5db9375a69aa41207040a6",
+      "checkpoint_manifest_sha256": "da8e30acf287287c7337f70f3cd77d61f4d2a1676d4fc6a896c85c67d761d0f1",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/110000",
+      "status": "retired",
+      "replacement_model_sha256": "20b3a708997ba505fe2ea68c41b159c66ca9bc56207560b9acd40508ef225cd7",
+      "replacement_manifest_sha256": "135fdceb7767e062cba1c0da6860ef64de2f4be2e88bb79e18fd27dfa51f7dab"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/110000",
+      "completed_steps": 110000,
+      "model_sha256": "20b3a708997ba505fe2ea68c41b159c66ca9bc56207560b9acd40508ef225cd7",
+      "checkpoint_manifest_sha256": "135fdceb7767e062cba1c0da6860ef64de2f4be2e88bb79e18fd27dfa51f7dab",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/115000",
+      "status": "retired",
+      "replacement_model_sha256": "5a0891c80a973149b1e02c392c1f6293149f5c42388290d4531d7d1208bd3e02",
+      "replacement_manifest_sha256": "e75297e6140300fd3a1d523329ec8137f0a1969b9038b8bb56cd252a6c067954"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/115000",
+      "completed_steps": 115000,
+      "model_sha256": "5a0891c80a973149b1e02c392c1f6293149f5c42388290d4531d7d1208bd3e02",
+      "checkpoint_manifest_sha256": "e75297e6140300fd3a1d523329ec8137f0a1969b9038b8bb56cd252a6c067954",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/120000",
+      "status": "retired",
+      "replacement_model_sha256": "dc2cef32b762bf0067fcf1a38cdf40ac60ac51c0574ef807e7e31449819ab1d2",
+      "replacement_manifest_sha256": "889729db7b6196321d5b99aed8d0bff2b2f7e3f65fa2b7efe93925de0ac01629"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/120000",
+      "completed_steps": 120000,
+      "model_sha256": "dc2cef32b762bf0067fcf1a38cdf40ac60ac51c0574ef807e7e31449819ab1d2",
+      "checkpoint_manifest_sha256": "889729db7b6196321d5b99aed8d0bff2b2f7e3f65fa2b7efe93925de0ac01629",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/125000",
+      "status": "retired",
+      "replacement_model_sha256": "d8d1679bbcc00eba3491f5b753355e7e28ea8577b5cf8b00144e61c66a0efca7",
+      "replacement_manifest_sha256": "3cc1e421eff6ccb056a3cfcba69923aa770a0e417c882505ed61f87ce61ec661"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/125000",
+      "completed_steps": 125000,
+      "model_sha256": "d8d1679bbcc00eba3491f5b753355e7e28ea8577b5cf8b00144e61c66a0efca7",
+      "checkpoint_manifest_sha256": "3cc1e421eff6ccb056a3cfcba69923aa770a0e417c882505ed61f87ce61ec661",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/130000",
+      "status": "retired",
+      "replacement_model_sha256": "19d9076047499a3d778fc0abf87e3ad62074c5d6dadeeb58f4b6f32cf83b9471",
+      "replacement_manifest_sha256": "9315678ae6ea34b3ce689fc49b7511eee63e6ee18c1f845686e19e07ec5fbe44"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/130000",
+      "completed_steps": 130000,
+      "model_sha256": "19d9076047499a3d778fc0abf87e3ad62074c5d6dadeeb58f4b6f32cf83b9471",
+      "checkpoint_manifest_sha256": "9315678ae6ea34b3ce689fc49b7511eee63e6ee18c1f845686e19e07ec5fbe44",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/135000",
+      "status": "retired",
+      "replacement_model_sha256": "64b7ec75212093b1a50acecb857c3275fee0dc4ffb3b52f6acdf2d100f15ac85",
+      "replacement_manifest_sha256": "18a0dc2adaaaf1ccc42747bfc3b51f6fa7a49204e0e2ee60a5dd0ca27c841dcf"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/135000",
+      "completed_steps": 135000,
+      "model_sha256": "64b7ec75212093b1a50acecb857c3275fee0dc4ffb3b52f6acdf2d100f15ac85",
+      "checkpoint_manifest_sha256": "18a0dc2adaaaf1ccc42747bfc3b51f6fa7a49204e0e2ee60a5dd0ca27c841dcf",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/140000",
+      "status": "retired",
+      "replacement_model_sha256": "edfdf24459d17a76845643d22f2198fe9801daddc0d14b9cadb8941294948dd4",
+      "replacement_manifest_sha256": "a9a2d7036b45b980ca6c4c47ebd51d19fa6823334ba7517da094272334ef790a"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/140000",
+      "completed_steps": 140000,
+      "model_sha256": "edfdf24459d17a76845643d22f2198fe9801daddc0d14b9cadb8941294948dd4",
+      "checkpoint_manifest_sha256": "a9a2d7036b45b980ca6c4c47ebd51d19fa6823334ba7517da094272334ef790a",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/145000",
+      "status": "retired",
+      "replacement_model_sha256": "f225defcbfb00893fcd42750bea32ff6aafc25870a8d3c29299ae9197f424fcf",
+      "replacement_manifest_sha256": "0fbf46fe97604997ab1d5641c13bd65046bc542bbd57e6e77cc212bc5f4bef9e"
+    },
+    {
+      "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/145000",
+      "completed_steps": 145000,
+      "model_sha256": "f225defcbfb00893fcd42750bea32ff6aafc25870a8d3c29299ae9197f424fcf",
+      "checkpoint_manifest_sha256": "0fbf46fe97604997ab1d5641c13bd65046bc542bbd57e6e77cc212bc5f4bef9e",
+      "replacement": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/train/checkpoints/150000",
+      "status": "retired",
+      "replacement_model_sha256": "7e6b7ff09207f970878b2db2e45237721f9a918d9b4268451ec2b734690ed82b",
+      "replacement_manifest_sha256": "d0422d0cb63f5c900d7be415159edcb4aef72dfb29de95f1d59e36fe10a4faa1"
+    }
+  ]
+}

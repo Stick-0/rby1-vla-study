@@ -1,0 +1,51 @@
+test_additional_duplicate_or_pilot_seed_rejected (test_expanded1000_data.ExpandedDataTests.test_additional_duplicate_or_pilot_seed_rejected) ... ok
+test_all_tasks_commit_full_hash_and_task_manifest (test_expanded1000_data.ExpandedDataTests.test_all_tasks_commit_full_hash_and_task_manifest) ... ok
+test_all_ten_strategies_and_bad_clearance (test_expanded1000_data.ExpandedDataTests.test_all_ten_strategies_and_bad_clearance) ... ok
+test_commit_phase_or_metadata_seed_mismatch_rejected (test_expanded1000_data.ExpandedDataTests.test_commit_phase_or_metadata_seed_mismatch_rejected) ... ok
+test_exact_latest500_nested_provenance_and_mutation_reject (test_expanded1000_data.ExpandedDataTests.test_exact_latest500_nested_provenance_and_mutation_reject) ... ok
+test_export_adapter_reuses_validator_and_restores_binding (test_expanded1000_data.ExpandedDataTests.test_export_adapter_reuses_validator_and_restores_binding) ... ok
+test_factory_all_tasks_uses_exact_latest_classes (test_expanded1000_data.ExpandedDataTests.test_factory_all_tasks_uses_exact_latest_classes) ... ok
+test_layout_1000_and_task_contiguity (test_expanded1000_data.ExpandedDataTests.test_layout_1000_and_task_contiguity) ... ok
+test_original_adapter_delegates_same_actions_without_grasp_claim (test_expanded1000_data.ExpandedDataTests.test_original_adapter_delegates_same_actions_without_grasp_claim) ... ok
+test_real_parent_seeds_are_disjoint (test_expanded1000_data.ExpandedDataTests.test_real_parent_seeds_are_disjoint) ... ok
+test_retained_numeric_exact_and_changed_gripper_rejected (test_expanded1000_data.ExpandedDataTests.test_retained_numeric_exact_and_changed_gripper_rejected) ... ok
+test_seed_policy_excludes_parent_pilots_and_evaluation (test_expanded1000_data.ExpandedDataTests.test_seed_policy_excludes_parent_pilots_and_evaluation) ... ok
+test_select_sources_exact706_with_500retained_500additional (test_expanded1000_data.ExpandedDataTests.test_select_sources_exact706_with_500retained_500additional) ... ok
+test_1000_composition_and_all_provenance_boundaries (test_train_expanded1000.Expanded1000Tests.test_1000_composition_and_all_provenance_boundaries) ... ok
+test_checkpoint_hash_budget_and_resume_identity (test_train_expanded1000.Expanded1000Tests.test_checkpoint_hash_budget_and_resume_identity) ... WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+ok
+test_fresh_public6d_metadata_only_before_factory (test_train_expanded1000.Expanded1000Tests.test_fresh_public6d_metadata_only_before_factory) ... WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+ok
+test_full_configuration_only_approved_differences (test_train_expanded1000.Expanded1000Tests.test_full_configuration_only_approved_differences) ... WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+ok
+test_real_fresh_cli_parse_without_model_or_gpu (test_train_expanded1000.Expanded1000Tests.test_real_fresh_cli_parse_without_model_or_gpu) ... WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+ok
+test_retirement_never_deletes_outside_owned_output (test_train_expanded1000.Expanded1000Tests.test_retirement_never_deletes_outside_owned_output) ... ok
+test_sampler_exact_resume_ignores_prefetched_rows (test_train_expanded1000.Expanded1000Tests.test_sampler_exact_resume_ignores_prefetched_rows) ... ok
+test_collection_all10_and_separate_pilot_count (test_expanded1000_pipeline.PipelineContracts.test_collection_all10_and_separate_pilot_count) ... ok
+test_eval_manifest_binds_all50_seeds_and_final_model (test_expanded1000_pipeline.PipelineContracts.test_eval_manifest_binds_all50_seeds_and_final_model) ... ok
+test_only_child_failure_retried_not_integrity_error (test_expanded1000_pipeline.PipelineContracts.test_only_child_failure_retried_not_integrity_error) ... ok
+test_partial_eval_preserved_and_complete_eval_not_moved (test_expanded1000_pipeline.PipelineContracts.test_partial_eval_preserved_and_complete_eval_not_moved) ... ok
+test_requested_budget_rejects_stale100k_and25_eval (test_expanded1000_pipeline.PipelineContracts.test_requested_budget_rejects_stale100k_and25_eval) ... ok
+test_corrupt_replan_predicate_trace_and_extra_artifact_rejected (test_analyze_expanded1000.Tests.test_corrupt_replan_predicate_trace_and_extra_artifact_rejected) ... ok
+test_exact50_npz_and_idempotent_receipt (test_analyze_expanded1000.Tests.test_exact50_npz_and_idempotent_receipt) ... ok
+test_missing_episode_or_duplicate_seed_is_rejected (test_analyze_expanded1000.Tests.test_missing_episode_or_duplicate_seed_is_rejected) ... ok
+test_model_config_processor_or_protocol_binding_is_rejected (test_analyze_expanded1000.Tests.test_model_config_processor_or_protocol_binding_is_rejected) ... ok
+test_report_keeps_parent250_separate_from_new500 (test_analyze_expanded1000.Tests.test_report_keeps_parent250_separate_from_new500) ... ok
+test_statistics_population_sd_and_denominator (test_analyze_expanded1000.Tests.test_statistics_population_sd_and_denominator) ... ok
+test_training_contract_rejects_wrong_budget_data_or_sampler (test_analyze_expanded1000.Tests.test_training_contract_rejects_wrong_budget_data_or_sampler) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 13.153s
+
+OK

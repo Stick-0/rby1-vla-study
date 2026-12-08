@@ -1,0 +1,295 @@
+{
+  "task": "T10",
+  "seed": 144,
+  "status": "FAILED",
+  "success_original": false,
+  "final_raw_predicate": false,
+  "strategy_report": {
+    "schema": "side-grasp-strategy-v1",
+    "task": "T10",
+    "strategy": "oblique_side_cans",
+    "passed": false,
+    "status": "FAIL",
+    "success_original": false,
+    "objects": {
+      "alphabet_soup": {
+        "status": "PASS",
+        "side": "left",
+        "approach_pass": true,
+        "grasp_orientation_pass": true,
+        "held_evidence_pass": true,
+        "release_pass": true,
+        "approach_distance_m": 0.10034157504180742,
+        "approach_alignment_cos": 0.9987331064857301,
+        "measured_insertion_pitch_deg": 32.15692019727982,
+        "requested_pitch_deg": 35.00000000000001,
+        "grasp_pitch_median_deg": 34.996988236249656,
+        "grasp_pitch_max_error_deg": 0.34903290951085353,
+        "grasp_orientation_frames": 18,
+        "max_object_lift_m": 0.36237059695794116,
+        "held_frames": 137,
+        "max_held_consecutive": 137,
+        "geometry": {
+          "task": "T10",
+          "side": "left",
+          "strategy": "oblique_side_cans",
+          "object_initial_center": [
+            0.5234212199305182,
+            0.26477347343957586,
+            0.7575334599238002
+          ],
+          "size": [
+            0.06076320111751565,
+            0.06577039957046527,
+            0.07412320077419277
+          ],
+          "grasp": [
+            0.5234212199305182,
+            0.26477347343957586,
+            0.7655334599238002
+          ],
+          "pregrasp": [
+            0.44150601550161894,
+            0.26477347343957586,
+            0.8228911035589048
+          ],
+          "safe": [
+            0.44150601550161894,
+            0.26477347343957586,
+            0.9428911035589048
+          ],
+          "rotation": [
+            [
+              -0.0,
+              0.5735764363510462,
+              -0.8191520442889919
+            ],
+            [
+              -1.0,
+              -0.0,
+              -0.0
+            ],
+            [
+              -0.0,
+              0.8191520442889919,
+              0.5735764363510462
+            ]
+          ],
+          "approach": [
+            0.8191520442889918,
+            0.0,
+            -0.573576436351046
+          ],
+          "closing_axis": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "downward_pitch_deg": 35.00000000000001,
+          "approach_distance_m": 0.1,
+          "horizontal_width_bound_m": 0.06577039957046527,
+          "open_gripper_width_m": 0.09,
+          "grasp_front_bias_m": 0.0,
+          "top_down_fallback": false
+        }
+      },
+      "tomato_sauce": {
+        "status": "FAIL",
+        "reason": "object plan never started"
+      }
+    },
+    "top_down_grasp_fallback": false,
+    "evidence": "Measured TCP insertion/orientation and sustained object-to-TCP co-lift; command-close alone is not held evidence.",
+    "thresholds": {
+      "minimum_insertion_m": 0.04,
+      "maximum_direction_error_deg": 25.0,
+      "maximum_grasp_pitch_error_deg": 20.0,
+      "minimum_lift_m": 0.045,
+      "maximum_hold_offset_change_m": 0.035,
+      "minimum_consecutive_held_frames": 8
+    }
+  },
+  "self_contacts": {},
+  "scene_contacts": {
+    "ee_left|/World/Objects/alphabet_soup": {
+      "frames": 18,
+      "max_impulse": 4.317930635996972
+    }
+  },
+  "frames": 495,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T10/episodes/seed000144/raw/episode-7f6456464aa445069a946aa8e43fd16d",
+  "failure_stage": "alphabet_soup:retreat",
+  "error": "ValueError('Invalid rotation')",
+  "moves": [
+    [
+      "alphabet_soup:approach_high",
+      0.0025,
+      0.089,
+      []
+    ],
+    [
+      "alphabet_soup:align_side",
+      0.0002,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:insert_side",
+      0.0049,
+      0.01,
+      []
+    ],
+    [
+      "alphabet_soup:lift_back",
+      0.0004,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:lift",
+      0.0013,
+      0.013,
+      []
+    ],
+    [
+      "alphabet_soup:carry_ready",
+      0.0002,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:lift_clear",
+      0.0003,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:carry",
+      0.0011,
+      0.002,
+      []
+    ],
+    [
+      "alphabet_soup:place_above_rim",
+      0.0009,
+      0.002,
+      []
+    ],
+    [
+      "alphabet_soup:release_up",
+      0.0009,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:retreat_high",
+      0.0003,
+      0.001,
+      []
+    ],
+    [
+      "alphabet_soup:retreat",
+      0.0002,
+      0.001,
+      []
+    ]
+  ],
+  "notes": {
+    "strategy_schema": "side-grasp-strategy-v1",
+    "strategy": "oblique_side_cans",
+    "top_down_grasp_fallback": false,
+    "grasp_geometry": {
+      "alphabet_soup": {
+        "task": "T10",
+        "side": "left",
+        "strategy": "oblique_side_cans",
+        "object_initial_center": [
+          0.5234212199305182,
+          0.26477347343957586,
+          0.7575334599238002
+        ],
+        "size": [
+          0.06076320111751565,
+          0.06577039957046527,
+          0.07412320077419277
+        ],
+        "grasp": [
+          0.5234212199305182,
+          0.26477347343957586,
+          0.7655334599238002
+        ],
+        "pregrasp": [
+          0.44150601550161894,
+          0.26477347343957586,
+          0.8228911035589048
+        ],
+        "safe": [
+          0.44150601550161894,
+          0.26477347343957586,
+          0.9428911035589048
+        ],
+        "rotation": [
+          [
+            -0.0,
+            0.5735764363510462,
+            -0.8191520442889919
+          ],
+          [
+            -1.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.8191520442889919,
+            0.5735764363510462
+          ]
+        ],
+        "approach": [
+          0.8191520442889918,
+          0.0,
+          -0.573576436351046
+        ],
+        "closing_axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "downward_pitch_deg": 35.00000000000001,
+        "approach_distance_m": 0.1,
+        "horizontal_width_bound_m": 0.06577039957046527,
+        "open_gripper_width_m": 0.09,
+        "grasp_front_bias_m": 0.0,
+        "top_down_fallback": false
+      }
+    },
+    "release_geometry": {
+      "alphabet_soup": {
+        "lift": [
+          0.366105298185139,
+          0.30282911872917295,
+          1.0868720234625968
+        ],
+        "carry": [
+          0.6679009686719644,
+          0.07192803527803758,
+          1.0868720234625968
+        ],
+        "release": [
+          0.6679009686719644,
+          0.07192803527803758,
+          1.0468720234625968
+        ],
+        "object_goal": [
+          0.6553182051860118,
+          0.0609471434671434,
+          1.035066106583359
+        ],
+        "object_radius_bound_m": 0.05812091052865054,
+        "rim_top_z": 0.9419451960547086
+      }
+    }
+  },
+  "wall_seconds": 38.02,
+  "finished_at": "2026-12-07T22:34:17+09:00"
+}

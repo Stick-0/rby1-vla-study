@@ -1,0 +1,72 @@
+{
+  "task": "T1",
+  "seed": 135,
+  "status": "ready_to_export",
+  "success_original": true,
+  "final_raw_predicate": true,
+  "strategy_report": {
+    "passed": true,
+    "task": "T1",
+    "strategy": "original_oracle_unchanged",
+    "method_gate": "not_applicable_original_oracle"
+  },
+  "self_contacts": {},
+  "scene_contacts": {},
+  "frames": 263,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T1/episodes/seed000135/raw/episode-eaef60b02a8643b7bd23196d99579b56",
+  "failure_stage": null,
+  "error": null,
+  "moves": [
+    [
+      "approach",
+      0.0033,
+      0.01,
+      []
+    ],
+    [
+      "pregrasp",
+      0.0004,
+      0.001,
+      []
+    ],
+    [
+      "lift",
+      0.0006,
+      0.001,
+      []
+    ],
+    [
+      "lift",
+      0.0041,
+      0.018,
+      []
+    ],
+    [
+      "carry",
+      0.0031,
+      0.015,
+      []
+    ],
+    [
+      "place",
+      0.0005,
+      0.001,
+      []
+    ],
+    [
+      "release_up",
+      0.0027,
+      0.012,
+      []
+    ],
+    [
+      "retreat",
+      0.0058,
+      0.097,
+      []
+    ]
+  ],
+  "notes": {},
+  "wall_seconds": 23.22,
+  "finished_at": "2026-12-07T12:17:48+09:00"
+}

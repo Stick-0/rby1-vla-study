@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "created_at": "2026-12-07T02:37:36.267439+00:00",
+  "command": [
+    "/home/jm/miniforge3/envs/lerobot-vla/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "test_expanded1000_data",
+    "test_train_expanded1000",
+    "test_expanded1000_pipeline",
+    "test_analyze_expanded1000"
+  ],
+  "test_count": 32,
+  "log": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/checks/cpu_tests.log",
+  "log_sha256": "4156447d59c52410c64b82b93497491d9d767e596446e852cd0822fc88c70ddc",
+  "source_sha256": {
+    "/home/jm/robot_sim/vla/analyze_expanded1000.py": "8371353a7ff06ba2dae88346e0b9c8301cb106d377f7fde66f8997ae792a37ca",
+    "/home/jm/robot_sim/vla/expanded1000_io.py": "9d5232b3ac58b1295e4945930d7ae03ec8a17ebbbd4ce90068ff66a665ec154a",
+    "/home/jm/robot_sim/vla/export_expanded1000.py": "f3db634301bc1de43eecf4b75045d7466ada052619cb203e5bb42881a18714d1",
+    "/home/jm/robot_sim/vla/prepare_expanded1000.py": "ecdb1dc0782ee5b360f98ffa8a7311c7529c93b5079583eaa80bfcbd8548bb12",
+    "/home/jm/robot_sim/vla/run_expanded1000_pipeline.py": "1437c73c4558de646b5b4bac58dec95dcffb8d2641567df993ec23aab54d7d61",
+    "/home/jm/robot_sim/vla/test_analyze_expanded1000.py": "5dcbf6bb8881313594b7333ab851a63f0a7aebb73869033fa83ae52d9007e966",
+    "/home/jm/robot_sim/vla/test_expanded1000_data.py": "4398bbc5fdf896d0d01bb3e77e77534f0198b0780bad9e5e018d4d499015d765",
+    "/home/jm/robot_sim/vla/test_expanded1000_pipeline.py": "b78d8dee6df6cba7612f43ff168033f3bfd7230650decf6caaca3b2aa32a2390",
+    "/home/jm/robot_sim/vla/test_train_expanded1000.py": "2ecb913ec530894fe5fa93b24ae27393235432bf354e826cb3ef26a765aea1d7",
+    "/home/jm/robot_sim/vla/train_expanded1000.py": "6707b1db13d8fa60dacd40b3b114afffa0c40ac64304aca9370ff45336a165b7",
+    "/home/jm/robot_sim/vla/resume_expanded1000.sh": "c7d9071408bd3fa25ee7665bfdefdcdb68e9c1f919bffb98f4c2dd49f474452e",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer/vla_lab/scripts/collect_expanded1000.py": "3dba111b220dd99a00cdeb5af62345e5994c1fd9fd8e09ea0d18043fa1a42684"
+  },
+  "gpu_started": false,
+  "real_factory_check": "mandatory after merge, before training",
+  "real_simulation_check": "mandatory pilot1 per task before official collection"
+}

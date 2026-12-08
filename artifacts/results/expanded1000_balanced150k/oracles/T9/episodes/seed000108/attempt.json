@@ -1,0 +1,185 @@
+{
+  "task": "T9",
+  "seed": 108,
+  "status": "FAILED",
+  "success_original": false,
+  "final_raw_predicate": false,
+  "strategy_report": {
+    "passed": true,
+    "task": "T9",
+    "strategy": "original_oracle_unchanged",
+    "method_gate": "not_applicable_original_oracle"
+  },
+  "self_contacts": {},
+  "scene_contacts": {
+    "ee_left|/World/Scene/storage_furniture_right_group_1": {
+      "frames": 76,
+      "max_impulse": 3.536690248939166
+    },
+    "ee_left|/World/Scene/table_front_group_1": {
+      "frames": 62,
+      "max_impulse": 9.722023010253906
+    }
+  },
+  "frames": 1044,
+  "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/oracles/T9/episodes/seed000108/raw/episode-1edb37094d154207a1c844109cb1e553",
+  "failure_stage": "hold",
+  "error": null,
+  "moves": [
+    [
+      "bowl:approach",
+      0.0081,
+      0.017,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:pregrasp",
+      0.0004,
+      0.001,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:lift",
+      0.0006,
+      0.001,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:lift",
+      0.0008,
+      0.001,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:carry",
+      0.0041,
+      0.019,
+      [
+        0.172
+      ]
+    ],
+    [
+      "bowl:place",
+      0.0407,
+      0.086,
+      [
+        0.139
+      ]
+    ],
+    [
+      "bowl:release_up",
+      0.0006,
+      0.001,
+      [
+        0.217
+      ]
+    ],
+    [
+      "drawer:approach",
+      0.012,
+      0.101,
+      [
+        0.217
+      ]
+    ],
+    [
+      "drawer:prepush",
+      0.0002,
+      0.001,
+      [
+        0.217
+      ]
+    ],
+    [
+      "drawer:push",
+      0.0753,
+      0.16,
+      [
+        0.115
+      ]
+    ],
+    [
+      "drawer:regrip_pose",
+      0.0357,
+      0.075,
+      [
+        0.115
+      ]
+    ],
+    [
+      "drawer:regrip_pose",
+      0.0009,
+      0.001,
+      [
+        0.115
+      ]
+    ],
+    [
+      "drawer:regrip_pose",
+      0.0113,
+      0.327,
+      [
+        0.115
+      ]
+    ],
+    [
+      "drawer:prepush",
+      0.0004,
+      0.002,
+      [
+        0.115
+      ]
+    ],
+    [
+      "drawer:push",
+      0.1206,
+      0.457,
+      [
+        0.113
+      ]
+    ],
+    [
+      "drawer:back",
+      0.1051,
+      0.22,
+      [
+        0.111
+      ]
+    ],
+    [
+      "drawer:back",
+      0.0006,
+      0.001,
+      [
+        0.111
+      ]
+    ],
+    [
+      "retreat",
+      0.0002,
+      0.001,
+      [
+        0.111
+      ]
+    ],
+    [
+      "retreat",
+      0.0099,
+      0.29,
+      [
+        0.111
+      ]
+    ]
+  ],
+  "notes": {},
+  "wall_seconds": 403.14,
+  "finished_at": "2026-12-07T19:25:17+09:00"
+}

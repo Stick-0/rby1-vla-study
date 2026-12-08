@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "task": "T10",
+  "target": 1,
+  "saved": 1,
+  "episodes": [
+    {
+      "seed": 9000,
+      "raw_episode_id": "abdbaf0249154e77b5624dc265f7d086",
+      "success_original": true,
+      "strategy_valid": true,
+      "dataset_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/preflight_oracles/T10/episodes/seed009000/dataset",
+      "raw_directory": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/preflight_oracles/T10/episodes/seed009000/raw/episode-abdbaf0249154e77b5624dc265f7d086",
+      "validation_receipt": {
+        "path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/preflight_oracles/T10/episodes/seed009000/validation.json",
+        "sha256": "a234bbfb2ca96d36c1bc650ebe6439d0e8a4fbec14a9c7012f32e57627299b1c"
+      },
+      "commit_path": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/preflight_oracles/T10/episodes/seed009000/commit.json",
+      "commit_sha256": "41cd2744eeaa1bea0902db905f4b09d5c61cdc54f4bc06762478ca6784522ef0"
+    }
+  ],
+  "updated_at": "2026-12-07T11:54:39+09:00",
+  "seed_policy": "pilot9000..9014 excluded; official100..399, one attempt per seed"
+}

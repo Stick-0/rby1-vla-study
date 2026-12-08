@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "stage": "validate_T9",
+  "command": [
+    "/bin/bash",
+    "--noprofile",
+    "--norc",
+    "-c",
+    "source \"$1\" >/dev/null && export PYTHONPATH=\"$2/vla_lab/scripts:$3/vla\" && export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false && shift 3 && exec ./run_python.sh \"$@\"",
+    "strategy-replacement",
+    "/home/jm/robot_sim/vla/activate.sh",
+    "/home/jm/robot_sim/lightwheel_rby1_transfer",
+    "/home/jm/robot_sim",
+    "/home/jm/robot_sim/vla/analyze_expanded1000.py",
+    "--run",
+    "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207",
+    "--task",
+    "T9"
+  ],
+  "log": "/home/jm/robot_sim/vla/runs/expanded1000_balanced150k_20261207/logs/validate_T9_attempt01.log",
+  "log_sha256": "9ab88ac862934b4e1d1887ec4e51e8087af48ece531dde3850a6fb8204c4da5d",
+  "finished_at": "2026-12-08T16:39:08+09:00",
+  "elapsed_seconds": 22.52935601497302,
+  "peak_gpu_mib": 0
+}

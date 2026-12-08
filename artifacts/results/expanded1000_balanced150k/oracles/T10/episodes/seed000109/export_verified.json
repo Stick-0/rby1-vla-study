@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "validated_at": "2026-12-07T21:37:18+09:00",
+  "artifact_sha256": {
+    "dataset/README.md": "63067eaab1ab2e276f491a8f9b1b79f5a4122bb4ebafc0f8794f95969f14712d",
+    "dataset/videos/observation.images.right/chunk-000/file-000.mp4": "37d5a391de6cc777c8f48faab2b9a56647ce9b2df75b3444309ad69f3ee0af83",
+    "dataset/videos/observation.images.front/chunk-000/file-000.mp4": "7fb289a3871270f2970d5dc4a807c97a044c1350a304dc26138289a27f4101e7",
+    "dataset/videos/observation.images.left/chunk-000/file-000.mp4": "247f1a1a972773a8a403818d6908d2376831a668303a771286c412a36caabebd",
+    "dataset/data/chunk-000/file-000.parquet": "1c063efd52c0b6458d5c5950f17acce5d342d5c5ad26c1d9c72c9c3ec1ab33bc",
+    "dataset/meta/stats.json": "ef493f7e019cd741b9034173205e985ce8971c460191ea16a22f12388022db21",
+    "dataset/meta/keyboard_collection.json": "79f758b39f99c738de19eac2774945e9a6548539e0cf7c10a2fedaf4c9be6c54",
+    "dataset/meta/tasks.parquet": "955de5374a0e644e1a8cc7b7562c7dad91643f3f2590683810bcc76e7071900c",
+    "dataset/meta/info.json": "4a6c9b74a50da9ed5f20dd0e2a9ddf31331f5a57baf606c56f461ea79d92b515",
+    "dataset/meta/keyboard_episodes.json": "472f162f1892d14b4897148fe91539e6b4268fc0d392a8842e069073b6d7b9f7",
+    "dataset/meta/episodes/chunk-000/file-000.parquet": "faff5925d538f31980623aef83371e81f45183471898b6620b5e340b2a43e433",
+    "raw/episode-76df1240eae94a9188b74e3171290f43/initial_state.json": "eedfc674a0cfa60e1aa0d6fb47b3ea9d19b74cc2eb0673ebecac05c71efa1396",
+    "raw/episode-76df1240eae94a9188b74e3171290f43/trajectory.npz": "7de6aab6a538c353b6a7d7785cbf28f4f707ab5e224b74def4307d69d5770b15",
+    "raw/episode-76df1240eae94a9188b74e3171290f43/success_state.jsonl": "7b8b1bab2bfe1d1d2e0176ab504dee4c84c0a6bef39127c5e3989383b5ac3425",
+    "raw/episode-76df1240eae94a9188b74e3171290f43/episode.json": "2609350fd1721a145729c3e30fedb295416cbe96b5b0643b5b681e5c8ccf691c",
+    "validation.json": "9538130742122d5a312427791b30964e85f1135654aec3745118fa494d5e4320",
+    "attempt.json": "1f32be2dec1c95496bc4cd3e682756f5d2d9da8ffad66ceb0aebf6aca7376e99"
+  },
+  "cleanup_policy": "retain three PNG frames/camera plus AV1, all numeric and success snapshots"
+}
